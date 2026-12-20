@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 112" width="460" height="112" role="img" aria-label="AI-GPL v1.0 Certified — Open Commons, No Closed-AI Training">
+  <title>AI-GPL v1.0 Certified — Open Commons · No Closed-AI Scraping</title>
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="460" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#131129"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="16" y1="8" x2="112" y2="121" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="rimGrad" x1="0" y1="0" x2="460" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="456" height="108" rx="16" fill="url(#bgDark)" stroke="url(#rimGrad)" stroke-width="2.5"/>
+  <line x1="108" y1="16" x2="108" y2="96" stroke="#334155" stroke-width="1.5"/>
+  <g transform="translate(12, 12) scale(0.6875)">
+    
+    <path d="M64 8 L112 25 V61 C112 93 90.5 113.5 64 121 C37.5 113.5 16 93 16 61 V25 Z"
+          fill="url(#shieldGrad)" stroke="url(#rimGrad)" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M64 16.5 L103.5 30.5 V60.5 C103.5 87.5 85.5 105 64 112 C42.5 105 24.5 87.5 24.5 60.5 V30.5 Z"
+          fill="none" stroke="url(#rimGrad)" stroke-opacity="0.28" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M42.4 76.5 A25.5 25.5 0 1 0 42.4 49.5"
+          fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M35.5 56.5 L42.0 47.5 L51.5 53.0"
+          fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M64 47.5 L68.3 58.7 L79.5 63 L68.3 67.3 L64 78.5 L59.7 67.3 L48.5 63 L59.7 58.7 Z"
+          fill="#38bdf8"/>
+    
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Verdana, sans-serif">
+    <text x="124" y="41" fill="#f8fafc" font-size="22" font-weight="800" letter-spacing="0.4">AI-GPL 1.0</text>
+    <rect x="266" y="22" width="174" height="24" rx="12" fill="#7c3aed" fill-opacity="0.28" stroke="#8b5cf6" stroke-width="1.2"/>
+    <text x="353" y="38" fill="#ddd6fe" font-size="10.8" font-weight="700" text-anchor="middle" letter-spacing="0.8">TDM &amp; CMI PROTECTED</text>
+    <text x="124" y="66" fill="#cbd5e1" font-size="12" font-weight="700" letter-spacing="0.45">OPEN HUMAN COMMONS · NO CLOSED-AI SCRAPING</text>
+    <text x="124" y="87" fill="#38bdf8" font-size="11.5" font-weight="600" letter-spacing="0.25">ai-gpl.org/licenses/1.0  ·  &lt;= 16 GiB Open-Weight Reciprocity</text>
+  </g>
+</svg>

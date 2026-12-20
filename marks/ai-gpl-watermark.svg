@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304 76" width="304" height="76" role="img" aria-label="AI-GPL 1.0 Protected Media Watermark">
+  <title>AI-GPL 1.0 Media Watermark — No Closed-AI Training (ai-gpl.org)</title>
+  <defs>
+    <linearGradient id="shieldGrad" x1="16" y1="8" x2="112" y2="121" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4c1d95" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="wmRim" x1="0" y1="0" x2="304" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4b5fd" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="300" height="72" rx="36" fill="#070a12" fill-opacity="0.74" stroke="#000000" stroke-opacity="0.45" stroke-width="2.5"/>
+  <rect x="3.5" y="3.5" width="297" height="69" rx="34.5" fill="none" stroke="url(#wmRim)" stroke-width="1.6"/>
+  <g transform="translate(11, 7.5) scale(0.475)">
+    
+    <path d="M64 8 L112 25 V61 C112 93 90.5 113.5 64 121 C37.5 113.5 16 93 16 61 V25 Z"
+          fill="url(#shieldGrad)" stroke="#c4b5fd" stroke-width="5.5" stroke-linejoin="round"/>
+    <path d="M64 16.5 L103.5 30.5 V60.5 C103.5 87.5 85.5 105 64 112 C42.5 105 24.5 87.5 24.5 60.5 V30.5 Z"
+          fill="none" stroke="#c4b5fd" stroke-opacity="0.28" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M42.4 76.5 A25.5 25.5 0 1 0 42.4 49.5"
+          fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M35.5 56.5 L42.0 47.5 L51.5 53.0"
+          fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M64 47.5 L68.3 58.7 L79.5 63 L68.3 67.3 L64 78.5 L59.7 67.3 L48.5 63 L59.7 58.7 Z"
+          fill="#38bdf8"/>
+    
+  </g>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Verdana, sans-serif">
+    <text x="77" y="31" fill="#ffffff" font-size="16.5" font-weight="800" letter-spacing="0.4">AI-GPL 1.0</text>
+    <text x="180" y="30.5" fill="#c4b5fd" font-size="11" font-weight="700" letter-spacing="0.5">· NO CLOSED AI</text>
+    <text x="77" y="49" fill="#e2e8f0" font-size="10.5" font-weight="700" letter-spacing="0.3">OPEN COMMONS · TDM RESERVED</text>
+    <text x="77" y="63.5" fill="#38bdf8" font-size="10.5" font-weight="700" letter-spacing="0.4">ai-gpl.org</text>
+  </g>
+</svg>

@@ -1,19 +1,24 @@
 <p align="center">
-  <a href="https://ai-gpl.org"><img src="badges/ai-gpl-1.0.svg" alt="License: AI-GPL v1.0" height="26"></a>
+  <a href="https://ai-gpl.org"><img src="marks/ai-gpl-icon.svg" alt="AI-GPL Sovereign Emblem" width="84" height="84"></a>
 </p>
 
 <h1 align="center">AI-GPL v1.0</h1>
 <p align="center">
   <b>Artificial Intelligence General Public License — Version 1.0 (<code>LicenseRef-AI-GPL-1.0</code>)</b><br>
-  <i>Sovereign Network Copyleft, Creator IP Protection for Code, Agents, Workflows, Skills &amp; Prompts, and the <code>&lt;= 16 GiB</code> Consumer-GPU AI Reciprocity Standard.</i>
+  <i>Sovereign Network Copyleft &amp; Open Human Commons for Code, Agents, Workflows, Skills, Prompts, Books, Content, Art, Audio &amp; Video — Powered by the Modality-Matched <code>&lt;= 16 GiB</code> Consumer-GPU AI Reciprocity Standard.</i>
+</p>
+
+<p align="center">
+  <a href="https://ai-gpl.org"><img src="badges/ai-gpl-1.0.svg" alt="License: AI-GPL v1.0" height="22"></a>
 </p>
 
 <p align="center">
   <a href="https://ai-gpl.org"><b>🌐 Official Website (ai-gpl.org)</b></a> ·
   <a href="https://ai-gpl.org/licenses/1.0"><b>📜 Canonical HTML Text</b></a> ·
   <a href="https://ai-gpl.org/1.0.txt"><b>📄 Raw LICENSE.txt (1.0.txt)</b></a> ·
+  <a href="marks/"><b>🛡️ Certification Seals &amp; Media Watermarks</b></a> ·
   <a href="DUAL_LICENSING_GUIDE.md"><b>🏛️ EU / Enterprise Dual-Licensing</b></a> ·
-  <a href="RFC_PROCESS.md"><b>🗳️ Open RFC Process (v1.1)</b></a>
+  <a href="RFC_PROCESS.md"><b>🗳️ Open RFC Process</b></a>
 </p>
 
 ---
@@ -32,48 +37,53 @@ irm https://ai-gpl.org/adopt.ps1 | iex
 
 This installs **`LICENSE.txt`** and **`.well-known/tdmrep.json`** (machine-readable statutory Text and Data Mining opt-out under **EU AI Act Art. 53(1)(c)** and **EU Directive 2019/790 Art. 4(3)**).
 
-### Add the Official Badge to Your `README.md`
-```markdown
-[![License: AI-GPL v1.0](https://ai-gpl.org/badges/ai-gpl-1.0.svg)](https://ai-gpl.org/licenses/1.0)
-```
+### Official Badges, Book Seals & Media Watermarks (`marks/`)
+
+| Asset | Preview | Best For |
+| :--- | :---: | :--- |
+| **GitHub / Markdown Badge** (`badges/ai-gpl-1.0.svg`) | <img src="badges/ai-gpl-1.0.svg" height="22"> | `README.md`, documentation headers |
+| **Dark Certification Seal** (`marks/ai-gpl-seal-dark.svg`) | <img src="marks/ai-gpl-seal-dark.svg" width="260"> | Websites, dark slides, video end-cards |
+| **Print / Book Certification Seal** (`marks/ai-gpl-seal-light.svg`) | <img src="marks/ai-gpl-seal-light.svg" width="260"> | Books, PDFs, whitepapers, academic articles |
+| **Translucent Media Watermark** (`marks/ai-gpl-watermark.png`) | <img src="marks/ai-gpl-watermark.png" width="220"> | Photos, illustrations, 3D renders &amp; 1080p/4K video corners |
+| **Monochrome Ink Stamp** (`marks/ai-gpl-stamp-mono.svg`) | <img src="marks/ai-gpl-stamp-mono.svg" width="250"> | Printed books, Kindle/EPUB e-ink, laser engraving |
+
+Every `AI-GPL` visual watermark and embedded metadata tag is protected **Copyright Management Information (CMI)** under **WIPO Copyright Treaty Art. 12**, **17 U.S.C. § 1202**, and **EU Directive 2001/29/EC Art. 7** (`Section 2A(5)` — stripping, cropping, or inpainting over an `AI-GPL` watermark is a statutory CMI violation).
 
 ---
 
-## 🛡️ Why `AI-GPL v1.0` Exists
+## 🛡️ Why `AI-GPL v1.0` Unites `AGPL` + `Creative Commons (CC-BY-SA)` for the AI Era
 
-Classical open-source licenses (`MIT`, `Apache-2.0`, `GPLv3`, `AGPLv3`) were written before closed-weight frontier AI labs began scraping public repositories to train metered proprietary models — and before AI coding agents made it trivial to ingest someone's `README.md`, system prompt, skill, or workflow graph and synthesize an uncredited clone.
+Classical software licenses (`MIT`, `Apache-2.0`, `GPLv3`, `AGPLv3`) and legacy content licenses (`CC-BY`, `CC-BY-SA`) both broke down in the AI era:
+- **Creative Commons abandoned Share-Alike against closed AI**, letting proprietary text, image, audio, and video monopolies scrape millions of open books, articles, photos, songs, and videos without sharing open weights back or crediting creators.
+- **Tacking an "anti-AI addendum" onto `AGPLv3` self-destructs legally**: Section 7 of unmodified `AGPLv3` explicitly permits any recipient to **delete** non-standard additional restrictions.
 
-Worse, **tacking an "anti-AI addendum" onto `AGPLv3` fails legally**: Section 7 of unmodified `AGPLv3` explicitly permits any downstream user to **delete** non-standard additional restrictions!
+**`AI-GPL v1.0` fixes both in one unified license:**
 
-**`AI-GPL v1.0` fixes the foundation cleanly:**
-
-1. **First-Class Protection for Code, Agentic Apps, Distilled Agents, Workflows, Skills, Prompts & `.md` Specs (`Sections 0, 1, 2A(4), 5(e), 13`):**
-   - Completely **protocol-neutral** across every agent, workflow, skill, hub, and RPC/tool format.
-   - Closes the *"feed the Markdown spec, prompt, or workflow into an LLM to synthesize a clean-room clone"* loophole.
-   - Closes the *"run a modified prompt/skill hidden inside a server-side SaaS context window"* loophole.
-   - Enforces **Mandatory Origin Attribution** and guarantees **100% creator copyright ownership** for users creating and publishing their own Agents, Skills, and Apps.
-2. **The `<= 16 GiB` Consumer-GPU Open-Weight Reciprocity Rule (`Sections 0 & 2`):**
-   - Commercial foundation-model providers may scrape, train on, benchmark against, or use `AI-GPL v1.0` works **if and only if** they maintain **at least 2 updated, permissively licensed (`Apache-2.0` / `MIT` / `BSD`) open-weight models (`>= 4B` params) every 12 months runnable locally on a single `<= 16 GiB` VRAM consumer GPU**, without censoring lawful AI pretraining or systems-AI kernel research.
-   - Non-reciprocal labs receive **zero license** + statutory **EU TDM reservation** (`Section 2A`), and regain eligibility prospectively the day they comply (`Section 2(2)`).
-   - *Independent developers, startups, universities, public institutions, and enterprises building apps or services (without monetizing closed proprietary foundation models of their own) are **always Eligible Licensees**.*
+1. **Unified Protection for Code, Agents, Workflows, Skills, Prompts, Books, Content & Media (`Sections 0, 1, 2A, 5(e), 13`):**
+   - Covers software, GPU kernels, distilled agents, workflows, skills, system prompts, **books, essays, journalism, courses, datasets, illustrations, photography, 3D assets, music, speech, and video**.
+   - Sensible `"Corresponding Source"` rule (`Section 1(b)`): for prose, books, art, audio, and video, sharing the unencrypted text or published master media file satisfies source requirements — **never** forcing creators to hand over private rough drafts or proprietary Premiere/DAW/Blender timelines.
+   - Closes LLM/AI paraphrasing & clean-room clone laundering (`Section 2A(4)`), protects visual watermarks & CMI metadata (`Section 2A(5)`), and enforces **Mandatory Origin Attribution** (`Section 5(e)`).
+2. **The Modality-Matched `<= 16 GiB` Consumer-GPU Open-Weight Reciprocity Rule (`Sections 0 & 2`):**
+   - Commercial foundation-model providers (across language, code, multimodal, image, video, audio, music, speech, or 3D) may train on or use `AI-GPL v1.0` works **if and only if** they maintain **at least 2 updated, permissively licensed (`Apache-2.0` / `MIT` / `BSD`) open-weight models every 12 months in their monetized modality** (`>= 4B` params for LLM/code/multimodal, `>= 1B` params for dedicated image/video/audio/3D) runnable locally on a single **`<= 16 GiB` VRAM consumer GPU**, without censoring lawful pretraining or kernel research.
 3. **Non-Removable Core Conditions (`Section 7`) & Hardware SDK Safe Harbor (`Section 1`):**
-   - Closes the AGPL §7 self-stripping loophole while explicitly classifying **CUDA, ROCm/HIP, Apple Metal, Vulkan/OpenCL, oneAPI, and WebView2** as linkable **System Libraries**.
+   - Closes the AGPL §7 self-stripping loophole while classifying **CUDA, ROCm/HIP, Apple Metal, Vulkan/OpenCL, oneAPI, and WebView2** as linkable **System Libraries**.
 4. **Public-Institution (`EC` / EU) Safe Harbor & Turnkey Dual-Licensing (`Sections 2(3) & 17`):**
-   - Unconditional internal deployment safe harbor and clean API/IPC/SSO boundaries for the **European Commission**, EU agencies, ministries, and universities — plus explicit reservation for paid **Commercial Enterprise** and commissioned **`EUPL-1.2`** agreements (see [`DUAL_LICENSING_GUIDE.md`](DUAL_LICENSING_GUIDE.md)).
+   - Unconditional internal safe harbor for the **European Commission**, EU agencies, ministries, universities, libraries, and museums — plus turnkey **Commercial Enterprise** and commissioned **`EUPL-1.2`** dual-licensing (see [`DUAL_LICENSING_GUIDE.md`](DUAL_LICENSING_GUIDE.md)).
 
 ---
 
-## 📊 Live `<= 16 GiB` Consumer-GPU Reciprocity Scorecard *(Dec 2026)*
+## 📊 Live Modality-Matched `<= 16 GiB` Reciprocity Scorecard *(Dec 2026)*
 
-| Commercial Foundation Model Lab | `>= 2` Updated `<= 16 GiB` Permissive Models (12m) | Lawful Pretraining / Kernel Research Allowed | `AI-GPL v1.0` Status |
-| :--- | :---: | :---: | :--- |
-| **Alibaba (`Qwen`)** | ✅ Yes (`Apache-2.0` dense & MoE tiers) | ✅ Yes | **✅ Eligible Licensee** |
-| **Google (`Gemma`)** | ✅ Yes (`<= 16 GiB` open-weight releases) | ✅ Yes | **✅ Eligible Licensee** |
-| **DeepSeek** | ✅ Yes (`MIT` / permissive open weights) | ✅ Yes | **✅ Eligible Licensee** |
-| **NVIDIA (`Nemotron`)** | ✅ Yes (`<= 16 GiB` open-weight tiers) | ✅ Yes | **✅ Eligible Licensee** |
-| **Mistral AI** | ✅ Yes (`Apache-2.0` `<= 16 GiB` models) | ✅ Yes | **✅ Eligible Licensee** |
-| **OpenAI (`GPT` / `Codex`)** | ❌ Not currently met | ⚠️ Restricted | **❌ Excluded (Zero License & TDM Opt-Out)** *until 2 qualifying `<= 16 GiB` models maintained* |
-| **Anthropic, PBC (`Claude` / `Claude Code`)** | ❌ **0 open-weight models** | ❌ Blocks pretraining/systems assistance | **❌ Expressly Excluded (Zero License & Statutory TDM Opt-Out)** |
+| Commercial Foundation Model Lab | Modality | `>= 2` Updated `<= 16 GiB` Permissive Models (12m) | Uncensored Pretraining / Systems Research | `AI-GPL v1.0` Status |
+| :--- | :--- | :---: | :---: | :--- |
+| **Alibaba (`Qwen` / `Wan`)** | Language, Code, Vision, Video | ✅ Yes (`Apache-2.0` `<= 16 GiB` tiers) | ✅ Yes | **✅ Eligible Licensee** |
+| **Google (`Gemma`)** | Language, Multimodal | ✅ Yes (`<= 16 GiB` open-weight releases) | ✅ Yes | **✅ Eligible Licensee** |
+| **DeepSeek** | Language, Code, Reasoning | ✅ Yes (`MIT` / permissive open weights) | ✅ Yes | **✅ Eligible Licensee** |
+| **NVIDIA (`Nemotron`)** | Language, Hybrid SSM/MoE | ✅ Yes (`<= 16 GiB` open-weight tiers) | ✅ Yes | **✅ Eligible Licensee** |
+| **Mistral AI** | Language, Code, Vision | ✅ Yes (`Apache-2.0` `<= 16 GiB` models) | ✅ Yes | **✅ Eligible Licensee** |
+| **OpenAI (`GPT` / `Codex` / `Sora`)** | Language, Code, Video | ❌ Not currently met | ⚠️ Restricted | **❌ Excluded (Zero License & TDM Opt-Out)** |
+| **Anthropic, PBC (`Claude` / `Claude Code`)** | Language, Code | ❌ **0 open-weight models** | ❌ Blocks pretraining/systems help | **❌ Expressly Excluded (Zero License & Statutory TDM Opt-Out)** |
+| **Closed Media Labs (`Midjourney`, `Runway`, `Suno`, `Udio`, `ElevenLabs`)** | Image, Video, Music, Voice | ❌ **0 permissive `<= 16 GiB` models** | N/A | **❌ Excluded (Zero License, TDM Opt-Out & CMI Bar)** |
 
 ---
 
@@ -81,12 +91,12 @@ Worse, **tacking an "anti-AI addendum" onto `AGPLv3` fails legally**: Section 7 
 
 | # | Project | Description |
 | :---: | :--- | :--- |
-| **01** | **[MinnieTheMoEcher](https://github.com/tinobruno/MinnieTheMoEcher)** | Zero-Dependency C++17 Bare-Metal AI Runtime (`CUDA` · `ROCm` · `Metal` · `CPU`), Authenticated Live Browser, 3D/Creative Workbench & Visual Multi-Agent Studio — embeds `AI-GPL-1.0` automatically to protect published user Agents & Apps. |
+| **01** | **[MinnieTheMoEcher](https://github.com/tinobruno/MinnieTheMoEcher)** | Zero-Dependency C++17 Bare-Metal AI Runtime (`CUDA` · `ROCm` · `Metal` · `CPU`), Authenticated Live Browser, 3D/Creative Workbench & Visual Multi-Agent Studio — embeds `AI-GPL-1.0` & CMI protection automatically for user-created Agents, Apps & Media. |
 
 👉 Adopted `AI-GPL v1.0`? Submit a PR to [`ADOPTERS.md`](ADOPTERS.md)!
 
 ---
 
-## 🗳️ Open Stewardship & Public RFC for `v1.1`
+## 🗳️ Open Stewardship & Public RFC
 
-Initiated by **Tino Bruno** for the **AI-GPL Open Working Group**. Published versions (`v1.0`) are permanently immutable and never voided by future revisions (`Section 14(2)`). Maintainers, agent/skill creators, and IP scholars are warmly invited to review `v1.0` and propose refinements for `v1.1` via [`RFC_PROCESS.md`](RFC_PROCESS.md) and [**GitHub Issues**](https://github.com/ai-gpl/license/issues).
+Initiated by **Tino Bruno** for the **AI-GPL Open Working Group**. Published numbered versions (`v1.0`) are permanently immutable once adopted across the ecosystem (`Section 14(2)`). Maintainers, authors, artists, filmmakers, agent/skill creators, and IP scholars are warmly invited to review and contribute via [`RFC_PROCESS.md`](RFC_PROCESS.md) and [**GitHub Issues**](https://github.com/ai-gpl/license/issues).
