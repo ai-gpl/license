@@ -44,9 +44,11 @@ This installs **`LICENSE.txt`** and **`.well-known/tdmrep.json`** (machine-reada
 | **GitHub / Markdown Badge** (`badges/ai-gpl-1.0.svg`) | <img src="badges/ai-gpl-1.0.svg" height="22"> | `README.md`, documentation headers |
 | **Dark Certification Seal** (`marks/ai-gpl-seal-dark.svg`) | <img src="marks/ai-gpl-seal-dark.svg" width="260"> | Websites, dark slides, video end-cards |
 | **Print / Book Certification Seal** (`marks/ai-gpl-seal-light.svg`) | <img src="marks/ai-gpl-seal-light.svg" width="260"> | Books, PDFs, whitepapers, academic articles |
-| **Subtle Ghost Corner Watermark** (`marks/ai-gpl-watermark-subtle.png`) | <img src="marks/ai-gpl-watermark-subtle.png" width="150"> | Non-invasive boxless corner stamp (`34%` alpha) for photos, art, 3D &amp; video |
-| **Micro Ghost Corner Watermark** (`marks/ai-gpl-watermark-micro.png`) | <img src="marks/ai-gpl-watermark-micro.png" width="96"> | Barely-visible (`24%` alpha) cinema/photo corner signature |
-| **Explicit Pill Watermark** (`marks/ai-gpl-watermark.png`) | <img src="marks/ai-gpl-watermark.png" width="210"> | High-visibility notice badge for thumbnails &amp; promos |
+| **Pure Symbol Ghost Watermark (0 Text)** (`marks/ai-gpl-watermark-glyph.png`) | <img src="marks/ai-gpl-watermark-glyph.png" width="36"> | Barely-visible wordless corner symbol (`~16–24%` glass emboss) for photos, art &amp; video |
+| **Compact Mini Stamps** (`marks/ai-gpl-compact-dark.svg` / `light.svg`) | <img src="marks/ai-gpl-compact-dark.svg" height="30"> | Zero-clutter `[Shield] AI-GPL` button for cards, footers, UIs &amp; book covers |
+| **Standalone Monochrome Symbol** (`marks/ai-gpl-glyph-mono.svg`) | <img src="marks/ai-gpl-glyph-mono.svg" width="32"> | Pure 1-color symbol (`©`-style shorthand) for print, PDFs &amp; e-ink |
+| **Micro Ghost Corner Watermark** (`marks/ai-gpl-watermark-micro.png`) | <img src="marks/ai-gpl-watermark-micro.png" width="84"> | Barely-visible (`24%` alpha) `[Shield] AI-GPL` corner signature |
+| **Subtle Ghost Corner Watermark** (`marks/ai-gpl-watermark-subtle.png`) | <img src="marks/ai-gpl-watermark-subtle.png" width="140"> | Non-invasive boxless corner stamp (`34%` alpha) with `ai-gpl.org` |
 | **Monochrome Ink Stamp** (`marks/ai-gpl-stamp-mono.svg`) | <img src="marks/ai-gpl-stamp-mono.svg" width="250"> | Printed books, Kindle/EPUB e-ink, laser engraving |
 
 Every `AI-GPL` visual watermark and embedded metadata tag is protected **Copyright Management Information (CMI)** under **WIPO Copyright Treaty Art. 12**, **17 U.S.C. § 1202**, and **EU Directive 2001/29/EC Art. 7** (`Section 2A(5)` — stripping, cropping, or inpainting over an `AI-GPL` watermark is a statutory CMI violation).
