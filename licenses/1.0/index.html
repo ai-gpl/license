@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-GPL v1.0 — Full Canonical License Text (LicenseRef-AI-GPL-1.0)</title>
+  <meta name="description" content="Canonical legal text of the Artificial Intelligence General Public License, Version 1.0 (AI-GPL-1.0): Sovereign Network Copyleft, Agent/Workflow/Skill/Prompt IP Protection & <= 16 GiB Consumer-GPU AI Reciprocity.">
+  <link rel="canonical" href="https://ai-gpl.org/licenses/1.0">
+  <style>
+    :root {
+      --bg: #0b0e17;
+      --bg-elev: #121726;
+      --bg-card: #161d2f;
+      --border: #26314d;
+      --text: #e2e8f0;
+      --text-muted: #94a3b8;
+      --heading: #f8fafc;
+      --accent: #8b5cf6;
+      --accent-soft: rgba(139, 92, 246, 0.14);
+      --emerald: #10b981;
+      --code-bg: #0f1422;
+    }
+    html[data-theme="light"] {
+      --bg: #f8fafc;
+      --bg-elev: #ffffff;
+      --bg-card: #f1f5f9;
+      --border: #cbd5e1;
+      --text: #1e293b;
+      --text-muted: #475569;
+      --heading: #0f172a;
+      --accent: #6d28d9;
+      --accent-soft: rgba(109, 40, 217, 0.09);
+      --emerald: #059669;
+      --code-bg: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      line-height: 1.72;
+      font-size: 16px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--bg-elev);
+      border-bottom: 1px solid var(--border);
+      padding: 0.75rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 800;
+      color: var(--heading);
+      font-size: 1.05rem;
+    }
+    .brand-badge {
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.75rem;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.42rem 0.85rem;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--heading);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none !important;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .layout {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem 4rem;
+      display: grid;
+      grid-template-columns: 280px minmax(0, 1fr);
+      gap: 2.5rem;
+    }
+    @media (max-width: 960px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 4.5rem;
+      align-self: start;
+      max-height: calc(100vh - 5.5rem);
+      overflow-y: auto;
+      padding-right: 0.5rem;
+      border-right: 1px solid var(--border);
+    }
+    .sidebar-title {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 0.65rem;
+    }
+    .toc-link {
+      display: block;
+      padding: 0.3rem 0.5rem;
+      border-radius: 5px;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+      margin-bottom: 0.15rem;
+    }
+    .toc-link:hover {
+      background: var(--accent-soft);
+      color: var(--heading);
+      text-decoration: none;
+    }
+    .doc {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2.5rem 3rem;
+    }
+    @media (max-width: 640px) {
+      .doc { padding: 1.5rem 1.25rem; }
+    }
+    .doc-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
+    }
+    .doc-header h1 {
+      margin: 0 0 0.4rem;
+      font-size: 1.9rem;
+      color: var(--heading);
+      letter-spacing: -0.02em;
+    }
+    .doc-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem 1.25rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 0.6rem;
+    }
+    h2 {
+      color: var(--heading);
+      font-size: 1.45rem;
+      margin-top: 2.2rem;
+      margin-bottom: 0.85rem;
+      scroll-margin-top: 5rem;
+    }
+    h2.terms-banner {
+      text-align: center;
+      letter-spacing: 0.08em;
+      font-size: 1.15rem;
+      padding: 0.7rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+    }
+    h3 {
+      color: var(--heading);
+      font-size: 1.18rem;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 5rem;
+    }
+    .anchor {
+      color: var(--text-muted);
+      opacity: 0.45;
+      margin-right: 0.45rem;
+      font-weight: 500;
+    }
+    h2:hover .anchor, h3:hover .anchor { opacity: 1; color: var(--accent); text-decoration: none; }
+    .divider { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
+    .callout {
+      padding: 1rem 1.25rem;
+      border-radius: 9px;
+      border-left: 4px solid var(--accent);
+      background: var(--accent-soft);
+      margin: 1.1rem 0;
+      font-size: 0.93rem;
+    }
+    .callout-tip {
+      border-left-color: var(--emerald);
+      background: rgba(16, 185, 129, 0.10);
+    }
+    code {
+      background: var(--code-bg);
+      padding: 0.14rem 0.4rem;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+    }
+    pre.code-block {
+      background: var(--code-bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 1rem 1.2rem;
+      overflow-x: auto;
+      line-height: 1.5;
+    }
+    pre.code-block code { background: transparent; padding: 0; }
+    ul.legal-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0.85rem 0 1.25rem;
+    }
+    ul.legal-list li {
+      position: relative;
+      padding-left: 1.35rem;
+      margin-bottom: 0.65rem;
+    }
+    ul.legal-list li.li-top::before {
+      content: "•";
+      position: absolute;
+      left: 0.25rem;
+      color: var(--accent);
+      font-weight: bold;
+    }
+    ul.legal-list li.li-sub1 { margin-left: 1.4rem; }
+    ul.legal-list li.li-sub1::before {
+      content: "–";
+      position: absolute;
+      left: 0.15rem;
+      color: var(--text-muted);
+    }
+    ul.legal-list li.li-sub2 { margin-left: 2.8rem; font-size: 0.95rem; }
+    ul.legal-list li.li-sub2::before {
+      content: "▪";
+      position: absolute;
+      left: 0.2rem;
+      color: var(--text-muted);
+      font-size: 0.75rem;
+      top: 0.25rem;
+    }
+    .li-num { font-weight: 700; color: var(--heading); }
+    @media print {
+      .topbar, .sidebar { display: none !important; }
+      body { background: #fff; color: #000; font-size: 11pt; }
+      .layout { display: block; padding: 0; }
+      .doc { border: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a href="../../" class="brand">
+      <span>← ai-gpl.org</span>
+      <span class="brand-badge">AI-GPL v1.0</span>
+    </a>
+    <div class="actions">
+      <button class="btn" id="copyTxtBtn" type="button">📋 Copy Plain LICENSE.txt</button>
+      <a class="btn" href="../../1.0.txt">⬇ Raw 1.0.txt</a>
+      <button class="btn" type="button" onclick="window.print()">🖨 Print / PDF</button>
+      <button class="btn" id="themeBtn" type="button">☀/☾ Theme</button>
+      <a class="btn btn-primary" href="https://github.com/ai-gpl/license" target="_blank" rel="noopener">GitHub Repo</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="License Sections">
+      <div class="sidebar-title">Sections (AI-GPL-1.0)</div>
+      <a href="#preamble" class="toc-link">Preamble</a>
+<a href="#s0" class="toc-link">§0. Definitions</a>
+<a href="#s1" class="toc-link">§1. Source Code &amp; Hardware/Platform SDK System Libraries</a>
+<a href="#s2" class="toc-link">§2. Basic Permissions &amp; Exclusion of Non-Compliant AI Providers</a>
+<a href="#s2a" class="toc-link">§2A. Express Anti-Scraping, AI Training Restriction &amp; Statutory EU TDM Reservation</a>
+<a href="#s3" class="toc-link">§3. Protecting Users&#x27; Legal Rights From Anti-Circumvention Law</a>
+<a href="#s4" class="toc-link">§4. Conveying Verbatim Copies</a>
+<a href="#s5" class="toc-link">§5. Conveying Modified Source Versions</a>
+<a href="#s6" class="toc-link">§6. Conveying Non-Source Forms</a>
+<a href="#s7" class="toc-link">§7. Additional Terms; Non-Removability of Core Reciprocity &amp; TDM Terms</a>
+<a href="#s8" class="toc-link">§8. Termination</a>
+<a href="#s9" class="toc-link">§9. Acceptance Not Required for Having Copies (Eligible Licensees Only)</a>
+<a href="#s10" class="toc-link">§10. Automatic Licensing of Downstream Eligible Recipients</a>
+<a href="#s11" class="toc-link">§11. Patents &amp; Defensive Patent Termination</a>
+<a href="#s12" class="toc-link">§12. No Surrender of Others&#x27; Sovereignty</a>
+<a href="#s13" class="toc-link">§13. Remote Network Interaction; Agentic Apps, Workflows, Skills &amp; Tool Protocols</a>
+<a href="#s14" class="toc-link">§14. Open Governance, Revised Versions &amp; Permanent Validity of Prior Versions</a>
+<a href="#s15" class="toc-link">§15. Disclaimer of Warranty</a>
+<a href="#s16" class="toc-link">§16. Limitation of Liability</a>
+<a href="#s17" class="toc-link">§17. European Union Civil-Law Compatibility, Severability &amp; Dual-Licensing</a>
+<a href="#appendix" class="toc-link">Appendix: How to Apply AI-GPL v1.0 to Your Repository</a>
+    </aside>
+
+    <main class="doc">
+      <div class="doc-header">
+        <h1>ARTIFICIAL INTELLIGENCE GENERAL PUBLIC LICENSE</h1>
+        <div><strong>Version 1.0 (<code>AI-GPL-1.0</code>) — 20 December 2026</strong> · <em>Sovereign Network Copyleft &amp; Consumer-Hardware AI Reciprocity License</em></div>
+        <div class="doc-meta">
+          <span><strong>SPDX:</strong> <code>LicenseRef-AI-GPL-1.0</code></span>
+          <span><strong>Canonical URI:</strong> <code>https://ai-gpl.org/licenses/1.0</code></span>
+          <span><strong>Plain Text:</strong> <a href="../../1.0.txt"><code>https://ai-gpl.org/1.0.txt</code></a></span>
+        </div>
+      </div>
+
+      <div class="callout callout-note"><strong>Stewardship, Open RFC Governance &amp; Non-Affiliation:</strong>  <br>License text drafted and initiated by Tino Bruno for the <strong>AI-GPL Open Working Group</strong> (<a href="https://ai-gpl.org" target="_blank" rel="noopener">https://ai-gpl.org</a>). Everyone is permitted to copy and distribute verbatim copies of this <code>AI-GPL-1.0</code> license document, apply it to their own works, and submit public RFC proposals for future revisions at <a href="https://ai-gpl.org" target="_blank" rel="noopener">https://ai-gpl.org</a>.  <br><code>AI-GPL v1.0</code> is an independent sovereign-AI network-copyleft and reciprocity license. It is <strong>not</strong> a GNU license and is not published, endorsed, or approved by the Free Software Foundation (FSF) or the Open Source Initiative (OSI).</div>
+<div class="callout callout-tip"><strong>Dual-Licensing for Public Institutions (EU / EC) &amp; Enterprises:</strong>  <br>In addition to the public grant below, where the Original Copyright Holder retains sole copyright ownership of the Program (such as <strong>MinnieTheMoEcher</strong>), commissioned custom editions, proprietary institutional integrations, paid support/SLAs, and alternative procurement-ready licenses — including <strong>Commercial Enterprise Licenses</strong> and, for <strong>European Union institutions, bodies, agencies, and public administrations</strong>, commissioned deliveries under the <strong>European Union Public Licence v1.2 (<code>EUPL-1.2</code>)</strong> — are available directly from the Original Copyright Holder.</div>
+<hr class="divider">
+<h2 id="preamble"><a class="anchor" href="#preamble">#</a>Preamble</h2>
+<p>Software freedom faces two existential threats in the artificial intelligence era that classical open-source licenses were never designed to stop.</p>
+<p>First, <strong>network and service wrappers</strong> allow third parties to take open code, deploy modified versions over a network or inside managed services, and capture value without sharing improvements back. Like Affero-style network copyleft, <strong>AI-GPL v1.0</strong> closes that SaaS and contractor free-riding loophole by requiring modified versions offered over a network to make their Corresponding Source freely available to users.</p>
+<p>Second, <strong>extractive closed-AI monopolies and AI-assisted copycats</strong> harvest not only raw source files, but also the higher-value intellectual core of modern AI creations — <strong>distilled agents, agentic apps, autonomous workflows, multi-agent graphs, skill definitions, system prompts, tool-protocol schemas, quantization recipes, <code>README</code>s, and architectural Markdown (<code>.md</code>) specifications</strong> — either to train closed token-metered models or to feed into coding agents that synthesize "rewritten" clones while stripping credit from the original creator.</p>
+<p><strong>AI-GPL v1.0</strong> establishes a fair, objective <strong>Sovereign Consumer-Hardware AI Reciprocity &amp; Creator IP Protection</strong> compact:</p>
+<ul class="legal-list"><li class="li-top"><span class="li-num">1.</span> <strong>First-Class IP Protection for Agentic Apps, Distilled Agents, Workflows, Skills, Prompts &amp; Architectural Specs:</strong> Whether you build a bare-metal C++ runtime or publish a distilled Agent, Skill, Workflow, or interactive App to a Hub, structured prompts, workflows, schemas, and architectural Markdown documents <em>are</em> executable intelligence. <strong>AI-GPL v1.0</strong> protects them across <strong>every packaging format and wire protocol</strong> on complete parity with source code — closing the <em>"feed the workflow or Markdown into an LLM to synthesize a clean-room clone without credit"</em> loophole and enforcing <strong>Mandatory Origin Attribution</strong>.</li>
+<li class="li-top"><span class="li-num">2.</span> <strong>Full Freedom for Developers, Researchers, Startups, Enterprises &amp; Public Institutions:</strong> Every individual developer, researcher, university, <strong>Public Institution</strong> (including European Union institutions and national public administrations), and business building applications or services enjoys full rights to run, inspect, modify, self-host, and share the work under strong network copyleft.</li>
+<li class="li-top"><span class="li-num">3.</span> <strong>The 16 GiB Consumer-GPU Reciprocity Rule for Commercial Foundation Model Providers:</strong> Any commercial lab that monetizes proprietary foundation or coding models may scrape, ingest, train on, evaluate with, benchmark against, or use works covered by <strong>AI-GPL v1.0</strong> <strong>if and only if</strong> it contributes back to sovereign consumer hardware — specifically, by maintaining <strong>at least two (2) updated, permissively licensed (<code>Apache-2.0</code>, <code>MIT</code>, or <code>BSD</code>) open-weight models every twelve (12) months capable of running locally on a single <code>&lt;= 16 GiB</code> VRAM consumer GPU</strong>, and refraining from censoring lawful AI pretraining and systems research.</li>
+<li class="li-top"><span class="li-num">4.</span> <strong>Zero License &amp; Statutory EU TDM Opt-Out Against Non-Reciprocal AI Hoarders:</strong> Closed labs that fail this reciprocity standard (expressly including <strong>Anthropic, PBC</strong> until and unless it complies) receive <strong>zero license</strong> under copyright or database law and are bound by an express <strong>Text and Data Mining (TDM) opt-out</strong> under <strong>Article 4(3) of EU Directive 2019/790</strong> and <strong>Article 53(1)(c) of the EU AI Act (Regulation (EU) 2024/1689)</strong>.</li></ul>
+<p>The precise terms and conditions follow.</p>
+<hr class="divider">
+<h2 id="terms" class="terms-banner">TERMS AND CONDITIONS</h2>
+<h3 id="s0"><a class="anchor" href="#s0">§</a>0. Definitions</h3>
+<ul class="legal-list"><li class="li-top"><strong>"This License"</strong> refers to Version 1.0 of the Artificial Intelligence General Public License (<code>AI-GPL-1.0</code>).</li>
+<li class="li-top"><strong>"Copyright"</strong> also means copyright-like laws and <em>sui generis</em> database rights (including under Directive 96/9/EC) that apply to software, documentation, benchmarks, schemas, and other works.</li>
+<li class="li-top"><strong>"The Program"</strong> refers to the complete copyrightable work, agentic package, repository, compilation, or database licensed under this License — expressly encompassing <strong>both imperative software code and all AI-Executable, Agentic &amp; Architectural Artifacts</strong> in <strong>any packaging format or distribution protocol</strong> (present or future), including without limitation:</li>
+<li class="li-sub1"><strong>(a) Agentic Apps, Distilled Agents, Workflows &amp; Skills:</strong> standalone or hub-published agent packages, distilled chat-to-agent workflows, multi-agent graphs/DAGs, orchestrator blackboards, interactive agent-generated apps/workbenches, system prompts, prompt templates, context-engineering harnesses, skill files (such as <code>SKILL.md</code> or JSON/YAML/binary agent manifests), and tool-connector or RPC interface schemas across any agentic or swarm protocol;</li>
+<li class="li-sub1"><strong>(b) Architectural &amp; Engineering Artifacts:</strong> <code>README</code> files, Markdown (<code>.md</code>) architectural specifications, whitepapers, technical articles, quantization &amp; memory-tiering profiles/recipes, manifest schemas, benchmark suites, and visual/UI/3D diagrams and assets; and</li>
+<li class="li-sub1"><strong>(c) Software Source &amp; Kernels:</strong> host, device, shader, GPU/CPU kernel, build, and UI source files.</li>
+<li class="li-top"><strong>"Original Copyright Holder"</strong> means the natural person or legal entity holding original copyright in the Program as first released under this License (including any creator who authors, distills, or publishes their own Agentic App, Workflow, or Skill package under <code>AI-GPL-1.0</code>).</li>
+<li class="li-top"><strong>"Public Institution"</strong> means any European Union institution, body, office, or agency (including the European Commission, European Parliament, Council, and EU decentralised agencies), any national, regional, or local public-sector administration or ministry, any public university, and any non-profit public research organization.</li>
+<li class="li-top"><strong>"Neutral Repository Host"</strong> means a source-code, package, or artifact hosting platform (such as GitHub, GitLab, Codeberg, or Hugging Face) acting <em>solely</em> in its passive technical capacity of storing, indexing for human search, and serving public repositories to users under its standard platform Terms of Service, and <strong>not</strong> for training, fine-tuning, distilling, or evaluating proprietary foundation models.</li>
+<li class="li-top"><strong>"Commercial Foundation Model Provider"</strong> means any legal entity (together with any parent or subsidiary controlled by or under common operational control with that entity, excluding minority non-controlling shareholders and Neutral Repository Hosts acting solely as such) that pretrains, post-trains, or commercially monetizes <strong>its own proprietary general-purpose foundation models, large language models, multimodal generative models, or proprietary code-generation/agentic models</strong> (or commercial coding/agentic products powered primarily by its own closed proprietary models). <em>For clarity: independent developers, startups, and enterprises that build software, coding agents, or services on top of third-party APIs or open-weight models — without training and monetizing closed proprietary models of their own — are <strong>not</strong> Commercial Foundation Model Providers.</em></li>
+<li class="li-top"><strong>"Consumer-Hardware AI Reciprocity Standard"</strong> means the continuous satisfaction by a Commercial Foundation Model Provider of <strong>both</strong> of the following objective criteria:</li>
+<li class="li-sub1"><span class="li-num">1.</span> <strong>Two Updated <code>&lt;= 16 GiB</code> Permissive Open-Weight Models per 12 Months:</strong> Within the immediately preceding <strong>twelve (12) calendar months</strong>, the Provider has publicly released (and maintains publicly downloadable without gated entity discrimination) <strong>at least two (2) distinct or major-version-updated foundation models</strong> (dense or Mixture-of-Experts), each:</li>
+<li class="li-sub2">having <strong>at least four billion (<code>4,000,000,000</code>) total parameters</strong>;</li>
+<li class="li-sub2">capable of executing full local inference within <strong><code>16 GiB</code> (<code>17,179,869,184</code> bytes) or less of single-GPU VRAM</strong> at <code>&gt;= 4-bit</code> weight precision (or native hybrid MoE memory tiering without architectural layer truncation); and</li>
+<li class="li-sub2">published with complete inference weights, configuration, and tokenizer under an <strong>OSI-approved permissive open-source license</strong> (<code>Apache-2.0</code>, <code>MIT</code>, or <code>BSD-2-Clause</code> / <code>BSD-3-Clause</code>); <strong>AND</strong></li>
+<li class="li-sub1"><span class="li-num">2.</span> <strong>No Pretraining or Systems-AI Research Censorship:</strong> The Provider does <strong>not</strong> enforce product-level guardrails or Acceptable Use Policy prohibitions blocking external users or researchers from obtaining assistance with lawful AI pretraining, quantization, tokenizer engineering, or GPU/CPU compute-kernel optimization.</li>
+<li class="li-top"><strong>"Non-Compliant AI Provider"</strong> (or <strong>"Excluded Entity"</strong>) means:</li>
+<li class="li-sub1"><span class="li-num">1.</span> Any Commercial Foundation Model Provider that does not currently satisfy the <strong>Consumer-Hardware AI Reciprocity Standard</strong> — <strong>expressly including <code>Anthropic, PBC</code></strong> as of 20 December 2026, unless and until it demonstrably satisfies both prongs (1) and (2) above;</li>
+<li class="li-sub1"><span class="li-num">2.</span> Any employee, contractor, researcher, subsidiary, or agent acting on behalf of, or for the benefit of, such Provider;</li>
+<li class="li-sub1"><span class="li-num">3.</span> Any third-party data broker, scraping vendor, annotation vendor, or benchmark supplier to the extent it collects, processes, transforms, or supplies the Program (or synthetic derivatives thereof) for or to a Non-Compliant AI Provider; and</li>
+<li class="li-sub1"><span class="li-num">4.</span> Any automated web crawler, bot, agent, training pipeline, evaluation harness, or model operated by or on behalf of a Non-Compliant AI Provider (including, without limitation, <code>ClaudeBot</code>, <code>Claude-Web</code>, <code>Claude-User</code>, <code>Claude-SearchBot</code>, <code>anthropic-ai</code>, <code>Claude</code>, <code>Claude Code</code>, and, during any period in which OpenAI, Inc. / OpenAI OpCo, LLC fails the Consumer-Hardware AI Reciprocity Standard, <code>GPTBot</code>, <code>OAI-SearchBot</code>, <code>ChatGPT-User</code>, and <code>Codex</code>).</li>
+<li class="li-top"><strong>"Eligible Licensee"</strong> (addressed as <strong>"you"</strong>) means any individual, organization, enterprise, or <strong>Public Institution</strong> that is <strong>not</strong> a Non-Compliant AI Provider. <strong>Every Public Institution is unconditionally an Eligible Licensee</strong> when acting for public-sector, administrative, educational, institutional, or non-commercial research missions.</li>
+<li class="li-top">To <strong>"modify"</strong> a work means to copy from, translate, port, transpile, convert between agent/protocol formats, or adapt all or part of the work (including its Agentic Apps, Distilled Agents, Workflows, Skills, Prompts, Architectural <code>.md</code> Artifacts, or source code) in a fashion requiring copyright or database permission, or to feed any part of a covered work into an automated tool or AI model/agent to synthesize derived code, agents, workflows, skills, prompts, or specifications. The resulting work is called a <strong>"modified version"</strong> of the earlier work or a work <strong>"based on"</strong> the earlier work.</li>
+<li class="li-top">A <strong>"covered work"</strong> means either the unmodified Program or a work based on the Program.</li>
+<li class="li-top">To <strong>"propagate"</strong> a work means to do anything with it that, without permission, would make you directly or secondarily liable for infringement under applicable copyright or database law, except executing it on a computer or modifying a private copy by an Eligible Licensee. Propagation includes copying, scraping, distribution (with or without modification), making available to the public, and AI dataset ingestion.</li>
+<li class="li-top">To <strong>"convey"</strong> a work means any kind of propagation that enables other parties to make or receive copies. Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying (subject to Section 13).</li>
+<li class="li-top"><strong>"Appropriate Legal Notices"</strong> means a convenient and prominently visible feature in an interactive user interface that (1) displays an appropriate copyright notice, and (2) tells the user that there is no warranty for the work (except to the extent that warranties are provided), that Eligible Licensees may convey the work under <code>AI-GPL-1.0</code>, and how to view a copy of this License.</li></ul>
+<hr class="divider">
+<h3 id="s1"><a class="anchor" href="#s1">§</a>1. Source Code &amp; Hardware/Platform SDK System Libraries</h3>
+<p>The <strong>"source code"</strong> for a work means the preferred form of the work for making modifications to it — expressly including, alongside imperative program and kernel files, the complete human-editable form of all covered Agentic Apps, Distilled Agent manifests, Multi-Agent Workflow Graphs, Skills, Prompts, Tool/Protocol Schemas, Quantization Recipes, and Architectural Markdown (<code>.md</code>) Artifacts that drive, configure, or specify the Program. <strong>"Object code"</strong> means any compiled, binary, minified, encrypted, tokenized, or non-source form of a work.</p>
+<p>A <strong>"Standard Interface"</strong> means an interface that either is an official standard defined by a recognized standards body, or, in the case of interfaces specified for a particular programming language or hardware compute architecture, one that is widely used among developers working in that language or architecture.</p>
+<p>The <strong>"System Libraries"</strong> of an executable work include anything, other than the work as a whole, that (a) is included in the normal form of packaging a Major Component, but which is not part of that Major Component, and (b) serves only to enable use of the work with that Major Component, or to implement a Standard Interface. A <strong>"Major Component"</strong> means a major essential component (kernel, window system, browser/webview engine, media foundation, GPU/NPU driver, or hardware compute runtime) of the operating system or hardware platform on which the executable work runs, or a compiler/toolchain used to produce the work.</p>
+<p><strong>Express Hardware &amp; Platform SDK Clarification:</strong> Without limiting the foregoing, hardware compute toolkits and OS UI/media runtime SDKs — including <strong>NVIDIA CUDA Runtime &amp; cuBLAS/cuBLASLt/cuDNN</strong>, <strong>AMD ROCm / HIP / hipBLAS</strong>, <strong>Apple Metal / MPS / Accelerate</strong>, <strong>Khronos OpenCL / Vulkan / SYCL</strong>, <strong>Intel oneAPI</strong>, <strong>Microsoft WebView2 Loader (<code>WebView2LoaderStatic.lib</code> / <code>WebView2Loader.dll</code>)</strong>, and standard OS windowing/media frameworks — are expressly deemed <strong>System Libraries</strong>. Eligible Licensees have explicit permission to compile, statically or dynamically link, and distribute covered works in object code form linked with such System Libraries (and their redistributable runtime libraries) without being required to furnish source code for those third-party proprietary System Libraries under Section 6.</p>
+<p>The <strong>"Corresponding Source"</strong> for a work in object code form means all the source code needed to generate, install, and (for an executable work) run the object code and to modify the work, including build scripts, excluding System Libraries and general-purpose unmodified build tools.</p>
+<hr class="divider">
+<h3 id="s2"><a class="anchor" href="#s2">§</a>2. Basic Permissions &amp; Exclusion of Non-Compliant AI Providers</h3>
+<p>Subject to the terms and conditions of this License, each contributor grants <strong>solely to Eligible Licensees</strong> a worldwide, royalty-free, non-exclusive copyright license, for the term of copyright on the Program, to run, study, modify, and propagate covered works as expressly permitted herein.</p>
+<ul class="legal-list"><li class="li-top"><span class="li-num">1.</span> <strong>Zero Grant to Non-Compliant AI Providers:</strong> <strong>No rights, licenses, or permissions whatsoever under this License are granted to any Non-Compliant AI Provider.</strong> For any Non-Compliant AI Provider, <strong>All Rights Are Reserved</strong>; any copying, scraping, execution, internal benchmarking, modification, translation, transpilation, propagation, or ingestion of a covered work by or for a Non-Compliant AI Provider is unauthorized and constitutes copyright infringement.</li>
+<li class="li-top"><span class="li-num">2.</span> <strong>Automatic Cure Upon Achieving Reciprocity:</strong> A Commercial Foundation Model Provider that ceases to be a Non-Compliant AI Provider by coming into full, verifiable compliance with the <strong>Consumer-Hardware AI Reciprocity Standard</strong> becomes an Eligible Licensee prospectively for so long as such compliance is continuously maintained (without retroactively excusing prior infringement unless waived in writing by the Original Copyright Holder).</li>
+<li class="li-top"><span class="li-num">3.</span> <strong>Public Institution Safe Harbor &amp; Clean System Boundaries:</strong> Every <strong>Public Institution</strong> (including the European Commission and EU/national public bodies) enjoys unconditional Eligible Licensee status to evaluate, deploy, run on internal or inter-institutional networks, and adapt the Program for public-interest missions, subject to the copyleft obligations of Sections 4–6 and 13 only when distributing or exposing modified versions of the Program itself to external users. Running an unmodified or configured instance internally within a Public Institution (among its own staff, officials, and dedicated institutional contractors) does not require public disclosure of confidential institutional prompts, data, or configurations. Furthermore, connecting a covered work over standard network APIs, IPC, RPC, OAuth/SSO, tool-connector protocols, or database protocols to separate institutional authentication systems, databases, or security gateways constitutes mere aggregation/interoperability and <strong>never</strong> causes this License to extend to those separate institutional systems.</li>
+<li class="li-top"><span class="li-num">4.</span> <strong>Private Modification, Contractors &amp; End-User Tooling Safe Harbor:</strong> An Eligible Licensee may make, run, and propagate covered works that it does not convey, without conditions so long as its license remains in force, and may convey covered works to contractors (provided no such contractor is itself a Non-Compliant AI Provider) solely to perform services exclusively on the Eligible Licensee's behalf. An Eligible Licensee does <strong>not</strong> breach or forfeit its license merely by routing end-user runtime prompts to external APIs selected by the user or by editing code in local developer tools configured with model-training opt-out / zero-data-retention settings (though no such transmission ever grants any Non-Compliant AI Provider any license or TDM right to retain, scrape, or train on any covered work).</li></ul>
+<hr class="divider">
+<h3 id="s2a"><a class="anchor" href="#s2a">§</a>2A. Express Anti-Scraping, AI Training Restriction &amp; Statutory EU TDM Reservation</h3>
+<ul class="legal-list"><li class="li-top"><span class="li-num">1.</span> <strong>Prohibited AI Ingestion by Non-Compliant Providers:</strong> No Non-Compliant AI Provider — and no third party acting as an intermediary or dataset supplier for one — may scrape, crawl, download, tokenize, embed, index, pretrain on, fine-tune on, perform reinforcement learning (RLHF / RLVR) or reward modeling on, distill from, generate synthetic training/benchmark data from, or evaluate proprietary models against any covered work (including its source code, architecture, kernel designs, prompts, documentation, benchmarks, or visual assets).</li>
+<li class="li-top"><span class="li-num">2.</span> <strong>Statutory Reservation of Text and Data Mining (TDM) Rights (EU DSM Directive &amp; EU AI Act):</strong> Pursuant to <strong>Article 4(3) of Directive (EU) 2019/790</strong> on copyright and related rights in the Digital Single Market, <strong>Article 53(1)(c) of Regulation (EU) 2024/1689 (the European Union Artificial Intelligence Act)</strong>, and all equivalent text-and-data-mining opt-out mechanisms worldwide, the copyright holders <strong>expressly reserve all Text and Data Mining (TDM) rights</strong> with respect to every Non-Compliant AI Provider (and with respect to any automated crawler or dataset pipeline that does not contractually enforce this exclusion downstream). This License, together with any accompanying <code>.well-known/tdmrep.json</code>, <code>ai.txt</code>, or repository metadata, constitutes an express machine-readable and human-readable reservation of rights.</li>
+<li class="li-top"><span class="li-num">3.</span> <strong>Anti-Laundering Rule for Eligible Licensees:</strong> An Eligible Licensee may use covered works for local AI inference, research, and training of models that comply with this License, <strong>but may not</strong> sell, transfer, contribute, or supply a covered work (or code datasets / synthetic training traces derived from a covered work) into any training or evaluation corpus destined for a Non-Compliant AI Provider.</li>
+<li class="li-top"><span class="li-num">4.</span> <strong>Prohibition of AI-Assisted "Clean-Room" Laundering &amp; Specification-to-Code Evasion:</strong> No person or entity may ingest, copy, or feed any covered Agentic App, Distilled Agent, Workflow Graph, Skill, Prompt, Tool/Protocol Schema, <code>README.md</code>, Architectural <code>.md</code> Artifact, or source/kernel file (or an automated summary or intermediate specification extracted therefrom) into an AI model, coding agent, format converter, or transpiler in order to synthesize "rewritten" code, agents, workflows, prompts, or skills that evade <code>AI-GPL-1.0</code> or strip attribution to the Original Copyright Holder. Any software, agent, workflow, prompt, skill, or documentation synthesized through automated or AI-assisted ingestion of a covered work is a <strong>modified covered work</strong> governed in full by <code>AI-GPL-1.0</code> (including Sections 5 and 13).</li></ul>
+<hr class="divider">
+<h3 id="s3"><a class="anchor" href="#s3">§</a>3. Protecting Users' Legal Rights From Anti-Circumvention Law</h3>
+<p>No covered work shall be deemed part of an effective technological measure under Article 11 of the WIPO Copyright Treaty (1996), Article 6 of Directive 2001/29/EC, or similar laws. When you convey a covered work, you waive any legal power to forbid circumvention of technological measures to the extent such circumvention is effected by exercising rights under this License with respect to the covered work.</p>
+<hr class="divider">
+<h3 id="s4"><a class="anchor" href="#s4">§</a>4. Conveying Verbatim Copies</h3>
+<p>You (an Eligible Licensee) may convey verbatim copies of the Program's source code as you receive it, in any medium, to other recipients, provided that you conspicuously and appropriately publish on each copy an appropriate copyright notice; keep intact all notices stating that <code>AI-GPL-1.0</code> (including Sections 0, 2, and 2A) applies to the code; keep intact any machine-readable TDM reservation files (<code>.well-known/tdmrep.json</code> / <code>ai.txt</code>); keep intact all notices of the absence of any warranty; and give all recipients a copy of this License along with the Program.</p>
+<p>You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee.</p>
+<hr class="divider">
+<h3 id="s5"><a class="anchor" href="#s5">§</a>5. Conveying Modified Source Versions</h3>
+<p>You (an Eligible Licensee) may convey a work based on the Program, or the modifications to produce it from the Program, in the form of source code under the terms of Section 4, provided that you also meet all of these conditions:</p>
+<ul class="legal-list"><li class="li-top"><strong>a)</strong> The work must carry prominent notices stating that you modified it, and giving a relevant date.</li>
+<li class="li-top"><strong>b)</strong> The work must carry prominent notices stating that it is released under <strong><code>AI-GPL-1.0</code></strong> (including its Consumer-Hardware AI Reciprocity and TDM Reservation terms).</li>
+<li class="li-top"><strong>c)</strong> You must license the entire work, as a whole, under <strong>this License (<code>AI-GPL-1.0</code>)</strong> to every Eligible Licensee who comes into possession of a copy. This License will therefore apply to the whole of the work and all its parts, regardless of how they are packaged (while leaving intact the original permissive upstream license notices of any separable <code>MIT</code>, <code>BSD</code>, <code>zlib</code>, <code>SIL OFL</code>, <code>Apache-2.0</code>, or Public Domain components included therein). <strong>You have no permission to relicense a covered work under unmodified AGPL/GPL or under any permissive license that removes Sections 0, 2, or 2A</strong>, unless separately authorized in writing by the Original Copyright Holder.</li>
+<li class="li-top"><strong>d)</strong> If the work has interactive user interfaces, each must display Appropriate Legal Notices (unless the unmodified Program did not do so).</li>
+<li class="li-top"><strong>e) Mandatory Origin Attribution &amp; Prohibition of Credit Misrepresentation:</strong> Every modified version, fork, port (including cross-language or cross-protocol ports), or adaptation of any covered code, Agentic App, Distilled Agent, Workflow, Skill, Prompt, or Architectural <code>.md</code> Artifact must retain prominent, human-visible attribution to the <strong>Original Copyright Holder</strong> and the originating project in its manifest, <code>README</code>, license notices, and UI/documentation, and <strong>must not misrepresent the origin of the work or claim original authorship/credit</strong> for architectures, agents, workflows, prompts, skills, recipes, or implementations adapted from the Program.</li></ul>
+<p>Inclusion of a covered work in an "aggregate" alongside separate and independent works on a storage or distribution medium does not cause this License to apply to the other independent parts of the aggregate.</p>
+<hr class="divider">
+<h3 id="s6"><a class="anchor" href="#s6">§</a>6. Conveying Non-Source Forms</h3>
+<p>You (an Eligible Licensee) may convey a covered work in object code form under the terms of Sections 4 and 5, provided that you also convey the machine-readable Corresponding Source under the terms of <code>AI-GPL-1.0</code> in one of the customary manners:</p>
+<ul class="legal-list"><li class="li-top"><strong>a)</strong> Accompanied on a durable physical medium; or</li>
+<li class="li-top"><strong>b)</strong> Accompanied by a written offer (valid for at least three years) to provide the Corresponding Source at no charge via a network server (or for no more than reasonable physical media cost); or</li>
+<li class="li-top"><strong>c)</strong> Occasionally and non-commercially passing along a received subsection 6(b) written offer; or</li>
+<li class="li-top"><strong>d)</strong> Offering equivalent no-additional-charge network download access to the Corresponding Source alongside the object code download location (and maintaining clear directions next to the object code stating where to obtain the Corresponding Source); or</li>
+<li class="li-top"><strong>e)</strong> Via peer-to-peer transmission while informing peers where the object code and Corresponding Source are offered at no charge under 6(d).</li></ul>
+<p>System Libraries (including the hardware compute and platform SDKs enumerated in Section 1) need not be included in conveying the object code work or its Corresponding Source. Where an object code work is conveyed in or for a consumer <strong>User Product</strong> in a transaction transferring possession/use of that hardware product, any <strong>Installation Information</strong> required to run modified versions on that User Product must accompany the Corresponding Source (unless neither you nor any third party retains the ability to install modified object code on the device).</p>
+<hr class="divider">
+<h3 id="s7"><a class="anchor" href="#s7">§</a>7. Additional Terms; Non-Removability of Core Reciprocity &amp; TDM Terms</h3>
+<p><strong>"Additional permissions"</strong> are permissive exceptions granted by a copyright holder for material added by that holder. You may place additional permissions on material added by you for which you control copyright, and recipients may optionally remove those <em>additional permissions</em> when conveying modified copies.</p>
+<p>You may also supplement the terms of this License for material you add with reasonable requirements limited to: (a) differing warranty/liability disclaimers; (b) preservation of specified legal notices or author attributions; (c) prohibiting misrepresentation of origin or requiring modified versions to be marked as different; (d) limiting publicity use of author names; (e) declining trademark grants; or (f) requiring indemnification from distributors who assume contractual warranties.</p>
+<p><strong>No Self-Stripping of Core License Conditions:</strong> Unlike legacy licenses, <strong>Sections 0, 2, 2A, 5(c), 10, and 13 of <code>AI-GPL-1.0</code> (including the exclusion of Non-Compliant AI Providers, the <code>&lt;= 16 GiB</code> Consumer-Hardware AI Reciprocity Standard, and the Statutory TDM Reservation) are foundational conditions of the copyright grant itself — NOT removable "additional restrictions."</strong> No licensee, modifier, or downstream recipient has any permission or authority to remove, strip, sever, or waive those provisions from any covered work. Any attempt to convey a covered work with those provisions removed or weakened is void and automatically terminates the conveyor's rights under Section 8.</p>
+<hr class="divider">
+<h3 id="s8"><a class="anchor" href="#s8">§</a>8. Termination</h3>
+<p>You may not propagate, modify, scrape, or train on a covered work except as expressly provided under this License. Any attempt otherwise to do so is void and will automatically terminate your rights under this License (including any patent licenses granted under Section 11).</p>
+<p>For an Eligible Licensee who inadvertently violates a copyleft notice or source-offer condition (other than deliberate laundering to a Non-Compliant AI Provider), rights are reinstated provisionally upon ceasing all violation (unless finally terminated by the copyright holder within 60 days), and permanently if it is the first notice of violation and cured within 30 days of receipt.</p>
+<hr class="divider">
+<h3 id="s9"><a class="anchor" href="#s9">§</a>9. Acceptance Not Required for Having Copies (Eligible Licensees Only)</h3>
+<p>An <strong>Eligible Licensee</strong> is not required to accept this License merely in order to receive or locally execute an unmodified copy of the Program. However, <strong>Non-Compliant AI Providers are granted zero permission even to copy, scrape, benchmark, or execute the Program</strong> outside any unwaivable statutory minimum, and nothing other than this License grants anyone permission to propagate or modify any covered work. By modifying or propagating a covered work, you indicate your acceptance of this License.</p>
+<hr class="divider">
+<h3 id="s10"><a class="anchor" href="#s10">§</a>10. Automatic Licensing of Downstream Eligible Recipients</h3>
+<p>Each time you convey a covered work in compliance with this License, each recipient <strong>who is an Eligible Licensee</strong> automatically receives a license from the original licensors to run, modify, and propagate that work, subject to all terms and conditions of <code>AI-GPL-1.0</code> (including Sections 0, 2, 2A, and 13). <strong>No downstream conveyance ever confers any license or right upon a Non-Compliant AI Provider.</strong></p>
+<p>You may not impose license fees, royalties, or patent-litigation traps on Eligible Licensees for the exercise of rights granted under this License.</p>
+<hr class="divider">
+<h3 id="s11"><a class="anchor" href="#s11">§</a>11. Patents &amp; Defensive Patent Termination</h3>
+<p>Each contributor grants to <strong>Eligible Licensees</strong> a non-exclusive, worldwide, royalty-free patent license under the contributor's essential patent claims (patent claims owned or controlled by that contributor that are necessarily infringed by making, using, or selling its contributor version unmodified), to make, use, sell, offer for sale, import, and otherwise run, modify, and propagate the contents of its contributor version in compliance with <code>AI-GPL-1.0</code>. <strong>No patent license is granted to any Non-Compliant AI Provider.</strong></p>
+<p><strong>Defensive Patent Termination:</strong> If you initiate patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Program or a covered work constitutes direct or contributory patent infringement, then <strong>all patent and copyright licenses granted to you under this License for that Program shall terminate automatically</strong> as of the date such litigation is filed.</p>
+<hr class="divider">
+<h3 id="s12"><a class="anchor" href="#s12">§</a>12. No Surrender of Others' Sovereignty</h3>
+<p>If conditions are imposed on you (whether by court order, NDA, cloud vendor agreement, or contract) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot convey or operate a modified covered work so as to satisfy simultaneously your obligations under <code>AI-GPL-1.0</code> and any other pertinent obligations, you may not convey or expose it over a network at all (unless you obtain a separate commercial/institutional license directly from the Original Copyright Holder).</p>
+<hr class="divider">
+<h3 id="s13"><a class="anchor" href="#s13">§</a>13. Remote Network Interaction; Agentic Apps, Workflows, Skills &amp; Tool Protocols</h3>
+<ul class="legal-list"><li class="li-top"><span class="li-num">1.</span> <strong>Network &amp; SaaS Copyleft (Including Server-Side Agents, Workflows, Prompts &amp; Tool Protocols):</strong> Notwithstanding any other provision of this License, if you modify the Program — <strong>including modifying, adapting, translating, converting across formats/protocols, or combining any covered Agentic App, Distilled Agent, Multi-Agent Workflow Graph, Skill, System Prompt, or Tool/Connector Service</strong> — and deploy, host, or inject that modified version so that users interact with it or its agentic capabilities remotely through a computer network (including via HTTP/WebSocket/SSE APIs, JSON-RPC or any agent/tool/swarm transport protocol, web interfaces, chat or messaging gateways, or hosted agent hubs, <strong>even where the covered Agent, Workflow, Skill, or Prompt executes purely server-side inside a model context window or orchestrator</strong>), your service must prominently offer all remote users an opportunity to receive the complete <strong>Corresponding Source</strong> of your modified version (including the full human-readable modified agent manifest, workflow graph, skills, prompts, schemas, and server/app code) governed by <strong><code>AI-GPL-1.0</code></strong> at no charge from a network server, together with prominent attribution to the Original Copyright Holder under Section 5(e).</li>
+<li class="li-top"><span class="li-num">2.</span> <strong>Clean Invocation Boundary for Unmodified Agentic Tools &amp; Creator Outputs:</strong> For Eligible Licensees, merely invoking an unmodified covered <strong>Agentic App, Workflow, Skill, or Tool Service</strong> across standard process or network protocol boundaries (such as IPC, RPC, <code>stdio</code>, HTTP, WebSocket, or Swarm mesh) or running it locally to create separate user files, media, or projects does <strong>not</strong> cause <code>AI-GPL-1.0</code> to extend to the user's separate projects, repositories, or generated outputs — and <strong>every creator who authors or distills a new Agentic App, Workflow, or Skill using an <code>AI-GPL-1.0</code> runtime owns the copyright in their own original creation</strong> and may publish it under <code>AI-GPL-1.0</code> (or their chosen terms) with full creator protection.</li></ul>
+<hr class="divider">
+<h3 id="s14"><a class="anchor" href="#s14">§</a>14. Open Governance, Revised Versions &amp; Permanent Validity of Prior Versions</h3>
+<ul class="legal-list"><li class="li-top"><span class="li-num">1.</span> <strong>Open Community Stewardship &amp; Public RFC Process:</strong> The <strong>AI-GPL Open Working Group</strong> at <a href="https://ai-gpl.org" target="_blank" rel="noopener">https://ai-gpl.org</a> (initiated by Tino Bruno and open to public review and contribution by software maintainers, agent creators, and legal scholars) may publish revised and/or new numbered versions of the Artificial Intelligence General Public License (<code>AI-GPL</code> — e.g., <code>v1.1</code>, <code>v2.0</code>) from time to time to refine legal clarity or update consumer-hardware VRAM tiers as mainstream consumer hardware evolves. Before any new version is ratified, its draft text shall be published openly at <a href="https://ai-gpl.org" target="_blank" rel="noopener">https://ai-gpl.org</a> for a public Request-for-Comments (RFC) review period.</li>
+<li class="li-top"><span class="li-num">2.</span> <strong>Prior Versions Are Never Voided:</strong> Each numbered version is immutable once published and remains permanently hosted at its canonical URL (e.g., <code>https://ai-gpl.org/licenses/1.0</code>). <strong>Publishing a revised version (<code>v1.1</code>, <code>v2.0</code>, etc.) never voids, invalidates, or retroactively alters <code>AI-GPL-1.0</code> or any work already licensed under it.</strong></li>
+<li class="li-top"><span class="li-num">3.</span> <strong>Inviolable Core Charter:</strong> Every future version of <code>AI-GPL</code> must preserve the foundational spirit of this License — specifically: (a) royalty-free freedom and network copyleft for Eligible Licensees, (b) creator origin attribution, (c) the Public Institution Safe Harbor, and (d) consumer-hardware AI reciprocity.</li>
+<li class="li-top"><span class="li-num">4.</span> <strong>Adopter Choice (<code>-or-later</code> vs. <code>-only</code>):</strong> If a Program specifies that a numbered version of <code>AI-GPL</code> <em>"or any later version"</em> (<code>AI-GPL-1.0-or-later</code>) applies to it, Eligible Licensees have the option of following the terms and conditions either of that numbered version <strong>or</strong> of any later ratified version published at <a href="https://ai-gpl.org" target="_blank" rel="noopener">https://ai-gpl.org</a> — allowing seamless ecosystem evolution without invalidating older generations. If a Program specifies <em>"AI-GPL-1.0 only"</em> (<code>AI-GPL-1.0-only</code>), only Version 1.0 applies unless otherwise authorized by its Original Copyright Holder.</li></ul>
+<hr class="divider">
+<h3 id="s15"><a class="anchor" href="#s15">§</a>15. Disclaimer of Warranty</h3>
+<p>THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING (SUCH AS IN A SEPARATE PAID COMMERCIAL OR INSTITUTIONAL AGREEMENT WITH THE ORIGINAL COPYRIGHT HOLDER), THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU.</p>
+<hr class="divider">
+<h3 id="s16"><a class="anchor" href="#s16">§</a>16. Limitation of Liability</h3>
+<p>IN NO EVENT UNLESS REQUIRED BY MANDATORY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING LOSS OF DATA, INACCURATE OUTPUTS, OR SYSTEM DOWNTIME), EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.</p>
+<hr class="divider">
+<h3 id="s17"><a class="anchor" href="#s17">§</a>17. European Union Civil-Law Compatibility, Severability &amp; Dual-Licensing</h3>
+<ul class="legal-list"><li class="li-top"><span class="li-num">1.</span> <strong>Mandatory Statutory &amp; EU Civil-Law Alignment:</strong> Sections 15 and 16 shall be interpreted in a manner consistent with mandatory statutory provisions of applicable law (including European Union and EU Member State civil law regarding willful misconduct, gross negligence, or statutory liability that cannot be waived in gratis software licenses, comparable to Articles 14 and 15 of <code>EUPL-1.2</code>), approximating the fullest waiver of gratis liability permitted by local law unless a paid warranty or SLA is separately contracted.</li>
+<li class="li-top"><span class="li-num">2.</span> <strong>Severability Enabling Maximum Protection:</strong> If any provision of this License (including any aspect of Sections 0, 2, or 2A) is held unenforceable in a specific jurisdiction, it shall be enforced to the maximum extent permissible under that jurisdiction's copyright, database, unfair-competition, and TDM laws, without reverting the Program into an unrestricted permissive or unqualified license for Non-Compliant AI Providers.</li>
+<li class="li-top"><span class="li-num">3.</span> <strong>Reservation of Dual-Licensing Rights by Original Copyright Holder:</strong> Nothing in this License restricts the Original Copyright Holder (with respect to works or editions of which it owns or holds relicensing rights to 100% of the copyright) from licensing the Program in parallel under separate <strong>Commercial Enterprise Licenses</strong>, <strong>Custom Public-Sector / Institutional Contracts</strong>, or commissioned <strong>European Union Public Licence (<code>EUPL-1.2</code>)</strong> agreements in exchange for a fee or institutional commission.</li></ul>
+<hr class="divider">
+<p><strong>END OF TERMS AND CONDITIONS</strong></p>
+<hr class="divider">
+<h2 id="appendix"><a class="anchor" href="#appendix">#</a>Appendix: How to Apply <code>AI-GPL v1.0</code> to Your Repository</h2>
+<ul class="legal-list"><li class="li-top"><span class="li-num">1.</span> Save this document as <code>LICENSE.txt</code> (or <code>LICENSE</code>) at the root of your repository.</li>
+<li class="li-top"><span class="li-num">2.</span> Add the following header to key source files (and <code>README.md</code>):</li></ul>
+<pre class="code-block"><code class="lang-text">Copyright (C) 2026 &lt;Author Name&gt;
+SPDX-License-Identifier: LicenseRef-AI-GPL-1.0
+
+Licensed under the Artificial Intelligence General Public License, Version 1.0 (AI-GPL-1.0).
+Full network copyleft for developers, enterprises, and public institutions.
+STRICTLY NO LICENSE &amp; STATUTORY TDM OPT-OUT (EU Dir. 2019/790 Art. 4(3) &amp; EU AI Act Art. 53(1)(c))
+for Anthropic, PBC and any Commercial Foundation Model Provider failing the &lt;= 16 GiB
+Consumer-Hardware Open-Weight Reciprocity Standard (see LICENSE.txt Sections 0, 2, and 2A).
+Commercial &amp; Institutional (including EUPL-1.2 commissioned) dual-licenses available from the author.</code></pre>
+<ul class="legal-list"><li class="li-top"><span class="li-num">3.</span> Place a machine-readable W3C TDM Reservation file at <code>.well-known/tdmrep.json</code> in your repository root:</li></ul>
+<pre class="code-block"><code class="lang-json">[
+  {
+    &quot;location&quot;: &quot;/&quot;,
+    &quot;tdm-reservation&quot;: 1,
+    &quot;tdm-policy&quot;: &quot;https://ai-gpl.org/licenses/1.0&quot;
+  }
+]</code></pre>
+    </main>
+  </div>
+
+  <script>
+    (function() {
+      const saved = localStorage.getItem('aigpl_theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+      document.getElementById('themeBtn').addEventListener('click', function() {
+        const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', cur);
+        localStorage.setItem('aigpl_theme', cur);
+      });
+      document.getElementById('copyTxtBtn').addEventListener('click', async function() {
+        const btn = this;
+        try {
+          const res = await fetch('../../1.0.txt');
+          const txt = await res.text();
+          await navigator.clipboard.writeText(txt);
+          btn.textContent = '✓ Copied Full LICENSE.txt!';
+          setTimeout(() => btn.textContent = '📋 Copy Plain LICENSE.txt', 2200);
+        } catch (e) {
+          window.location.href = '../../1.0.txt';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
