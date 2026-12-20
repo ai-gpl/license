@@ -541,16 +541,18 @@
       </p>
       <div class="grid-2" style="margin-bottom:1.35rem;">
         <div class="card" style="background:#0f172a;border-color:#2e3b5e;">
-          <span class="card-kicker">Photo, Art, 3D &amp; 1080p/4K Video Overlay</span>
-          <h3 style="color:#f8fafc;">Translucent Alpha Media Corner Watermark</h3>
-          <p style="color:#94a3b8;margin-bottom:1rem;">Frosted high-contrast capsule engineered to stay legible over both bright white highlights and pitch-dark video scenes.</p>
-          <div style="padding:1.1rem;border-radius:10px;background:linear-gradient(135deg,#1e1b4b,#0f766e,#f8fafc);display:flex;justify-content:flex-end;align-items:center;margin-bottom:1rem;">
-            <img src="marks/ai-gpl-watermark.png" alt="AI-GPL Translucent Media Watermark" width="250" style="filter:drop-shadow(0 4px 10px rgba(0,0,0,0.35));">
+          <span class="card-kicker">Barely-Visible Photo, Art, 3D &amp; Video Overlay (Zero Box)</span>
+          <h3 style="color:#f8fafc;">Subtle &amp; Micro Ghost Corner Watermarks</h3>
+          <p style="color:#94a3b8;margin-bottom:1rem;">Boxless, cinema-style embossed line-art marks (<code>24%–34%</code> opacity) that leave your artwork unobstructed while embedding statutory CMI protection in the corner.</p>
+          <div style="padding:1.2rem 1.4rem;border-radius:10px;background:linear-gradient(110deg,#090d1a 0%,#164e63 48%,#e2e8f0 100%);display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:1rem;">
+            <img src="marks/ai-gpl-watermark-subtle.png" alt="AI-GPL Subtle Ghost Watermark" width="150">
+            <img src="marks/ai-gpl-watermark-micro.png" alt="AI-GPL Micro Ghost Watermark" width="96">
           </div>
-          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
-            <a class="btn" href="marks/ai-gpl-watermark.png" download>⬇ Transparent PNG</a>
-            <a class="btn" href="marks/ai-gpl-watermark.svg" download>⬇ Vector SVG</a>
-            <a class="btn" href="marks/ai-gpl-icon.svg" download>⬇ Square Emblem SVG</a>
+          <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+            <a class="btn" href="marks/ai-gpl-watermark-subtle.png" download>⬇ Subtle Ghost PNG</a>
+            <a class="btn" href="marks/ai-gpl-watermark-micro.png" download>⬇ Micro Ghost PNG</a>
+            <a class="btn" href="marks/ai-gpl-watermark-subtle.svg" download>⬇ Ghost SVG</a>
+            <a class="btn" href="marks/ai-gpl-watermark.png" download>⬇ Pill Badge PNG</a>
           </div>
         </div>
 
@@ -573,7 +575,7 @@
       <div class="card">
         <h3>1-Command Video Watermark + Embedded TDM Metadata (<code>ffmpeg</code>)</h3>
         <p style="margin-bottom:0.7rem;">Stamp the translucent corner watermark onto any video while embedding machine-readable <code>AI-GPL-1.0</code> TDM reservation metadata into the container header:</p>
-        <pre class="adopt-pre" style="border-radius:9px;border:1px solid var(--border);"><code>ffmpeg -i input.mp4 -i ai-gpl-watermark.png -filter_complex "overlay=W-w-24:H-h-20"   -metadata copyright="Licensed under AI-GPL-1.0 (https://ai-gpl.org/licenses/1.0) - No Closed-AI Training (TDM Reserved)"   -c:a copy output_aigpl.mp4</code></pre>
+        <pre class="adopt-pre" style="border-radius:9px;border:1px solid var(--border);"><code>ffmpeg -i input.mp4 -i ai-gpl-watermark-micro.png -filter_complex "overlay=W-w-20:H-h-16"   -metadata copyright="Licensed under AI-GPL-1.0 (https://ai-gpl.org/licenses/1.0) - No Closed-AI Training (TDM Reserved)"   -c:a copy output_aigpl.mp4</code></pre>
       </div>
     </div>
   </section>
