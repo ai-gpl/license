@@ -18,4 +18,6 @@ Projects, bare-metal AI runtimes, distilled agents, workflows, skills, and archi
    ```markdown
    [![License: AI-GPL v1.0](https://ai-gpl.org/badges/ai-gpl-1.0.svg)](https://ai-gpl.org/licenses/1.0)
    ```
-3. Open a Pull Request editing [`ADOPTERS.md`](ADOPTERS.md) to list your project here and on **<https://ai-gpl.org>**!
+3. Add your project or publication in one click:
+   - **GitHub users:** [**Edit `ADOPTERS.md` directly in your browser (Pull Request) →**](https://github.com/ai-gpl/license/edit/main/ADOPTERS.md)
+   - **Authors, artists, filmmakers & non-Git users:** [**Submit the 30-second Adopter Registration Form →**](https://github.com/ai-gpl/license/issues/new?template=03-register-adopter.yml)

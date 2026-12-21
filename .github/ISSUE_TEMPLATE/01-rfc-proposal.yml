@@ -1,0 +1,43 @@
+name: "📜 Propose an RFC (Future AI-GPL Revision)"
+description: "Propose wording improvements, new clauses, or hardware-tier adjustments for AI-GPL v1.1 / v2.0."
+title: "[RFC] "
+labels: ["rfc", "working-group"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for submitting an **AI-GPL Request for Comments (RFC)**!
+        *Note: Published versions (`v1.0`) are immutable (`Section 14(2)`). Accepted RFCs are incorporated into the next public draft (`v1.1`) for a 30-day public comment window.*
+  - type: input
+    id: sections
+    attributes:
+      label: "Target Section(s)"
+      description: "Which section(s) of AI-GPL v1.0 does this proposal refine or extend?"
+      placeholder: "e.g., Section 0 (Definitions), Section 2A(5) (CMI Watermarks), Section 13"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem Statement / Real-World Edge Case"
+      description: "Describe the ambiguity, loophole, jurisdictional issue, or creator friction you want to solve."
+      placeholder: "Explain the concrete scenario..."
+    validations:
+      required: true
+  - type: textarea
+    id: wording
+    attributes:
+      label: "Proposed Exact Wording / Clause Diff"
+      description: "Provide your suggested legal or technical text."
+      render: markdown
+    validations:
+      required: true
+  - type: checkboxes
+    id: charter
+    attributes:
+      label: "Core Charter & Contribution Confirmation (Section 14(3))"
+      options:
+        - label: "This proposal preserves royalty-free freedom & network copyleft for Eligible Licensees, creator attribution, Public Institution Safe Harbor, and consumer-hardware AI reciprocity."
+          required: true
+        - label: "I agree that this proposal may be incorporated into official AI-GPL documents published openly at https://ai-gpl.org."
+          required: true

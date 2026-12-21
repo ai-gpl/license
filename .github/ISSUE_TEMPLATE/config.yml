@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "📜 Read Canonical AI-GPL v1.0 Specification"
+    url: "https://ai-gpl.org/licenses/1.0"
+    about: "View the full HTML legal text and section anchors (§0–§17) on ai-gpl.org."
+  - name: "📖 Read Full Contributing & RFC Guide (CONTRIBUTING.md)"
+    url: "https://github.com/ai-gpl/license/blob/main/CONTRIBUTING.md"
+    about: "Step-by-step instructions for reviews, RFCs, adopter registration, and tooling PRs."

@@ -23,7 +23,7 @@
   <a href="https://ai-gpl.org/1.0.txt"><b>📄 Raw LICENSE.txt (1.0.txt)</b></a> ·
   <a href="marks/"><b>🛡️ Certification Seals &amp; Media Watermarks</b></a> ·
   <a href="DUAL_LICENSING_GUIDE.md"><b>🏛️ EU / Enterprise Dual-Licensing</b></a> ·
-  <a href="RFC_PROCESS.md"><b>🗳️ Open RFC Process</b></a>
+  <a href="CONTRIBUTING.md"><b>🤝 How to Contribute &amp; Submit RFCs</b></a>
 </p>
 
 ---
@@ -101,10 +101,17 @@ Classical software licenses (`MIT`, `Apache-2.0`, `GPLv3`, `AGPLv3`) and legacy 
 | :---: | :--- | :--- |
 | **01** | **[MinnieTheMoEcher](https://github.com/tinobruno/MinnieTheMoEcher)** | Zero-Dependency C++17 Bare-Metal AI Runtime (`CUDA` · `ROCm` · `Metal` · `CPU`), Authenticated Live Browser, 3D/Creative Workbench & Visual Multi-Agent Studio — embeds `AI-GPL-1.0` & CMI protection automatically for user-created Agents, Apps & Media. |
 
-👉 Adopted `AI-GPL v1.0`? Submit a PR to [`ADOPTERS.md`](ADOPTERS.md)!
+👉 Adopted `AI-GPL v1.0`? [**Edit `ADOPTERS.md` via PR**](https://github.com/ai-gpl/license/edit/main/ADOPTERS.md) or use the [**No-Git Registration Form**](https://github.com/ai-gpl/license/issues/new?template=03-register-adopter.yml)!
 
 ---
 
-## 🗳️ Open Stewardship & Public RFC
+## 🤝 How to Contribute (Reviews, RFCs, Adopters & Tooling)
 
-Initiated by **Tino Bruno** for the **AI-GPL Open Working Group**. Published numbered versions (`v1.0`) are permanently immutable once adopted across the ecosystem (`Section 14(2)`). Maintainers, authors, artists, filmmakers, agent/skill creators, and IP scholars are warmly invited to review and contribute via [`RFC_PROCESS.md`](RFC_PROCESS.md) and [**GitHub Issues**](https://github.com/ai-gpl/license/issues).
+`AI-GPL` is stewarded openly by the **AI-GPL Open Working Group** (initiated by **Tino Bruno**). Full step-by-step instructions are in [**`CONTRIBUTING.md`**](CONTRIBUTING.md) and [**`RFC_PROCESS.md`**](RFC_PROCESS.md) — or jump straight in with one click:
+
+| How You Want to Participate | Direct 1-Click Action |
+| :--- | :--- |
+| **1. Legal, Technical, or Creator Critique / Edge-Case Review** *(no Git required)* | [**Open a Review / Critique Form →**](https://github.com/ai-gpl/license/issues/new?template=02-legal-technical-review.yml) |
+| **2. Propose Clause Wording for `AI-GPL v1.1`** *(structured `[RFC]` workflow; `v1.0` remains immutable)* | [**Submit an `[RFC]` Proposal Form →**](https://github.com/ai-gpl/license/issues/new?template=01-rfc-proposal.yml) |
+| **3. Register Your Repo, Book, Agent, or Media Work** | [**Edit `ADOPTERS.md` (PR) →**](https://github.com/ai-gpl/license/edit/main/ADOPTERS.md) · *or* [**No-Git Form →**](https://github.com/ai-gpl/license/issues/new?template=03-register-adopter.yml) |
+| **4. Contribute CMS/LaTeX Snippets, CMI Watermark Scripts, or Reference Translations** | Read [**`CONTRIBUTING.md`**](CONTRIBUTING.md) and open a Pull Request |

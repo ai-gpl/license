@@ -1,0 +1,38 @@
+name: "✅ Register an Adopting Project, Book, Agent, or Media Work"
+description: "List your repository, agent/skill, publication, artwork, or video series in the official AI-GPL Adopters Registry (no Git PR required)."
+title: "[Adopter] "
+labels: ["adopter"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: "Project / Publication / Work Title"
+      placeholder: "e.g., MyOpenAgentStudio or The Sovereign Systems Handbook"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: "Public URL"
+      placeholder: "https://github.com/... or https://..."
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: "Category"
+      options:
+        - "Software / AI Runtime / Kernels"
+        - "Agentic App / Workflow / Skill / Prompt Pack"
+        - "Book / Research Paper / Technical Documentation / Course"
+        - "Visual Art / Photography / 3D Assets / Video / Music"
+        - "Dataset / Benchmark Suite"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: "Short 1-Sentence Description & Maintainer/Author Handle"
+      placeholder: "1-sentence description + your @handle or name"
+    validations:
+      required: true

@@ -1,0 +1,31 @@
+name: "⚖️ Legal, Technical, or Creator Review / Critique"
+description: "Report a potential loophole, ask an interpretation question, or share jurisdictional/creator feedback on AI-GPL v1.0."
+title: "[Review] "
+labels: ["review"]
+body:
+  - type: dropdown
+    id: domain
+    attributes:
+      label: "Review Area"
+      options:
+        - "EU Law / EU AI Act Art. 53(1)(c) / EUPL-1.2 Interoperability"
+        - "US / International Copyright & CMI (17 U.S.C. § 1202 / WIPO Art. 12)"
+        - "Software, GPU Kernels & Hardware SDK System Libraries (§1)"
+        - "Agentic Apps, Workflows, Skills & Prompts (§0, §13)"
+        - "Books, Journalism, Visual Art, 3D, Audio & Video (§1(b), §2A)"
+        - "<= 16 GiB Consumer-GPU Reciprocity Scorecard (§0)"
+        - "Other"
+    validations:
+      required: true
+  - type: textarea
+    id: analysis
+    attributes:
+      label: "Your Review, Edge Case, or Question"
+      description: "Share your critique, stress-test scenario, or question in detail."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: "Optional Suggested Clarification (for FAQ or v1.1)"
+      description: "If you have a recommended fix or FAQ clarification, include it here."
