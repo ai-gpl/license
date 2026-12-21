@@ -9,7 +9,7 @@
   </clipPath>
   <g clip-path="url(#r)">
     <rect width="50" height="20" fill="#334155"/>
-    <rect x="50" width="84" height="20" fill="#7c3aed"/>
+    <rect x="50" width="84" height="20" fill="#0f3d91"/>
     <rect width="134" height="20" fill="url(#s)"/>
   </g>
   <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="11">

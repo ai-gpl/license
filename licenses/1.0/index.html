@@ -1,57 +1,67 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI-GPL v1.0 — Full Canonical License Text (LicenseRef-AI-GPL-1.0)</title>
+  <title>AI-GPL v1.0 — Canonical License Text (LicenseRef-AI-GPL-1.0)</title>
   <meta name="description" content="Canonical legal text of the Artificial Intelligence General Public License, Version 1.0 (AI-GPL-1.0): Sovereign Network Copyleft, Open Knowledge & Media Commons, and Modality-Matched <= 16 GiB Consumer-GPU AI Reciprocity.">
   <link rel="icon" type="image/svg+xml" href="../../marks/ai-gpl-icon.svg">
   <link rel="canonical" href="https://ai-gpl.org/licenses/1.0">
   <style>
     :root {
-      --bg: #0b0e17;
-      --bg-elev: #121726;
-      --bg-card: #161d2f;
-      --border: #26314d;
-      --text: #e2e8f0;
-      --text-muted: #94a3b8;
-      --heading: #f8fafc;
-      --accent: #8b5cf6;
-      --accent-soft: rgba(139, 92, 246, 0.14);
-      --emerald: #10b981;
-      --code-bg: #0f1422;
-    }
-    html[data-theme="light"] {
-      --bg: #f8fafc;
-      --bg-elev: #ffffff;
-      --bg-card: #f1f5f9;
+      --bg: #ffffff;
+      --bg-surface: #f8fafc;
+      --bg-subtle: #f1f5f9;
       --border: #cbd5e1;
+      --border-light: #e2e8f0;
+      --ink: #0f172a;
       --text: #1e293b;
-      --text-muted: #475569;
-      --heading: #0f172a;
-      --accent: #6d28d9;
-      --accent-soft: rgba(109, 40, 217, 0.09);
-      --emerald: #059669;
-      --code-bg: #e2e8f0;
+      --muted: #475569;
+      --civic-navy: #0a2558;
+      --civic-blue: #0f3d91;
+      --civic-link: #1d4ed8;
+      --civic-tint: #eff6ff;
+      --civic-border: #bfdbfe;
+      --gold-accent: #d97706;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      background: var(--bg);
+      background: var(--bg-surface);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
       line-height: 1.72;
       font-size: 16px;
+      border-top: 4px solid var(--civic-blue);
     }
-    a { color: var(--accent); text-decoration: none; }
+    a { color: var(--civic-link); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    .eyebrow {
+      background: var(--civic-navy);
+      color: #e2e8f0;
+      font-size: 0.78rem;
+      padding: 0.38rem 1.5rem;
+      border-bottom: 2px solid var(--gold-accent);
+    }
+    .eyebrow-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
     .topbar {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: var(--bg-elev);
+      background: #ffffff;
       border-bottom: 1px solid var(--border);
       padding: 0.75rem 1.5rem;
+    }
+    .topbar-inner {
+      max-width: 1260px;
+      margin: 0 auto;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -59,55 +69,57 @@
       flex-wrap: wrap;
     }
     .brand {
-      display: flex;
+      display: inline-flex;
       align-items: center;
       gap: 0.65rem;
-      font-weight: 800;
-      color: var(--heading);
-      font-size: 1.05rem;
-    }
-    .brand-badge {
-      background: var(--accent);
-      color: #fff;
-      font-size: 0.75rem;
-      padding: 0.18rem 0.55rem;
-      border-radius: 999px;
       font-weight: 700;
-      letter-spacing: 0.02em;
+      color: var(--ink);
+      font-size: 1rem;
+      text-decoration: none !important;
+    }
+    .brand-tag {
+      background: var(--civic-tint);
+      color: var(--civic-blue);
+      border: 1px solid var(--civic-border);
+      font-size: 0.75rem;
+      padding: 0.14rem 0.5rem;
+      border-radius: 4px;
+      font-weight: 700;
     }
     .actions {
       display: flex;
       align-items: center;
-      gap: 0.6rem;
+      gap: 0.5rem;
       flex-wrap: wrap;
     }
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.4rem;
+      gap: 0.35rem;
       padding: 0.42rem 0.85rem;
-      border-radius: 7px;
+      border-radius: 5px;
       border: 1px solid var(--border);
-      background: var(--bg-card);
-      color: var(--heading);
-      font-size: 0.85rem;
+      background: #ffffff;
+      color: var(--ink);
+      font-size: 0.84rem;
       font-weight: 600;
       cursor: pointer;
       text-decoration: none !important;
     }
-    .btn:hover { border-color: var(--accent); }
+    .btn:hover { background: var(--bg-subtle); border-color: #94a3b8; }
     .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
+      background: var(--civic-blue);
+      border-color: var(--civic-blue);
+      color: #ffffff;
     }
+    .btn-primary:hover { background: var(--civic-navy); border-color: var(--civic-navy); }
     .layout {
-      max-width: 1280px;
+      max-width: 1260px;
       margin: 0 auto;
       padding: 2rem 1.5rem 4rem;
       display: grid;
-      grid-template-columns: 280px minmax(0, 1fr);
-      gap: 2.5rem;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 2.25rem;
     }
     @media (max-width: 960px) {
       .layout { grid-template-columns: 1fr; }
@@ -115,124 +127,140 @@
     }
     .sidebar {
       position: sticky;
-      top: 4.5rem;
+      top: 4.75rem;
       align-self: start;
-      max-height: calc(100vh - 5.5rem);
+      max-height: calc(100vh - 5.75rem);
       overflow-y: auto;
-      padding-right: 0.5rem;
-      border-right: 1px solid var(--border);
+      padding-right: 0.75rem;
     }
     .sidebar-title {
-      font-size: 0.75rem;
+      font-size: 0.73rem;
       text-transform: uppercase;
       letter-spacing: 0.08em;
-      color: var(--text-muted);
-      font-weight: 700;
+      color: var(--civic-blue);
+      font-weight: 800;
       margin-bottom: 0.65rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 2px solid var(--civic-blue);
     }
     .toc-link {
       display: block;
-      padding: 0.3rem 0.5rem;
-      border-radius: 5px;
-      font-size: 0.83rem;
-      color: var(--text-muted);
+      padding: 0.32rem 0.5rem;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      color: var(--muted);
       line-height: 1.35;
-      margin-bottom: 0.15rem;
+      margin-bottom: 0.12rem;
     }
     .toc-link:hover {
-      background: var(--accent-soft);
-      color: var(--heading);
+      background: var(--civic-tint);
+      color: var(--civic-blue);
       text-decoration: none;
     }
     .doc {
-      background: var(--bg-elev);
+      background: #ffffff;
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 2.5rem 3rem;
+      border-top: 3px solid var(--civic-blue);
+      border-radius: 6px;
+      padding: 2.75rem 3.25rem;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
     @media (max-width: 640px) {
       .doc { padding: 1.5rem 1.25rem; }
     }
     .doc-header {
-      border-bottom: 1px solid var(--border);
+      border-bottom: 2px solid var(--border-light);
       padding-bottom: 1.5rem;
       margin-bottom: 1.75rem;
     }
     .doc-header h1 {
-      margin: 0 0 0.4rem;
-      font-size: 1.9rem;
-      color: var(--heading);
-      letter-spacing: -0.02em;
+      margin: 0 0 0.45rem;
+      font-size: 1.8rem;
+      color: var(--ink);
+      letter-spacing: -0.015em;
+      line-height: 1.22;
+    }
+    .doc-sub {
+      color: var(--civic-blue);
+      font-weight: 600;
+      font-size: 0.98rem;
     }
     .doc-meta {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.65rem 1.25rem;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-top: 0.6rem;
+      gap: 0.5rem 1.5rem;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-light);
     }
     h2 {
-      color: var(--heading);
-      font-size: 1.45rem;
-      margin-top: 2.2rem;
+      color: var(--ink);
+      font-size: 1.38rem;
+      margin-top: 2.25rem;
       margin-bottom: 0.85rem;
       scroll-margin-top: 5rem;
     }
     h2.terms-banner {
       text-align: center;
       letter-spacing: 0.08em;
-      font-size: 1.15rem;
-      padding: 0.7rem;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 8px;
+      font-size: 1.05rem;
+      padding: 0.65rem;
+      background: var(--bg-subtle);
+      color: var(--civic-navy);
+      border-top: 2px solid var(--civic-blue);
+      border-bottom: 1px solid var(--border);
     }
     h3 {
-      color: var(--heading);
-      font-size: 1.18rem;
+      color: var(--civic-navy);
+      font-size: 1.14rem;
       margin-top: 2rem;
       margin-bottom: 0.75rem;
       padding-bottom: 0.35rem;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--border-light);
       scroll-margin-top: 5rem;
     }
     .anchor {
-      color: var(--text-muted);
-      opacity: 0.45;
+      color: #94a3b8;
       margin-right: 0.45rem;
       font-weight: 500;
     }
-    h2:hover .anchor, h3:hover .anchor { opacity: 1; color: var(--accent); text-decoration: none; }
-    .divider { border: 0; border-top: 1px solid var(--border); margin: 2rem 0; }
+    h2:hover .anchor, h3:hover .anchor { color: var(--civic-blue); text-decoration: none; }
+    .divider { border: 0; border-top: 1px solid var(--border-light); margin: 2rem 0; }
     .callout {
       padding: 1rem 1.25rem;
-      border-radius: 9px;
-      border-left: 4px solid var(--accent);
-      background: var(--accent-soft);
+      border-radius: 4px;
+      border: 1px solid var(--civic-border);
+      border-left: 4px solid var(--civic-blue);
+      background: var(--civic-tint);
       margin: 1.1rem 0;
-      font-size: 0.93rem;
+      font-size: 0.92rem;
+      color: var(--ink);
     }
     .callout-tip {
-      border-left-color: var(--emerald);
-      background: rgba(16, 185, 129, 0.10);
+      border-color: #cbd5e1;
+      border-left-color: var(--civic-navy);
+      background: var(--bg-surface);
     }
     code {
-      background: var(--code-bg);
-      padding: 0.14rem 0.4rem;
-      border-radius: 4px;
+      background: var(--bg-subtle);
+      color: var(--ink);
+      border: 1px solid var(--border-light);
+      padding: 0.1rem 0.36rem;
+      border-radius: 3px;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.88em;
+      font-size: 0.86em;
     }
     pre.code-block {
-      background: var(--code-bg);
+      background: var(--bg-surface);
       border: 1px solid var(--border);
-      border-radius: 9px;
+      border-radius: 5px;
       padding: 1rem 1.2rem;
       overflow-x: auto;
       line-height: 1.5;
     }
-    pre.code-block code { background: transparent; padding: 0; }
+    pre.code-block code { background: transparent; border: 0; padding: 0; }
     ul.legal-list {
       list-style: none;
       padding-left: 0;
@@ -241,13 +269,13 @@
     ul.legal-list li {
       position: relative;
       padding-left: 1.35rem;
-      margin-bottom: 0.65rem;
+      margin-bottom: 0.6rem;
     }
     ul.legal-list li.li-top::before {
       content: "•";
       position: absolute;
       left: 0.25rem;
-      color: var(--accent);
+      color: var(--civic-blue);
       font-weight: bold;
     }
     ul.legal-list li.li-sub1 { margin-left: 1.4rem; }
@@ -255,48 +283,56 @@
       content: "–";
       position: absolute;
       left: 0.15rem;
-      color: var(--text-muted);
+      color: var(--muted);
     }
     ul.legal-list li.li-sub2 { margin-left: 2.8rem; font-size: 0.95rem; }
     ul.legal-list li.li-sub2::before {
       content: "▪";
       position: absolute;
       left: 0.2rem;
-      color: var(--text-muted);
+      color: var(--muted);
       font-size: 0.75rem;
       top: 0.25rem;
     }
-    .li-num { font-weight: 700; color: var(--heading); }
+    .li-num { font-weight: 700; color: var(--ink); }
     @media print {
-      .topbar, .sidebar { display: none !important; }
-      body { background: #fff; color: #000; font-size: 11pt; }
+      .eyebrow, .topbar, .sidebar { display: none !important; }
+      body { background: #fff; border-top: 0; font-size: 10.5pt; }
       .layout { display: block; padding: 0; }
-      .doc { border: none; padding: 0; }
+      .doc { border: none; box-shadow: none; padding: 0; }
     }
   </style>
 </head>
 <body>
+  <div class="eyebrow">
+    <div class="eyebrow-inner">
+      <span>AI-GPL Open Working Group · Canonical Standard Document</span>
+      <span>SPDX: <strong>LicenseRef-AI-GPL-1.0</strong> · EU AI Act Art. 53(1)(c) TDM Compliant</span>
+    </div>
+  </div>
+
   <header class="topbar">
-    <a href="../../" class="brand">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 108" width="54" height="28" aria-hidden="true">
-        <g fill="none" stroke="currentColor" stroke-width="11"><rect x="8" y="8" width="192" height="92" rx="46" ry="46"/><circle cx="54" cy="54" r="46"/><path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/></g>
-        <g fill="currentColor"><path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/><rect x="158.5" y="25" width="11.8" height="58"/></g>
-      </svg>
-      <span>← ai-gpl.org</span>
-      <span class="brand-badge">AI-GPL v1.0</span>
-    </a>
-    <div class="actions">
-      <button class="btn" id="copyTxtBtn" type="button">📋 Copy Plain LICENSE.txt</button>
-      <a class="btn" href="../../1.0.txt">⬇ Raw 1.0.txt</a>
-      <button class="btn" type="button" onclick="window.print()">🖨 Print / PDF</button>
-      <button class="btn" id="themeBtn" type="button">☀/☾ Theme</button>
-      <a class="btn btn-primary" href="https://github.com/ai-gpl/license" target="_blank" rel="noopener">GitHub Repo</a>
+    <div class="topbar-inner">
+      <a href="../../" class="brand">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 108" width="54" height="28" aria-hidden="true">
+  <g fill="none" stroke="currentColor" stroke-width="11"><rect x="8" y="8" width="192" height="92" rx="46" ry="46"/><circle cx="54" cy="54" r="46"/><path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/></g>
+  <g fill="currentColor"><path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/><rect x="158.5" y="25" width="11.8" height="58"/></g>
+</svg>
+        <span>ai-gpl.org</span>
+        <span class="brand-tag">Version 1.0</span>
+      </a>
+      <div class="actions">
+        <button class="btn" id="copyTxtBtn" type="button">Copy Plain Text</button>
+        <a class="btn" href="../../1.0.txt">Download 1.0.txt</a>
+        <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
+        <a class="btn btn-primary" href="https://github.com/ai-gpl/license" target="_blank" rel="noopener">Repository</a>
+      </div>
     </div>
   </header>
 
   <div class="layout">
     <aside class="sidebar" aria-label="License Sections">
-      <div class="sidebar-title">Sections (AI-GPL-1.0)</div>
+      <div class="sidebar-title">Table of Sections</div>
       <a href="#preamble" class="toc-link">Preamble</a>
 <a href="#s0" class="toc-link">§0. Definitions</a>
 <a href="#s1" class="toc-link">§1. Source Code, Knowledge &amp; Media Masters, and Hardware/Platform SDK System Libraries</a>
@@ -323,11 +359,11 @@
     <main class="doc">
       <div class="doc-header">
         <h1>ARTIFICIAL INTELLIGENCE GENERAL PUBLIC LICENSE</h1>
-        <div><strong>Version 1.0 (<code>AI-GPL-1.0</code>) — 20 December 2026</strong> · <em>Sovereign Network Copyleft, Open Knowledge &amp; Media Commons, and Consumer-Hardware AI Reciprocity License</em></div>
+        <div class="doc-sub">Version 1.0 (AI-GPL-1.0) — 20 December 2026 · Sovereign Network Copyleft, Open Knowledge &amp; Media Commons, and Consumer-Hardware AI Reciprocity</div>
         <div class="doc-meta">
-          <span><strong>SPDX:</strong> <code>LicenseRef-AI-GPL-1.0</code></span>
+          <span><strong>SPDX Identifier:</strong> <code>LicenseRef-AI-GPL-1.0</code></span>
           <span><strong>Canonical URI:</strong> <code>https://ai-gpl.org/licenses/1.0</code></span>
-          <span><strong>Plain Text:</strong> <a href="../../1.0.txt"><code>https://ai-gpl.org/1.0.txt</code></a></span>
+          <span><strong>Plain Text URI:</strong> <a href="../../1.0.txt"><code>https://ai-gpl.org/1.0.txt</code></a></span>
         </div>
       </div>
 
@@ -497,21 +533,14 @@ for Anthropic, PBC and any Commercial Foundation Model Provider failing the Moda
 
   <script>
     (function() {
-      const saved = localStorage.getItem('aigpl_theme');
-      if (saved) document.documentElement.setAttribute('data-theme', saved);
-      document.getElementById('themeBtn').addEventListener('click', function() {
-        const cur = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', cur);
-        localStorage.setItem('aigpl_theme', cur);
-      });
       document.getElementById('copyTxtBtn').addEventListener('click', async function() {
         const btn = this;
         try {
           const res = await fetch('../../1.0.txt');
           const txt = await res.text();
           await navigator.clipboard.writeText(txt);
-          btn.textContent = '✓ Copied Full LICENSE.txt!';
-          setTimeout(() => btn.textContent = '📋 Copy Plain LICENSE.txt', 2200);
+          btn.textContent = 'Copied LICENSE.txt';
+          setTimeout(() => btn.textContent = 'Copy Plain Text', 2200);
         } catch (e) {
           window.location.href = '../../1.0.txt';
         }

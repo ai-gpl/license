@@ -1,54 +1,38 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AI-GPL v1.0 — Artificial Intelligence General Public License</title>
-  <meta name="description" content="Sovereign Network Copyleft & Open Human Commons for Code, Agents, Workflows, Skills, Prompts, Books, Content, Art, Audio & Video — Modality-Matched <= 16 GiB Consumer-GPU AI Reciprocity & Statutory EU AI Act TDM/CMI Protection.">
+  <meta name="description" content="Sovereign Network Copyleft & Open Human Commons for Software, Agents, Books, Content, Art, Audio & Video — Modality-Matched <= 16 GiB Consumer-GPU AI Reciprocity & Statutory EU AI Act TDM/CMI Protection.">
   <meta property="og:title" content="AI-GPL v1.0 — Artificial Intelligence General Public License">
-  <meta property="og:description" content="Uniting AGPL + Creative Commons for the AI Era: Protect Code, Agents, Books, Articles, Art, Audio & Video from Non-Reciprocal Closed AI Monopolies.">
+  <meta property="og:description" content="Network Copyleft & Open Knowledge Commons for the AI Era. Full freedom for builders and public institutions; statutory TDM opt-out and <= 16 GiB open-weight reciprocity for commercial foundation-model labs.">
   <meta property="og:url" content="https://ai-gpl.org">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/svg+xml" href="marks/ai-gpl-icon.svg">
   <link rel="canonical" href="https://ai-gpl.org/">
   <style>
     :root {
-      --bg: #070a12;
-      --bg-alt: #0d1220;
-      --card: #12192b;
-      --card-hover: #172038;
-      --border: #232f4b;
-      --text: #cbd5e1;
-      --muted: #8b9bb4;
-      --heading: #f8fafc;
-      --accent: #8b5cf6;
-      --accent-bright: #a78bfa;
-      --accent-glow: rgba(139, 92, 246, 0.22);
-      --emerald: #10b981;
-      --emerald-bg: rgba(16, 185, 129, 0.12);
-      --red: #f43f5e;
-      --red-bg: rgba(244, 63, 94, 0.12);
-      --amber: #f59e0b;
-      --code-bg: #090d18;
-    }
-    html[data-theme="light"] {
-      --bg: #f8fafc;
-      --bg-alt: #f1f5f9;
-      --card: #ffffff;
-      --card-hover: #f8fafc;
+      --bg: #ffffff;
+      --bg-alt: #f8fafc;
+      --bg-subtle: #f1f5f9;
       --border: #cbd5e1;
-      --text: #334155;
-      --muted: #64748b;
-      --heading: #0f172a;
-      --accent: #6d28d9;
-      --accent-bright: #5b21b6;
-      --accent-glow: rgba(109, 40, 217, 0.10);
-      --emerald: #059669;
-      --emerald-bg: rgba(5, 150, 105, 0.10);
-      --red: #e11d48;
-      --red-bg: rgba(225, 29, 72, 0.09);
-      --amber: #d97706;
-      --code-bg: #0f172a;
+      --border-light: #e2e8f0;
+      --ink: #0f172a;
+      --text: #1e293b;
+      --muted: #475569;
+      --civic-navy: #0a2558;
+      --civic-blue: #0f3d91;
+      --civic-link: #1d4ed8;
+      --civic-tint: #eff6ff;
+      --civic-border: #bfdbfe;
+      --gold-accent: #d97706;
+      --ok-fg: #166534;
+      --ok-bg: #dcfce7;
+      --ok-border: #86efac;
+      --no-fg: #991b1b;
+      --no-bg: #fee2e2;
+      --no-border: #fca5a5;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -56,23 +40,44 @@
       margin: 0;
       background: var(--bg);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, "Helvetica Neue", Arial, sans-serif;
       line-height: 1.65;
+      font-size: 16px;
     }
-    a { color: var(--accent-bright); text-decoration: none; }
+    a { color: var(--civic-link); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .container { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 1.5rem; }
 
-    /* Nav */
+    /* Institutional Top Strip */
+    .eyebrow {
+      background: var(--civic-navy);
+      color: #e2e8f0;
+      font-size: 0.78rem;
+      padding: 0.4rem 0;
+      border-bottom: 2px solid var(--gold-accent);
+    }
+    .eyebrow-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .eyebrow code {
+      background: rgba(255, 255, 255, 0.12);
+      color: #ffffff;
+      border: 0;
+      padding: 0.08rem 0.35rem;
+    }
+
+    /* Navigation */
     .nav {
       position: sticky;
       top: 0;
       z-index: 100;
-      backdrop-filter: blur(12px);
-      background: rgba(7, 10, 18, 0.85);
+      background: rgba(255, 255, 255, 0.97);
       border-bottom: 1px solid var(--border);
     }
-    html[data-theme="light"] .nav { background: rgba(248, 250, 252, 0.88); }
     .nav-inner {
       display: flex;
       align-items: center;
@@ -86,309 +91,307 @@
       align-items: center;
       gap: 0.65rem;
       font-weight: 800;
-      font-size: 1.15rem;
-      color: var(--heading);
+      font-size: 1.12rem;
+      color: var(--ink);
       text-decoration: none !important;
     }
-    .logo-mark {
-      width: 30px;
-      height: 30px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, #7c3aed, #2563eb);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #fff;
-      font-weight: 900;
-      font-size: 0.85rem;
-      box-shadow: 0 0 18px var(--accent-glow);
+    .logo-ver {
+      font-weight: 600;
+      font-size: 0.78rem;
+      color: var(--civic-blue);
+      background: var(--civic-tint);
+      border: 1px solid var(--civic-border);
+      padding: 0.1rem 0.45rem;
+      border-radius: 4px;
     }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.25rem;
+      gap: 1.35rem;
       flex-wrap: wrap;
       font-size: 0.9rem;
       font-weight: 500;
     }
     .nav-links a { color: var(--muted); text-decoration: none; }
-    .nav-links a:hover { color: var(--heading); }
-    .nav-cta { display: flex; align-items: center; gap: 0.6rem; }
+    .nav-links a:hover { color: var(--civic-blue); }
+    .nav-cta { display: flex; align-items: center; gap: 0.55rem; }
+
     .btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
+      gap: 0.4rem;
+      padding: 0.48rem 0.95rem;
+      border-radius: 5px;
       border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--heading);
+      background: #ffffff;
+      color: var(--ink);
       font-weight: 600;
       font-size: 0.88rem;
       cursor: pointer;
       text-decoration: none !important;
-      transition: border-color 0.15s, transform 0.1s;
+      transition: background 0.12s, border-color 0.12s;
     }
-    .btn:hover { border-color: var(--accent); }
+    .btn:hover { background: var(--bg-subtle); border-color: #94a3b8; }
     .btn-primary {
-      background: linear-gradient(135deg, #7c3aed, #6d28d9);
-      border-color: #8b5cf6;
-      color: #fff !important;
-      box-shadow: 0 4px 20px var(--accent-glow);
+      background: var(--civic-blue);
+      border-color: var(--civic-blue);
+      color: #ffffff !important;
+    }
+    .btn-primary:hover {
+      background: var(--civic-navy);
+      border-color: var(--civic-navy);
     }
 
     /* Hero */
     .hero {
-      padding: 4.5rem 0 3.5rem;
-      background: radial-gradient(ellipse 80% 50% at 50% -10%, var(--accent-glow), transparent);
+      padding: 3.75rem 0 3.25rem;
+      background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
       border-bottom: 1px solid var(--border);
     }
-    .pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.55rem;
-      padding: 0.32rem 0.9rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--card);
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-bottom: 1.35rem;
+    .kicker {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--civic-blue);
+      background: var(--civic-tint);
+      border: 1px solid var(--civic-border);
+      padding: 0.24rem 0.65rem;
+      border-radius: 4px;
+      margin-bottom: 1.1rem;
     }
-    .pill strong { color: var(--accent-bright); }
     .hero h1 {
-      font-size: clamp(2.15rem, 4.6vw, 3.45rem);
-      line-height: 1.13;
-      letter-spacing: -0.03em;
-      color: var(--heading);
-      margin: 0 0 1.2rem;
-      max-width: 940px;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      margin: 0 0 1.1rem;
+      max-width: 900px;
     }
     .hero h1 span {
-      background: linear-gradient(135deg, #a78bfa, #38bdf8, #34d399);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
+      color: var(--civic-blue);
     }
     .hero-sub {
-      font-size: 1.14rem;
-      max-width: 860px;
+      font-size: 1.1rem;
+      max-width: 850px;
       color: var(--text);
-      margin: 0 0 1.9rem;
+      margin: 0 0 1.75rem;
     }
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.8rem;
-      margin-bottom: 2.5rem;
+      align-items: center;
+      gap: 0.7rem;
+      margin-bottom: 2.35rem;
     }
-    .hero-actions .btn { padding: 0.7rem 1.3rem; font-size: 0.95rem; }
+    .hero-actions .btn { padding: 0.62rem 1.2rem; font-size: 0.92rem; }
 
     /* 3-Era Timeline */
     .eras {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 1rem;
-      margin-bottom: 2.5rem;
+      margin-bottom: 2.25rem;
     }
     @media (max-width: 820px) { .eras { grid-template-columns: 1fr; } }
     .era-card {
-      background: var(--card);
+      background: #ffffff;
       border: 1px solid var(--border);
-      border-radius: 11px;
-      padding: 1.05rem 1.25rem;
+      border-radius: 6px;
+      padding: 1rem 1.2rem;
     }
     .era-card.active {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 1px var(--accent) inset, 0 8px 28px var(--accent-glow);
+      background: var(--civic-tint);
+      border-color: var(--civic-blue);
+      border-left: 4px solid var(--civic-blue);
     }
     .era-year {
-      font-size: 0.78rem;
-      font-weight: 800;
+      font-size: 0.74rem;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.07em;
+      letter-spacing: 0.06em;
       color: var(--muted);
     }
-    .era-card.active .era-year { color: var(--accent-bright); }
-    .era-title { font-weight: 700; color: var(--heading); margin: 0.2rem 0; font-size: 1rem; }
+    .era-card.active .era-year { color: var(--civic-blue); }
+    .era-title { font-weight: 700; color: var(--ink); margin: 0.2rem 0; font-size: 0.98rem; }
     .era-desc { font-size: 0.86rem; color: var(--muted); margin: 0; }
 
-    /* Quick Adopt Terminal Box */
+    /* Quick Adopt Box (Clean Editorial Light Slate) */
     .adopt-box {
-      background: var(--code-bg);
+      background: #ffffff;
       border: 1px solid var(--border);
-      border-radius: 13px;
+      border-radius: 6px;
       overflow: hidden;
-      color: #e2e8f0;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
     .adopt-tabs {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      border-bottom: 1px solid #1e293b;
-      background: #0d1324;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-subtle);
       padding: 0.45rem 0.75rem;
       flex-wrap: wrap;
       gap: 0.5rem;
     }
-    .tab-group { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+    .tab-group { display: flex; flex-wrap: wrap; gap: 0.3rem; }
     .tab-btn {
       background: transparent;
       border: 1px solid transparent;
-      color: #94a3b8;
-      padding: 0.35rem 0.75rem;
-      border-radius: 6px;
+      color: var(--muted);
+      padding: 0.32rem 0.72rem;
+      border-radius: 4px;
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
     }
+    .tab-btn:hover { color: var(--ink); }
     .tab-btn.active {
-      background: rgba(139, 92, 246, 0.2);
-      border-color: #7c3aed;
-      color: #fff;
+      background: #ffffff;
+      border-color: var(--border);
+      color: var(--civic-blue);
     }
     .copy-btn {
-      background: #1e293b;
-      border: 1px solid #334155;
-      color: #f8fafc;
-      padding: 0.35rem 0.8rem;
-      border-radius: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 0.32rem 0.8rem;
+      border-radius: 4px;
       font-size: 0.8rem;
       font-weight: 600;
       cursor: pointer;
     }
-    .copy-btn:hover { border-color: #8b5cf6; }
-    .adopt-pre code { background: transparent; padding: 0; font-size: inherit; }
+    .copy-btn:hover { background: var(--civic-tint); border-color: var(--civic-blue); color: var(--civic-blue); }
     .adopt-pre {
       margin: 0;
-      padding: 1.15rem 1.35rem;
+      padding: 1.1rem 1.3rem;
+      background: #0f172a;
+      color: #f8fafc;
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       overflow-x: auto;
       line-height: 1.55;
-      color: #e2e8f0;
     }
+    .adopt-pre code { background: transparent; border: 0; padding: 0; color: inherit; font-size: inherit; }
 
     /* Sections */
-    section { padding: 4rem 0; border-bottom: 1px solid var(--border); }
+    section { padding: 3.75rem 0; border-bottom: 1px solid var(--border-light); }
+    section.alt { background: var(--bg-alt); }
     .sec-tag {
-      font-size: 0.78rem;
+      font-size: 0.75rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
-      color: var(--accent-bright);
-      margin-bottom: 0.45rem;
+      letter-spacing: 0.08em;
+      color: var(--civic-blue);
+      margin-bottom: 0.4rem;
     }
     .sec-title {
-      font-size: clamp(1.6rem, 3vw, 2.2rem);
-      color: var(--heading);
-      margin: 0 0 0.75rem;
+      font-size: clamp(1.5rem, 2.7vw, 2rem);
+      color: var(--ink);
+      margin: 0 0 0.65rem;
       letter-spacing: -0.02em;
     }
     .sec-lead {
       max-width: 820px;
       color: var(--muted);
-      font-size: 1.03rem;
-      margin: 0 0 2.25rem;
+      font-size: 1rem;
+      margin: 0 0 2rem;
     }
 
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1.35rem;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1.25rem;
-    }
-    @media (max-width: 860px) {
-      .grid-2, .grid-3 { grid-template-columns: 1fr; }
-    }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+    @media (max-width: 860px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+
     .card {
-      background: var(--card);
+      background: #ffffff;
       border: 1px solid var(--border);
-      border-radius: 13px;
-      padding: 1.5rem 1.6rem;
+      border-radius: 6px;
+      padding: 1.45rem 1.55rem;
     }
     .card h3 {
-      margin: 0 0 0.55rem;
-      color: var(--heading);
-      font-size: 1.12rem;
+      margin: 0 0 0.5rem;
+      color: var(--ink);
+      font-size: 1.08rem;
     }
-    .card p { margin: 0; font-size: 0.94rem; color: var(--text); }
+    .card p { margin: 0; font-size: 0.93rem; color: var(--text); }
     .card-kicker {
       display: inline-block;
-      font-size: 0.75rem;
+      font-size: 0.73rem;
       font-weight: 700;
-      padding: 0.18rem 0.55rem;
-      border-radius: 5px;
-      background: var(--accent-glow);
-      color: var(--accent-bright);
-      margin-bottom: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.14rem 0.5rem;
+      border-radius: 3px;
+      background: var(--civic-tint);
+      color: var(--civic-blue);
+      border: 1px solid var(--civic-border);
+      margin-bottom: 0.65rem;
     }
 
-    /* Scorecard Table */
+    /* Tables */
     .table-wrap {
       overflow-x: auto;
       border: 1px solid var(--border);
-      border-radius: 13px;
-      background: var(--card);
+      border-radius: 6px;
+      background: #ffffff;
     }
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.92rem;
+      font-size: 0.91rem;
     }
     th, td {
-      padding: 0.95rem 1.15rem;
+      padding: 0.85rem 1.1rem;
       text-align: left;
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--border-light);
     }
     th {
-      background: var(--bg-alt);
-      color: var(--heading);
+      background: var(--bg-subtle);
+      color: var(--civic-navy);
       font-weight: 700;
-      font-size: 0.82rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
+      border-bottom: 2px solid var(--border);
     }
     tr:last-child td { border-bottom: none; }
     .status-ok {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      padding: 0.22rem 0.65rem;
-      border-radius: 999px;
-      background: var(--emerald-bg);
-      color: var(--emerald);
+      display: inline-block;
+      padding: 0.18rem 0.6rem;
+      border-radius: 4px;
+      background: var(--ok-bg);
+      color: var(--ok-fg);
+      border: 1px solid var(--ok-border);
       font-weight: 700;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
     }
     .status-no {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      padding: 0.22rem 0.65rem;
-      border-radius: 999px;
-      background: var(--red-bg);
-      color: var(--red);
+      display: inline-block;
+      padding: 0.18rem 0.6rem;
+      border-radius: 4px;
+      background: var(--no-bg);
+      color: var(--no-fg);
+      border: 1px solid var(--no-border);
       font-weight: 700;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
     }
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.86em;
-      background: rgba(148, 163, 184, 0.13);
-      padding: 0.12rem 0.38rem;
-      border-radius: 4px;
+      font-size: 0.85em;
+      background: var(--bg-subtle);
+      color: var(--ink);
+      border: 1px solid var(--border-light);
+      padding: 0.08rem 0.34rem;
+      border-radius: 3px;
     }
 
-    /* Footer */
     footer {
-      padding: 2.75rem 0 3.5rem;
+      background: var(--bg-alt);
+      border-top: 2px solid var(--civic-blue);
+      padding: 2.5rem 0 3rem;
       color: var(--muted);
-      font-size: 0.88rem;
+      font-size: 0.87rem;
     }
     .footer-inner {
       display: flex;
@@ -399,77 +402,82 @@
   </style>
 </head>
 <body>
+  <div class="eyebrow">
+    <div class="container eyebrow-inner">
+      <span>Artificial Intelligence General Public License · Open Standard &amp; Knowledge Commons</span>
+      <span>SPDX: <code>LicenseRef-AI-GPL-1.0</code> · EU Directive 2019/790 Art. 4(3) &amp; EU AI Act Art. 53(1)(c) TDM</span>
+    </div>
+  </div>
+
   <nav class="nav">
     <div class="container nav-inner">
       <a href="./" class="logo">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 108" width="58" height="30" aria-label="AI-GPL">
-          <g fill="none" stroke="currentColor" stroke-width="11"><rect x="8" y="8" width="192" height="92" rx="46" ry="46"/><circle cx="54" cy="54" r="46"/><path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/></g>
-          <g fill="currentColor"><path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/><rect x="158.5" y="25" width="11.8" height="58"/></g>
-        </svg>
-        <span>AI-GPL <span style="color:var(--muted);font-weight:500;">v1.0</span></span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 108" width="54" height="28" aria-hidden="true">
+  <g fill="none" stroke="currentColor" stroke-width="11"><rect x="8" y="8" width="192" height="92" rx="46" ry="46"/><circle cx="54" cy="54" r="46"/><path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/></g>
+  <g fill="currentColor"><path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/><rect x="158.5" y="25" width="11.8" height="58"/></g>
+</svg>
+        <span>AI-GPL</span>
+        <span class="logo-ver">v1.0</span>
       </a>
       <div class="nav-links">
-        <a href="#why">Why AI-GPL</a>
-        <a href="#pillars">4 Core Pillars</a>
-        <a href="#watermark">Seals &amp; Watermarks</a>
-        <a href="#scorecard">16 GiB Scorecard</a>
-        <a href="#institutions">EU &amp; Dual-License</a>
+        <a href="#why">Rationale</a>
+        <a href="#pillars">Core Provisions</a>
+        <a href="#watermark">Certification Marks</a>
+        <a href="#scorecard">16 GiB Reciprocity</a>
+        <a href="#institutions">Public Sector &amp; EU</a>
         <a href="#adopters">Adopters</a>
       </div>
       <div class="nav-cta">
-        <button class="btn" id="themeToggle" type="button" aria-label="Toggle theme">☀/☾</button>
         <a class="btn" href="https://github.com/ai-gpl/license" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn-primary" href="licenses/1.0/">Read Full License →</a>
+        <a class="btn btn-primary" href="licenses/1.0/">Read License Text</a>
       </div>
     </div>
   </nav>
 
   <header class="hero">
     <div class="container">
-      <div class="pill">
-        <strong>AI-GPL-1.0</strong> · <span>SPDX: <code>LicenseRef-AI-GPL-1.0</code></span> · <span>EU AI Act Art. 53(1)(c) TDM Ready</span>
-      </div>
-      <h1>Open Creation Was Built for Humans.<br><span>Not for Closed AI Monopolies.</span></h1>
+      <span class="kicker">Published 20 December 2026 · Canonical Specification</span>
+      <h1>Open Creation Was Built for Humans.<br><span>Not for Unilateral Closed-AI Extraction.</span></h1>
       <p class="hero-sub">
-        The <strong>Artificial Intelligence General Public License (<code>AI-GPL v1.0</code>)</strong> unites <strong>network copyleft (<code>AGPL</code>)</strong> and an AI-era <strong>Open Human Commons (<code>CC-BY-SA</code> successor)</strong> in one standard: protecting <strong>code, distilled agents, workflows, skills, prompts, books, articles, datasets, 3D assets, art, music, and video</strong> — while requiring commercial foundation-model labs to give back modality-matched <strong><code>&lt;= 16 GiB</code> consumer-GPU open weights</strong>.
+        The <strong>Artificial Intelligence General Public License (<code>AI-GPL v1.0</code>)</strong> unites network copyleft and an open human commons in a single legal instrument — protecting <strong>software, agentic workflows, skills, prompts, books, research, datasets, visual art, audio, and video</strong>, while requiring commercial foundation-model providers to contribute back <strong><code>&lt;= 16 GiB</code> consumer-hardware open weights</strong>.
       </p>
 
       <div class="hero-actions">
-        <a class="btn btn-primary" href="licenses/1.0/">📜 Read AI-GPL v1.0</a>
-        <a class="btn" href="#watermark">🛡️ Download Seals &amp; Media Watermark</a>
-        <a class="btn" href="1.0.txt">⬇ Plain LICENSE.txt</a>
-        <a class="btn" href="https://github.com/ai-gpl/license" target="_blank" rel="noopener">⭐ GitHub</a>
-        <img src="badges/ai-gpl-1.0.svg" alt="license: AI-GPL v1.0" height="24" style="align-self:center;margin-left:0.25rem;">
+        <a class="btn btn-primary" href="licenses/1.0/">Read Canonical License (v1.0)</a>
+        <a class="btn" href="1.0.txt">Download Plain LICENSE.txt</a>
+        <a class="btn" href="#watermark">Official Marks &amp; Watermarks</a>
+        <a class="btn" href="https://github.com/ai-gpl/license" target="_blank" rel="noopener">Working Group Repository</a>
+        <img src="badges/ai-gpl-1.0.svg" alt="license: AI-GPL v1.0" height="20" style="margin-left:0.25rem;">
       </div>
 
       <div class="eras">
         <div class="era-card">
-          <div class="era-year">1989–2001 · Desktop &amp; Web Commons</div>
+          <div class="era-year">1989 – 2001 · Binary &amp; Web Commons</div>
           <div class="era-title">GPL &amp; Creative Commons</div>
-          <p class="era-desc">Protected open binaries and open culture — before closed AI labs scraped both without sharing back.</p>
+          <p class="era-desc">Protected software binaries and open literature before closed foundation models ingested both without reciprocity.</p>
         </div>
         <div class="era-card">
-          <div class="era-year">2007 · Cloud SaaS Era</div>
+          <div class="era-year">2007 · Managed Cloud Era</div>
           <div class="era-title">AGPL — Network Copyleft</div>
-          <p class="era-desc">Closed cloud-wrapper free-riding, but §7 let recipients delete anti-AI addendums.</p>
+          <p class="era-desc">Addressed SaaS wrappers, yet Section 7 permitted downstream recipients to strip non-standard AI clauses.</p>
         </div>
         <div class="era-card active">
-          <div class="era-year">2026 · Sovereign AI &amp; Media Era</div>
-          <div class="era-title">AI-GPL v1.0 — Unified AI Reciprocity</div>
-          <p class="era-desc">Protects code, agents, books, art, audio &amp; video; enforces EU TDM + CMI watermarks &amp; <code>&lt;= 16 GiB</code> GPU reciprocity.</p>
+          <div class="era-year">2026 · Sovereign AI &amp; Knowledge Era</div>
+          <div class="era-title">AI-GPL v1.0 — Reciprocal Commons</div>
+          <p class="era-desc">Protects code, agents, books &amp; media; enforces statutory EU TDM opt-out, CMI marks &amp; <code>&lt;= 16 GiB</code> GPU reciprocity.</p>
         </div>
       </div>
 
       <div class="adopt-box">
         <div class="adopt-tabs">
           <div class="tab-group" role="tablist">
-            <button class="tab-btn active" data-tab="sh" type="button">1-Click (Linux / macOS)</button>
+            <button class="tab-btn active" data-tab="sh" type="button">POSIX Shell (Linux / macOS)</button>
             <button class="tab-btn" data-tab="ps1" type="button">Windows PowerShell</button>
-            <button class="tab-btn" data-tab="badge" type="button">README Badge</button>
-            <button class="tab-btn" data-tab="header" type="button">Source / Skill Header</button>
+            <button class="tab-btn" data-tab="badge" type="button">Markdown Badge</button>
+            <button class="tab-btn" data-tab="header" type="button">File / Colophon Notice</button>
             <button class="tab-btn" data-tab="tdm" type="button">.well-known/tdmrep.json</button>
           </div>
-          <button class="copy-btn" id="copySnippetBtn" type="button">📋 Copy</button>
+          <button class="copy-btn" id="copySnippetBtn" type="button">Copy</button>
         </div>
         <pre class="adopt-pre"><code id="snippetCode">curl -fsSL https://ai-gpl.org/adopt.sh | sh</code></pre>
       </div>
@@ -478,58 +486,58 @@
 
   <section id="why">
     <div class="container">
-      <div class="sec-tag">Why Legacy Licenses Fail in 2026</div>
-      <h2 class="sec-title">Why You Can't Just Tack an "Addendum" Onto AGPLv3</h2>
+      <div class="sec-tag">Legal Rationale</div>
+      <h2 class="sec-title">Why Legacy Software &amp; Content Licenses Fall Short</h2>
       <p class="sec-lead">
-        Developers trying to stop non-reciprocal AI scraping or LLM clone-laundering quickly discover three fatal legal gaps in legacy licenses:
+        Attempting to graft informal "no-AI" riders onto legacy copyleft or Creative Commons licenses fails on three well-documented legal grounds:
       </p>
       <div class="grid-3">
         <div class="card">
-          <span class="card-kicker">Gap 01 · AGPL §7 Self-Destruct</span>
-          <h3>AGPLv3 §7 Lets Anyone Delete Your Addendum</h3>
-          <p>Section 7 of unmodified GPLv3/AGPLv3 explicitly authorizes any recipient to <strong>strip and remove</strong> non-standard restrictions. <code>AI-GPL v1.0</code> closes this in Section 7 by making reciprocity and TDM reservation non-removable core grant conditions.</p>
+          <span class="card-kicker">01 · AGPL Section 7 Severability</span>
+          <h3>Unmodified AGPLv3 Permits Addendum Removal</h3>
+          <p>Section 7 of unmodified GPLv3 and AGPLv3 explicitly authorizes downstream recipients to delete non-standard additional restrictions. <code>AI-GPL v1.0</code> (§7) establishes reciprocity and TDM reservation as non-removable conditions of the primary grant.</p>
         </div>
         <div class="card">
-          <span class="card-kicker">Gap 02 · Prompts, Agents &amp; .md Specs</span>
-          <h3>Prompts, Workflows &amp; Specs Are Today's Source Code</h3>
-          <p>Copycats feed your <code>README.md</code>, architecture docs, system prompts, or distilled workflow graphs into an coding LLM to synthesize a "clean-room" clone and strip credit. <code>AI-GPL v1.0</code> (§0, §2A(4), §5(e), §13) shuts that loophole completely.</p>
+          <span class="card-kicker">02 · Code, Prompts, Books &amp; Media</span>
+          <h3>Unified Coverage Beyond Imperative Code</h3>
+          <p>Modern value resides equally in system prompts, distilled workflows, <code>.md</code> specifications, books, datasets, visual art, and video. <code>AI-GPL v1.0</code> (§0, §1, §2A(4), §5(e)) bars AI-assisted clean-room synthesis and enforces mandatory origin attribution across every medium.</p>
         </div>
         <div class="card">
-          <span class="card-kicker">Gap 03 · Objective Reciprocity</span>
-          <h3>No Vague Politics — Pure Technical Reciprocity</h3>
-          <p>Instead of subjective "ethical" clauses that scare away startups or EU agencies, <code>AI-GPL v1.0</code> uses a measurable benchmark: commercial frontier model labs must maintain 2 permissive <code>&lt;= 16 GiB</code> VRAM open-weight models per 12 months.</p>
+          <span class="card-kicker">03 · Measurable Technical Standard</span>
+          <h3>Objective Reciprocity Rather Than Vague Field Bans</h3>
+          <p>Subjective "ethical" restrictions create legal uncertainty for public administrations and enterprises. <code>AI-GPL v1.0</code> applies a verifiable technical threshold solely to commercial foundation-model providers: two permissive <code>&lt;= 16 GiB</code> open-weight models per year.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="pillars">
+  <section id="pillars" class="alt">
     <div class="container">
-      <div class="sec-tag">Architecture of AI-GPL v1.0</div>
-      <h2 class="sec-title">Four Pillars Built for Builders, Agent Creators &amp; Sovereign Hardware</h2>
+      <div class="sec-tag">Structure of the License</div>
+      <h2 class="sec-title">Four Core Provisions</h2>
       <p class="sec-lead">
-        Every developer, researcher, university, public institution, and company building apps or services enjoys 100% royalty-free network-copyleft freedom. Only extractive closed-model monopolies that hoard intelligence are excluded.
+        All readers, creators, researchers, universities, public institutions, startups, and enterprises enjoy royalty-free copyleft freedom. Only non-reciprocal commercial foundation-model providers are excluded.
       </p>
       <div class="grid-2">
         <div class="card">
-          <span class="card-kicker">Sections 0, 1, 2A(4)–(5), 5(e) &amp; 13</span>
-          <h3>1. Unified Protection for Code, Agents, Books, Content, Art, Audio &amp; Video</h3>
-          <p>Protects software, GPU kernels, distilled agents, workflows, skills, prompts, <strong>books, articles, courses, datasets, illustrations, photography, 3D assets, music, speech, and video</strong>. For prose and media, sharing the unencrypted text or published master file satisfies source rules — never forcing creators to disclose private drafts or DAW/video timelines.</p>
+          <span class="card-kicker">Sections 0, 1, 2A(4), 5(e) &amp; 13</span>
+          <h3>1. Code, Agents, Workflows, Books &amp; Media on Equal Footing</h3>
+          <p>Covers software, GPU kernels, protocol-neutral agentic apps, workflows, skills, system prompts, books, articles, datasets, 3D assets, audio, and video. For literary and media works (§1(b)), providing the unencrypted readable text or published master file satisfies source obligations — never compelling disclosure of private drafts or proprietary editing timelines.</p>
         </div>
         <div class="card">
           <span class="card-kicker">Sections 0 &amp; 2(1)–(2)</span>
           <h3>2. Modality-Matched <code>&lt;= 16 GiB</code> Consumer-GPU Reciprocity</h3>
-          <p>Closed text, code, image, video, audio, and music model labs may train on <code>AI-GPL v1.0</code> works <strong>if and only if</strong> they maintain at least <strong>two (2) updated, permissively licensed (<code>Apache-2.0</code> / <code>MIT</code> / <code>BSD</code>) models per 12 months in their monetized modality</strong> (<code>&gt;= 4B</code> params for LLM/code/multimodal, <code>&gt;= 1B</code> for image/video/audio/3D) runnable in <code>&lt;= 16 GiB</code> single-GPU VRAM.</p>
+          <p>Commercial foundation-model providers (across language, code, multimodal, image, video, audio, or 3D) may train on covered works <strong>if and only if</strong> they maintain at least <strong>two updated, permissively licensed (<code>Apache-2.0</code> / <code>MIT</code> / <code>BSD</code>) open-weight models per rolling 12 months in their monetized modality</strong> (<code>&gt;= 4B</code> params for LLM/code, <code>&gt;= 1B</code> for native image/video/audio/3D) runnable within <code>&lt;= 16 GiB</code> single-GPU VRAM.</p>
         </div>
         <div class="card">
-          <span class="card-kicker">Section 2A + TDM &amp; Statutory CMI Watermarks</span>
-          <h3>3. Statutory EU AI Act TDM Opt-Out &amp; Anti-Watermark-Stripping (CMI)</h3>
-          <p>Pairs <strong>EU AI Act Art. 53(1)(c)</strong> &amp; <strong>EU DSM Art. 4(3)</strong> TDM reservation (via <code>.well-known/tdmrep.json</code> and embedded <code>XMP</code>/<code>IPTC</code>/<code>MP4</code>/<code>PDF</code> tags) with statutory <strong>Copyright Management Information (CMI)</strong> protection (<strong>WIPO Art. 12 · 17 U.S.C. § 1202 · EU Dir. 2001/29/EC Art. 7</strong>) so cropping or inpainting over an <code>AI-GPL</code> watermark is an independent statutory violation.</p>
+          <span class="card-kicker">Section 2A · EU AI Act &amp; WIPO CMI</span>
+          <h3>3. Statutory EU TDM Reservation &amp; CMI Watermark Protection</h3>
+          <p>Enforces an express machine- and human-readable Text and Data Mining opt-out under <strong>Directive (EU) 2019/790 Art. 4(3)</strong> and <strong>Regulation (EU) 2024/1689 (EU AI Act) Art. 53(1)(c)</strong>, while protecting the official <code>[(ɔ)AI]</code> monogram and ghost watermarks as statutory <strong>Copyright Management Information (CMI)</strong> (WIPO Art. 12 · 17 U.S.C. § 1202 · Dir. 2001/29/EC Art. 7).</p>
         </div>
         <div class="card">
           <span class="card-kicker">Sections 1, 2(3) &amp; 17</span>
-          <h3>4. Hardware SDK Safe Harbor, EU Public-Institution Safe Harbor &amp; Dual-Licensing</h3>
-          <p>Expressly classifies <strong>CUDA, ROCm/HIP, Apple Metal, Vulkan/OpenCL, oneAPI, and WebView2</strong> as linkable System Libraries (§1). Grants unconditional internal safe harbor and clean API/IPC/SSO boundaries to the <strong>European Commission</strong> and public bodies (§2(3)), while reserving turnkey <strong>Commercial Enterprise</strong> &amp; commissioned <strong><code>EUPL-1.2</code></strong> dual-licensing (§17(3)).</p>
+          <h3>4. System Library Clarity, EU Public-Institution Safe Harbor &amp; Dual-Licensing</h3>
+          <p>Classifies <strong>CUDA, ROCm/HIP, Apple Metal, Vulkan/OpenCL, oneAPI, and WebView2</strong> as linkable System Libraries (§1). Guarantees unconditional internal deployment and clean API/IPC/SSO boundaries for European Union and national public institutions (§2(3)), while reserving commercial enterprise and commissioned <strong><code>EUPL-1.2</code></strong> dual-licensing (§17(3)).</p>
         </div>
       </div>
     </div>
@@ -537,60 +545,62 @@
 
   <section id="watermark">
     <div class="container">
-      <div class="sec-tag">Visual Certification &amp; Statutory CMI Protection</div>
-      <h2 class="sec-title">Official <code>AI-GPL</code> Certification Seals &amp; Media Watermarks</h2>
+      <div class="sec-tag">Copyright Management Information (Section 2A(5))</div>
+      <h2 class="sec-title">Official <code>[(ɔ)AI]</code> Certification Mark &amp; Media Watermarks</h2>
       <p class="sec-lead">
-        Stamp your books, PDFs, articles, photographs, illustrations, 3D renders, and videos. Under <strong>Section 2A(5)</strong>, every official <code>AI-GPL</code> seal and corner watermark is protected <strong>Copyright Management Information (CMI)</strong> (WIPO Art. 12 · 17 U.S.C. § 1202 · EU Dir. 2001/29/EC Art. 7) — cropping, blurring, or stripping it during dataset scraping triggers statutory CMI liability.
+        Under Section 2A(5), stamping the standalone <code>[(ɔ)AI]</code> monogram (with zero extra text), the subtle corner ghost watermark, or the full colophon seal incorporates <code>AI-GPL-1.0</code> and its statutory EU TDM reservation by reference. Removing, cropping, or inpainting over it during dataset ingestion constitutes a CMI violation.
       </p>
-      <div class="grid-2" style="margin-bottom:1.35rem;">
-        <div class="card" style="background:#0f172a;border-color:#2e3b5e;">
-          <span class="card-kicker">Canonical Monogram &amp; Barely-Visible Corner Ghost Watermark</span>
-          <h3 style="color:#f8fafc;">Standalone <code>[(ɔ)AI]</code> Mark &amp; Media Ghost Overlay</h3>
-          <p style="color:#94a3b8;margin-bottom:1rem;">Under <strong>Section 2A(5)</strong>, the standalone interlocked Copyleft-<code>AI</code> monogram alone (zero extra text) is legally recognized CMI shorthand incorporating <code>AI-GPL-1.0</code> &amp; EU TDM opt-out.</p>
-          <div style="padding:1.15rem 1.4rem;border-radius:10px;background:linear-gradient(110deg,#090d1a 0%,#164e63 50%,#f1f5f9 100%);display:flex;justify-content:space-around;align-items:center;gap:1rem;margin-bottom:1rem;">
-            <div style="text-align:center;"><img src="marks/ai-gpl-mark-dark.svg" alt="AI-GPL Dark Mark" height="44"><div style="font-size:10px;color:#cbd5e1;margin-top:4px;">Dark Mark</div></div>
-            <div style="text-align:center;"><img src="marks/ai-gpl-icon.svg" alt="AI-GPL App Icon" width="44" height="44"><div style="font-size:10px;color:#cbd5e1;margin-top:4px;">Square Icon</div></div>
-            <div style="text-align:center;"><img src="marks/ai-gpl-watermark-ghost.png" alt="AI-GPL Ghost Watermark" height="28"><div style="font-size:10px;color:#1e293b;font-weight:700;margin-top:6px;">Corner Ghost</div></div>
+      <div class="grid-2" style="margin-bottom:1.25rem;">
+        <div class="card">
+          <span class="card-kicker">Print, Books, PDFs &amp; Web</span>
+          <h3>Standalone <code>[(ɔ)AI]</code> Monogram &amp; Book Colophon Seals</h3>
+          <p style="margin-bottom:1rem;">Clean black-ink vector marks for books, academic papers, documentation headers, and print copyright colophons.</p>
+          <div style="padding:1.1rem;border:1px solid var(--border-light);border-radius:5px;background:var(--bg-alt);display:flex;align-items:center;gap:1.25rem;flex-wrap:wrap;margin-bottom:1rem;">
+            <img src="marks/ai-gpl-mark-light.svg" alt="AI-GPL Canonical Print Mark" height="44">
+            <img src="marks/ai-gpl-seal-light.svg" alt="AI-GPL Light Colophon Seal" width="275" style="max-width:100%;">
           </div>
           <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
-            <a class="btn" href="marks/ai-gpl-watermark-ghost.png" download>⬇ Corner Ghost PNG</a>
-            <a class="btn" href="marks/ai-gpl-mark-dark.svg" download>⬇ Dark Mark SVG</a>
-            <a class="btn" href="marks/ai-gpl-icon.svg" download>⬇ Square Icon SVG</a>
-            <a class="btn" href="marks/ai-gpl-seal-dark.svg" download>⬇ Dark Seal SVG</a>
+            <a class="btn" href="marks/ai-gpl-mark-light.svg" download>Print Mark (SVG)</a>
+            <a class="btn" href="marks/ai-gpl-mark-light.png" download>Print Mark (PNG)</a>
+            <a class="btn" href="marks/ai-gpl-seal-light.svg" download>Colophon Seal (SVG)</a>
+            <a class="btn" href="marks/ai-gpl-stamp-mono.svg" download>1-Color Ink Stamp (SVG)</a>
           </div>
         </div>
 
-        <div class="card" style="background:#f8fafc;border-color:#cbd5e1;color:#1e293b;">
-          <span class="card-kicker" style="background:#ede9fe;color:#5b21b6;">Books, PDFs, Academic Papers &amp; Print</span>
-          <h3 style="color:#0f172a;">Print <code>[(ɔ)AI]</code> Stamp &amp; Full Book Colophon Seals</h3>
-          <p style="color:#475569;margin-bottom:0.9rem;">Stamp the compact black-ink monogram on covers, cards, and UI footers, or place the full colophon seal on copyright pages.</p>
-          <div style="display:flex;align-items:center;gap:1.1rem;margin-bottom:0.85rem;flex-wrap:wrap;">
-            <img src="marks/ai-gpl-mark-light.svg" alt="AI-GPL Print Mark" height="46">
-            <img src="marks/ai-gpl-seal-light.svg" alt="AI-GPL Light Book Seal" width="275" style="max-width:100%;">
+        <div class="card">
+          <span class="card-kicker">Photography, Illustration, 3D &amp; Video</span>
+          <h3>Non-Invasive Corner Ghost Watermark &amp; Dark Assets</h3>
+          <p style="margin-bottom:1rem;">Bipolar glass-embossed RGBA overlay (<code>16%–24%</code> contrast) engineered to remain discreet on both bright paper and dark video frames.</p>
+          <div style="padding:1.1rem 1.35rem;border:1px solid var(--border);border-radius:5px;background:linear-gradient(105deg,#0b192c 0%,#1e3a5f 48%,#f1f5f9 100%);display:flex;justify-content:space-around;align-items:center;gap:1rem;margin-bottom:1rem;">
+            <div style="text-align:center;"><img src="marks/ai-gpl-mark-dark.svg" alt="AI-GPL White Mark" height="40"><div style="font-size:10px;color:#cbd5e1;margin-top:4px;">White Mark</div></div>
+            <div style="text-align:center;"><img src="marks/ai-gpl-icon.svg" alt="AI-GPL Civic Square Icon" width="42" height="42"><div style="font-size:10px;color:#cbd5e1;margin-top:4px;">Civic Icon</div></div>
+            <div style="text-align:center;"><img src="marks/ai-gpl-watermark-ghost.png" alt="AI-GPL Corner Ghost Watermark" height="26"><div style="font-size:10px;color:#1e293b;font-weight:700;margin-top:6px;">24px Ghost</div></div>
           </div>
           <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
-            <a class="btn" style="background:#fff;color:#0f172a;border-color:#94a3b8;" href="marks/ai-gpl-mark-light.svg" download>⬇ Print Mark SVG</a>
-            <a class="btn" style="background:#fff;color:#0f172a;border-color:#94a3b8;" href="marks/ai-gpl-mark-light.png" download>⬇ Print Mark PNG</a>
-            <a class="btn" style="background:#fff;color:#0f172a;border-color:#94a3b8;" href="marks/ai-gpl-seal-light.svg" download>⬇ Light Seal SVG</a>
-            <a class="btn" style="background:#fff;color:#0f172a;border-color:#94a3b8;" href="marks/ai-gpl-stamp-mono.svg" download>⬇ Mono Colophon SVG</a>
+            <a class="btn" href="marks/ai-gpl-watermark-ghost.png" download>Corner Ghost (PNG)</a>
+            <a class="btn" href="marks/ai-gpl-mark-dark.svg" download>White Mark (SVG)</a>
+            <a class="btn" href="marks/ai-gpl-icon.svg" download>Square Icon (SVG)</a>
+            <a class="btn" href="marks/ai-gpl-seal-dark.svg" download>Dark Seal (SVG)</a>
           </div>
         </div>
       </div>
 
       <div class="card">
-        <h3>1-Command Video Corner Ghost Watermark + Embedded TDM Metadata (<code>ffmpeg</code>)</h3>
-        <p style="margin-bottom:0.7rem;">Overlay the barely-visible <code>24px</code> <code>[(ɔ)AI]</code> corner ghost mark onto any video while embedding machine-readable <code>AI-GPL-1.0</code> TDM reservation metadata:</p>
-        <pre class="adopt-pre" style="border-radius:9px;border:1px solid var(--border);"><code>ffmpeg -i input.mp4 -i ai-gpl-watermark-ghost.png -filter_complex "[1:v]scale=-1:24[wm];[0:v][wm]overlay=W-w-18:H-h-14"   -metadata copyright="Licensed under AI-GPL-1.0 (https://ai-gpl.org/licenses/1.0) - No Closed-AI Training (TDM Reserved)"   -c:a copy output_aigpl.mp4</code></pre>
+        <h3>Video Corner Ghost Overlay &amp; Container TDM Metadata (<code>ffmpeg</code>)</h3>
+        <p style="margin-bottom:0.65rem;">Apply the discreet <code>24px</code> corner ghost mark and embed machine-readable <code>AI-GPL-1.0</code> TDM reservation headers in one command:</p>
+        <pre class="adopt-pre" style="border-radius:5px;"><code>ffmpeg -i input.mp4 -i ai-gpl-watermark-ghost.png -filter_complex "[1:v]scale=-1:24[wm];[0:v][wm]overlay=W-w-18:H-h-14" \
+  -metadata copyright="Licensed under AI-GPL-1.0 (https://ai-gpl.org/licenses/1.0) - No Closed-AI Training (TDM Reserved)" \
+  -c:a copy output_aigpl.mp4</code></pre>
       </div>
     </div>
   </section>
 
-  <section id="scorecard">
+  <section id="scorecard" class="alt">
     <div class="container">
-      <div class="sec-tag">Objective Compliance Matrix</div>
-      <h2 class="sec-title">Live <code>&lt;= 16 GiB</code> Consumer-GPU Reciprocity Scorecard</h2>
+      <div class="sec-tag">Objective Compliance Reference</div>
+      <h2 class="sec-title">Modality-Matched <code>&lt;= 16 GiB</code> Consumer-GPU Reciprocity Matrix</h2>
       <p class="sec-lead">
-        Applies <em>solely</em> to Commercial Foundation Model Providers that pretrain and monetize closed proprietary foundation/coding models. Independent developers, startups, universities, public institutions, and enterprises building software or agents on top of APIs or open weights are <strong>always Eligible Licensees</strong>.
+        Applies solely to Commercial Foundation Model Providers monetizing proprietary foundation models. Independent creators, publishers, developers, universities, public institutions, and enterprises building software or content are unconditionally Eligible Licensees.
       </p>
       <div class="table-wrap">
         <table>
@@ -598,58 +608,58 @@
             <tr>
               <th>Commercial Foundation Model Provider</th>
               <th>&ge; 2 Updated &le; 16 GiB Permissive Open Models (12m)</th>
-              <th>Lawful Pretraining &amp; Kernel Research Uncensored</th>
-              <th>AI-GPL v1.0 Eligibility (Dec 2026)</th>
+              <th>Lawful Pretraining &amp; Systems Research Uncensored</th>
+              <th>AI-GPL v1.0 Status (Dec 2026)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>Alibaba (<code>Qwen</code> / <code>Wan</code>)</strong></td>
-              <td>✅ Yes (<code>Apache-2.0</code> LLM, Vision &amp; Video <code>&lt;= 16 GiB</code> tiers)</td>
-              <td>✅ Yes</td>
-              <td><span class="status-ok">✓ Eligible Licensee</span></td>
+              <td>Yes — <code>Apache-2.0</code> language, vision &amp; video <code>&lt;= 16 GiB</code> tiers</td>
+              <td>Yes</td>
+              <td><span class="status-ok">Eligible Licensee</span></td>
             </tr>
             <tr>
               <td><strong>Google (<code>Gemma</code>)</strong></td>
-              <td>✅ Yes (Updated <code>&lt;= 16 GiB</code> open-weight releases)</td>
-              <td>✅ Yes</td>
-              <td><span class="status-ok">✓ Eligible Licensee</span></td>
+              <td>Yes — updated <code>&lt;= 16 GiB</code> open-weight releases</td>
+              <td>Yes</td>
+              <td><span class="status-ok">Eligible Licensee</span></td>
             </tr>
             <tr>
               <td><strong>DeepSeek</strong></td>
-              <td>✅ Yes (<code>MIT</code> / permissive open-weight releases)</td>
-              <td>✅ Yes</td>
-              <td><span class="status-ok">✓ Eligible Licensee</span></td>
+              <td>Yes — <code>MIT</code> / permissive open-weight releases</td>
+              <td>Yes</td>
+              <td><span class="status-ok">Eligible Licensee</span></td>
             </tr>
             <tr>
               <td><strong>NVIDIA (<code>Nemotron</code>)</strong></td>
-              <td>✅ Yes (Open-weight <code>&lt;= 16 GiB</code> tiers)</td>
-              <td>✅ Yes</td>
-              <td><span class="status-ok">✓ Eligible Licensee</span></td>
+              <td>Yes — open-weight <code>&lt;= 16 GiB</code> tiers</td>
+              <td>Yes</td>
+              <td><span class="status-ok">Eligible Licensee</span></td>
             </tr>
             <tr>
               <td><strong>Mistral AI</strong></td>
-              <td>✅ Yes (<code>Apache-2.0</code> consumer-GPU releases)</td>
-              <td>✅ Yes</td>
-              <td><span class="status-ok">✓ Eligible Licensee</span></td>
+              <td>Yes — <code>Apache-2.0</code> consumer-GPU releases</td>
+              <td>Yes</td>
+              <td><span class="status-ok">Eligible Licensee</span></td>
             </tr>
             <tr>
               <td><strong>OpenAI (<code>GPT</code> / <code>Codex</code> / <code>Sora</code>)</strong></td>
-              <td>❌ Not met in rolling 12 months</td>
-              <td>⚠️ Restricted</td>
-              <td><span class="status-no">✕ Excluded · Zero License &amp; TDM Opt-Out</span></td>
+              <td>Not met in preceding 12 calendar months</td>
+              <td>Restricted</td>
+              <td><span class="status-no">Excluded · Zero License &amp; TDM Opt-Out</span></td>
             </tr>
             <tr>
               <td><strong>Anthropic, PBC (<code>Claude</code> / <code>Claude Code</code>)</strong></td>
-              <td>❌ <strong>0 open-weight models released</strong></td>
-              <td>❌ Blocks pretraining &amp; systems-AI help</td>
-              <td><span class="status-no">✕ Expressly Excluded · Zero License &amp; TDM Opt-Out</span></td>
+              <td><strong>0 open-weight models released</strong></td>
+              <td>Blocks pretraining &amp; systems-AI assistance</td>
+              <td><span class="status-no">Expressly Excluded · Zero License &amp; TDM Opt-Out</span></td>
             </tr>
             <tr>
-              <td><strong>Closed Media Labs (<code>Midjourney</code>, <code>Runway</code>, <code>Suno</code>, <code>Udio</code>, <code>ElevenLabs</code>)</strong></td>
-              <td>❌ <strong>0 permissive <code>&lt;= 16 GiB</code> models in modality</strong></td>
+              <td><strong>Closed Media Providers (<code>Midjourney</code>, <code>Runway</code>, <code>Suno</code>, <code>Udio</code>, <code>ElevenLabs</code>)</strong></td>
+              <td><strong>0 permissive <code>&lt;= 16 GiB</code> models in monetized modality</strong></td>
               <td>N/A</td>
-              <td><span class="status-no">✕ Excluded · Zero License, TDM &amp; CMI Bar</span></td>
+              <td><span class="status-no">Excluded · Zero License, TDM &amp; CMI Bar</span></td>
             </tr>
           </tbody>
         </table>
@@ -659,66 +669,66 @@
 
   <section id="institutions">
     <div class="container">
-      <div class="sec-tag">Procurement &amp; Sustainability</div>
-      <h2 class="sec-title">Zero-Friction for European Institutions (<code>EC</code>) &amp; Commercial Dual-Licensing</h2>
+      <div class="sec-tag">European Public Sector &amp; Governance</div>
+      <h2 class="sec-title">Public-Institution Procurement (<code>EUPL-1.2</code>) &amp; Open RFC Stewardship</h2>
       <p class="sec-lead">
-        Open-source maintainers deserve to get paid for institutional customization and proprietary enterprise embedding without legal friction.
+        Designed for frictionless adoption inside European Union institutions, national ministries, public universities, and commercial dual-licensing workflows.
       </p>
       <div class="grid-2">
         <div class="card">
-          <span class="card-kicker">European Union &amp; Public Sector</span>
-          <h3>Ready for European Commission &amp; Ministry Procurement</h3>
-          <p>Under <strong>Section 2(3)</strong>, every EU institution, agency, ministry, and public university can evaluate and deploy internally right away with zero risk to confidential institutional data or separate SSO/database systems — and Original Copyright Holders can deliver paid custom contracts directly under the EU's pre-approved <strong><code>EUPL-1.2</code></strong> (<a href="https://github.com/ai-gpl/license/blob/main/DUAL_LICENSING_GUIDE.md" target="_blank" rel="noopener">Read Dual-Licensing Guide →</a>).</p>
+          <span class="card-kicker">Section 2(3) &amp; Section 17</span>
+          <h3>European Institutions (<code>EC</code>) &amp; Commercial Dual-Licensing</h3>
+          <p>Every European Union institution, agency, national ministry, library, and university enjoys immediate internal deployment safe harbor with clean API/IPC/SSO boundaries (§2(3)) and EU civil-law liability alignment (§17(1)). Original Copyright Holders may deliver commissioned institutional editions directly under <strong><code>EUPL-1.2</code></strong> or commercial enterprise agreements (<a href="https://github.com/ai-gpl/license/blob/main/DUAL_LICENSING_GUIDE.md" target="_blank" rel="noopener">Dual-Licensing &amp; Procurement Guide →</a>).</p>
         </div>
         <div class="card">
-          <span class="card-kicker">Open Governance · Section 14</span>
-          <h3 id="rfc">Open Community Stewardship &amp; Public RFC for <code>v1.1</code></h3>
-          <p>Initiated by Tino Bruno for the <strong>AI-GPL Open Working Group</strong>, <code>AI-GPL</code> welcomes peer review from OSS maintainers, agent/skill creators, and IP scholars. Published numbered versions (<code>v1.0</code>) are <strong>permanently immutable and never voided</strong> when future RFC revisions are ratified (<a href="https://github.com/ai-gpl/license/blob/main/RFC_PROCESS.md" target="_blank" rel="noopener">View RFC Charter &amp; Propose Edits →</a>).</p>
+          <span class="card-kicker">Section 14 · Open Working Group</span>
+          <h3 id="rfc">Public Request-for-Comments (RFC) &amp; Version Immutability</h3>
+          <p>Stewarded openly by the <strong>AI-GPL Open Working Group</strong> (initiated by Tino Bruno), welcoming technical and legal review from maintainers, authors, artists, and IP scholars. Ratified numbered versions (<code>v1.0</code>) remain permanently immutable at their canonical URIs and are never retroactively invalidated (<a href="https://github.com/ai-gpl/license/blob/main/RFC_PROCESS.md" target="_blank" rel="noopener">Governance &amp; RFC Charter →</a>).</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="adopters">
+  <section id="adopters" class="alt">
     <div class="container">
-      <div class="sec-tag">Ecosystem</div>
-      <h2 class="sec-title">Official <code>AI-GPL v1.0</code> Adopters</h2>
+      <div class="sec-tag">Registry</div>
+      <h2 class="sec-title">Adopting Projects &amp; Works</h2>
       <p class="sec-lead">
-        Bare-metal runtimes, autonomous agent studios, skills, workflows, and research repositories safeguarded by <code>AI-GPL v1.0</code>.
+        Software runtimes, autonomous agent studios, open publications, and media repositories governed by <code>AI-GPL v1.0</code>.
       </p>
-      <div class="table-wrap" style="margin-bottom:1.25rem;">
+      <div class="table-wrap" style="margin-bottom:1.15rem;">
         <table>
           <thead>
             <tr>
               <th>#</th>
-              <th>Project</th>
-              <th>Description</th>
-              <th>License Posture</th>
+              <th>Project / Work</th>
+              <th>Scope</th>
+              <th>Licensing</th>
             </tr>
           </thead>
           <tbody>
             <tr>
               <td><strong>01</strong></td>
               <td><a href="https://github.com/tinobruno/MinnieTheMoEcher" target="_blank" rel="noopener"><strong>MinnieTheMoEcher</strong></a></td>
-              <td>Zero-Dependency C++17 Bare-Metal AI Runtime (<code>CUDA</code> · <code>ROCm</code> · <code>Metal</code> · <code>CPU</code>), Authenticated Live Browser, 3D/Creative Workbench &amp; Visual Multi-Agent Studio — embeds <code>AI-GPL-1.0</code> automatically to protect user-published Agents &amp; Apps.</td>
-              <td><code>AI-GPL-1.0</code> + Enterprise / <code>EUPL-1.2</code></td>
+              <td>Zero-Dependency C++17 Bare-Metal AI Runtime (<code>CUDA</code> · <code>ROCm</code> · <code>Metal</code> · <code>CPU</code>), Authenticated Live Browser, 3D/Creative Workbench &amp; Visual Multi-Agent Studio — embeds <code>AI-GPL-1.0</code> &amp; CMI metadata automatically for user-published Agents, Apps &amp; Media.</td>
+              <td><code>AI-GPL-1.0</code> / Enterprise &amp; <code>EUPL-1.2</code></td>
             </tr>
           </tbody>
         </table>
       </div>
-      <a class="btn" href="https://github.com/ai-gpl/license/blob/main/ADOPTERS.md" target="_blank" rel="noopener">+ Add Your Repository, Agent, or Skill via Pull Request →</a>
+      <a class="btn" href="https://github.com/ai-gpl/license/blob/main/ADOPTERS.md" target="_blank" rel="noopener">Register a Project or Publication via Pull Request →</a>
     </div>
   </section>
 
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong>AI-GPL Open Working Group</strong> · Canonical domain: <a href="https://ai-gpl.org">https://ai-gpl.org</a> (mirror: <code>aigpl.org</code>)<br>
-        Everyone is permitted to copy and distribute verbatim copies of the <code>AI-GPL-1.0</code> license document and apply it to their works.<br>
-        <em>Independent sovereign-AI license — not affiliated with or endorsed by the Free Software Foundation (FSF) or Open Source Initiative (OSI).</em>
+        <strong>AI-GPL Open Working Group</strong> · Canonical URI: <a href="https://ai-gpl.org">https://ai-gpl.org</a> (mirror: <code>aigpl.org</code>)<br>
+        Verbatim copying and distribution of the <code>AI-GPL-1.0</code> license document is permitted worldwide.<br>
+        <span>Independent sovereign-AI license standard — not affiliated with or endorsed by the Free Software Foundation (FSF), Open Source Initiative (OSI), or European Union institutions.</span>
       </div>
       <div>
-        <a href="licenses/1.0/">HTML License</a> ·
+        <a href="licenses/1.0/">Canonical HTML</a> ·
         <a href="1.0.txt">Plain 1.0.txt</a> ·
         <a href=".well-known/tdmrep.json">tdmrep.json</a> ·
         <a href="badges/ai-gpl-1.0.svg">SVG Badge</a> ·
@@ -733,7 +743,7 @@
         sh: "curl -fsSL https://ai-gpl.org/adopt.sh | sh",
         ps1: "irm https://ai-gpl.org/adopt.ps1 | iex",
         badge: "[![License: AI-GPL v1.0](https://ai-gpl.org/badges/ai-gpl-1.0.svg)](https://ai-gpl.org/licenses/1.0)",
-        header: "Copyright (C) 2026 <Author Name>\nSPDX-License-Identifier: LicenseRef-AI-GPL-1.0\n\nLicensed under the Artificial Intelligence General Public License v1.0 (https://ai-gpl.org/licenses/1.0).\nSTRICTLY NO LICENSE & STATUTORY EU TDM OPT-OUT (Dir. 2019/790 Art. 4(3) & EU AI Act Art. 53(1)(c))\nfor Anthropic, PBC and any Commercial Foundation Model Provider failing the <= 16 GiB Consumer-GPU\nOpen-Weight Reciprocity Standard.",
+        header: "Copyright (C) 2026 <Author / Creator Name>\nSPDX-License-Identifier: LicenseRef-AI-GPL-1.0\n\nLicensed under the Artificial Intelligence General Public License v1.0 (https://ai-gpl.org/licenses/1.0).\nSTRICTLY NO LICENSE & STATUTORY EU TDM OPT-OUT (Dir. 2019/790 Art. 4(3) & EU AI Act Art. 53(1)(c))\nfor Anthropic, PBC and any Commercial Foundation Model Provider failing the Modality-Matched\n<= 16 GiB Consumer-GPU Open-Weight Reciprocity Standard.",
         tdm: '[\n  {\n    "location": "/",\n    "tdm-reservation": 1,\n    "tdm-policy": "https://ai-gpl.org/licenses/1.0"\n  }\n]'
       };
       const codeEl = document.getElementById('snippetCode');
@@ -748,16 +758,9 @@
         const btn = this;
         try {
           await navigator.clipboard.writeText(codeEl.textContent);
-          btn.textContent = '✓ Copied!';
-          setTimeout(() => btn.textContent = '📋 Copy', 1800);
+          btn.textContent = 'Copied';
+          setTimeout(() => btn.textContent = 'Copy', 1800);
         } catch (e) {}
-      });
-      const saved = localStorage.getItem('aigpl_theme');
-      if (saved) document.documentElement.setAttribute('data-theme', saved);
-      document.getElementById('themeToggle').addEventListener('click', () => {
-        const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-        document.documentElement.setAttribute('data-theme', next);
-        localStorage.setItem('aigpl_theme', next);
       });
     })();
   </script>

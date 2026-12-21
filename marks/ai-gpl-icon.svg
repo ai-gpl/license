@@ -1,17 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="AI-GPL">
   <title>AI-GPL (https://ai-gpl.org)</title>
-  <defs>
-    <linearGradient id="bgSq" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1e1b4b"/>
-      <stop offset="55%" stop-color="#2e1065"/>
-      <stop offset="100%" stop-color="#090d18"/>
-    </linearGradient>
-    <linearGradient id="rimSq" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-  </defs>
-  <rect x="3" y="3" width="122" height="122" rx="28" fill="url(#bgSq)" stroke="url(#rimSq)" stroke-width="4"/>
+  <rect x="2" y="2" width="124" height="124" rx="24" fill="#0f3d91"/>
   <g transform="translate(10, 36) scale(0.5192)">
     
     <g fill="none" stroke="#ffffff" stroke-width="11.0">
