@@ -1,27 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="AI-GPL Sovereign Certification Emblem">
-  <title>AI-GPL Sovereign Certification Emblem</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512" role="img" aria-label="AI-GPL">
+  <title>AI-GPL (https://ai-gpl.org)</title>
   <defs>
-    <linearGradient id="shieldGrad" x1="16" y1="8" x2="112" y2="121" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgSq" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#1e1b4b"/>
-      <stop offset="55%" stop-color="#3b0764"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#2e1065"/>
+      <stop offset="100%" stop-color="#090d18"/>
     </linearGradient>
-    <linearGradient id="rimGrad" x1="16" y1="8" x2="112" y2="121" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#c4b5fd"/>
-      <stop offset="50%" stop-color="#8b5cf6"/>
+    <linearGradient id="rimSq" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a78bfa"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
   </defs>
-  
-    <path d="M64 8 L112 25 V61 C112 93 90.5 113.5 64 121 C37.5 113.5 16 93 16 61 V25 Z"
-          fill="url(#shieldGrad)" stroke="url(#rimGrad)" stroke-width="5.5" stroke-linejoin="round"/>
-    <path d="M64 16.5 L103.5 30.5 V60.5 C103.5 87.5 85.5 105 64 112 C42.5 105 24.5 87.5 24.5 60.5 V30.5 Z"
-          fill="none" stroke="url(#rimGrad)" stroke-opacity="0.28" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M42.4 76.5 A25.5 25.5 0 1 0 42.4 49.5"
-          fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round"/>
-    <path d="M35.5 56.5 L42.0 47.5 L51.5 53.0"
-          fill="none" stroke="#ffffff" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M64 47.5 L68.3 58.7 L79.5 63 L68.3 67.3 L64 78.5 L59.7 67.3 L48.5 63 L59.7 58.7 Z"
-          fill="#38bdf8"/>
+  <rect x="3" y="3" width="122" height="122" rx="28" fill="url(#bgSq)" stroke="url(#rimSq)" stroke-width="4"/>
+  <g transform="translate(10, 36) scale(0.5192)">
     
+    <g fill="none" stroke="#ffffff" stroke-width="11.0">
+      <rect x="8" y="8" width="192" height="92" rx="46" ry="46"/>
+      <circle cx="54" cy="54" r="46"/>
+      <path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/>
+    </g>
+    <g fill="#ffffff">
+      <path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/>
+      <rect x="158.5" y="25" width="11.8" height="58"/>
+    </g>
+    
+  </g>
 </svg>

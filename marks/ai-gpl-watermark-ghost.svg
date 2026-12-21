@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 108" width="208" height="108" role="img" aria-label="AI-GPL Protected Work">
+  <title>AI-GPL-1.0 Protected (https://ai-gpl.org/licenses/1.0)</title>
+  <!-- Subtle dark emboss layer (~16% visibility on bright white paper, 0% on dark scenes) -->
+  <g opacity="0.16" transform="translate(0, 1.4)">
+    
+    <g fill="none" stroke="#0f172a" stroke-width="12.5">
+      <rect x="8" y="8" width="192" height="92" rx="46" ry="46"/>
+      <circle cx="54" cy="54" r="46"/>
+      <path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/>
+    </g>
+    <g fill="#0f172a">
+      <path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/>
+      <rect x="158.5" y="25" width="11.8" height="58"/>
+    </g>
+    
+  </g>
+  <!-- Subtle white glass layer (~24% visibility on dark & colorful scenes, 0% on pure white) -->
+  <g opacity="0.24">
+    
+    <g fill="none" stroke="#ffffff" stroke-width="10.5">
+      <rect x="8" y="8" width="192" height="92" rx="46" ry="46"/>
+      <circle cx="54" cy="54" r="46"/>
+      <path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/>
+    </g>
+    <g fill="#ffffff">
+      <path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/>
+      <rect x="158.5" y="25" width="11.8" height="58"/>
+    </g>
+    
+  </g>
+</svg>

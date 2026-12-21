@@ -1,37 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 186 36" width="186" height="36" role="img" aria-label="AI-GPL 1.0 Subtle Corner Watermark">
-  <title>AI-GPL 1.0 — ai-gpl.org (Subtle Corner Watermark)</title>
-  <!-- Outer dark whisper contour (invisible on black, ~18% subtle pencil watermark on pure white) -->
-  <g opacity="0.22">
-    <g transform="translate(2, 2.2) scale(0.258)">
-      <path d="M64 8 L112 25 V61 C112 93 90.5 113.5 64 121 C37.5 113.5 16 93 16 61 V25 Z"
-            fill="none" stroke="#0f172a" stroke-width="9.5" stroke-linejoin="round"/>
-      <path d="M42.4 76.5 A25.5 25.5 0 1 0 42.4 49.5"
-            fill="none" stroke="#0f172a" stroke-width="10" stroke-linecap="round"/>
-      <path d="M35.5 56.5 L42.0 47.5 L51.5 53.0"
-            fill="none" stroke="#0f172a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M64 47.5 L68.3 58.7 L79.5 63 L68.3 67.3 L64 78.5 L59.7 67.3 L48.5 63 L59.7 58.7 Z"
-            fill="#0f172a" stroke="#0f172a" stroke-width="3" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 108" width="208" height="108" role="img" aria-label="AI-GPL Protected Work">
+  <title>AI-GPL-1.0 Protected (https://ai-gpl.org/licenses/1.0)</title>
+  <g opacity="0.22" transform="translate(0, 1.5)">
+    
+    <g fill="none" stroke="#0f172a" stroke-width="12.5">
+      <rect x="8" y="8" width="192" height="92" rx="46" ry="46"/>
+      <circle cx="54" cy="54" r="46"/>
+      <path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/>
     </g>
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" fill="#0f172a" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round" style="paint-order:stroke">
-      <text x="39" y="19.1" font-size="13.5" font-weight="700" letter-spacing="1.4">AI-GPL 1.0</text>
-      <text x="39.5" y="30.1" font-size="8.8" font-weight="600" letter-spacing="1.1">ai-gpl.org</text>
+    <g fill="#0f172a">
+      <path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/>
+      <rect x="158.5" y="25" width="11.8" height="58"/>
     </g>
+    
   </g>
-  <!-- Inner light whisper core (invisible on pure white, ~32% subtle ghost mark on dark/color) -->
   <g opacity="0.34">
-    <g transform="translate(2, 1.5) scale(0.258)">
-      <path d="M64 8 L112 25 V61 C112 93 90.5 113.5 64 121 C37.5 113.5 16 93 16 61 V25 Z"
-            fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linejoin="round"/>
-      <path d="M42.4 76.5 A25.5 25.5 0 1 0 42.4 49.5"
-            fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
-      <path d="M35.5 56.5 L42.0 47.5 L51.5 53.0"
-            fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M64 47.5 L68.3 58.7 L79.5 63 L68.3 67.3 L64 78.5 L59.7 67.3 L48.5 63 L59.7 58.7 Z"
-            fill="#ffffff"/>
+    
+    <g fill="none" stroke="#ffffff" stroke-width="10.5">
+      <rect x="8" y="8" width="192" height="92" rx="46" ry="46"/>
+      <circle cx="54" cy="54" r="46"/>
+      <path d="M 36.18 41.98 A 21.5 21.5 0 1 1 36.18 66.02"/>
     </g>
-    <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif" fill="#ffffff">
-      <text x="39" y="18.5" font-size="13.5" font-weight="700" letter-spacing="1.4">AI-GPL 1.0</text>
-      <text x="39.5" y="29.5" font-size="8.8" font-weight="600" letter-spacing="1.1" fill-opacity="0.9">ai-gpl.org</text>
+    <g fill="#ffffff">
+      <path d="M 115.7 25 H 127.3 L 147.0 83 H 134.7 L 130.3 69.5 H 112.7 L 108.3 83 H 96.0 Z M 115.7 59.2 H 127.3 L 121.5 38.2 Z" fill-rule="evenodd"/>
+      <rect x="158.5" y="25" width="11.8" height="58"/>
     </g>
+    
   </g>
 </svg>
