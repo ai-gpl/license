@@ -75,8 +75,8 @@ Classical software licenses (`MIT`, `Apache-2.0`, `GPLv3`, `AGPLv3`) and legacy 
    - Commercial foundation-model providers (across language, code, multimodal, image, video, audio, music, speech, or 3D) may train on or use `AI-GPL v1.0` works **if and only if** they maintain **at least 2 updated, permissively licensed (`Apache-2.0` / `MIT` / `BSD`) open-weight models every 12 months in their monetized modality** (`>= 4B` params for LLM/code/multimodal, `>= 1B` params for dedicated image/video/audio/3D) runnable locally on a single **`<= 16 GiB` VRAM consumer GPU**, without censoring lawful pretraining or kernel research.
 3. **Non-Removable Core Conditions (`Section 7`) & Hardware SDK Safe Harbor (`Section 1`):**
    - Closes the AGPL §7 self-stripping loophole while classifying **CUDA, ROCm/HIP, Apple Metal, Vulkan/OpenCL, oneAPI, and WebView2** as linkable **System Libraries**.
-4. **Public-Institution (`EC` / EU) Safe Harbor & Turnkey Dual-Licensing (`Sections 2(3) & 17`):**
-   - Unconditional internal safe harbor for the **European Commission**, EU agencies, ministries, universities, libraries, and museums — plus turnkey **Commercial Enterprise** and commissioned **`EUPL-1.2`** dual-licensing (see [`DUAL_LICENSING_GUIDE.md`](DUAL_LICENSING_GUIDE.md)).
+4. **Public-Institution (`EC` / `EUPL-1.2`) Transitive Manifest Compatibility & Enterprise Dual-Licensing (`Sections 2(3), 2(4) & 17`):**
+   - Paid freelancers and contractors can build commissioned solutions for the **European Commission** and public bodies and publish them under **`EUPL-1.2`** simply by keeping the `AI-GPL-1.0` license, attribution, TDM opt-out, and Corresponding Source in the manifest alongside the included `AI-GPL-1.0` dependencies/modules — keeping **`AI-GPL-1.0` 100% transitive** on those components (and strictly barring any leak to Anthropic) while reserving paid **Commercial Enterprise** dual-licensing (`DUAL_LICENSING_GUIDE.md`).
 
 ---
 
