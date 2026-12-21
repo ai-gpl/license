@@ -59,7 +59,17 @@ Every `AI-GPL` visual watermark and embedded metadata tag is protected **Copyrig
 
 ---
 
-## 🛡️ Why `AI-GPL v1.0` Unites `AGPL` + `Creative Commons (CC-BY-SA)` for the AI Era
+## 🛡️ Why Upgrade From `MIT` / `Apache-2.0`, `AGPL-3.0`, or `CC-BY-SA` to `AI-GPL v1.0`?
+
+| Protection / Capability | `MIT` / `Apache-2.0` | `AGPL-3.0` *(2007)* | `CC-BY-SA 4.0` | **`AI-GPL v1.0` *(2026)*** |
+| :--- | :---: | :---: | :---: | :--- |
+| **Royalty-free for developers, startups, universities &amp; public bodies** | ✅ | ✅ | ✅ | **✅ Yes (100% Free)** |
+| **Stops cloud SaaS wrappers from hoarding modified code &amp; server prompts** | ❌ | ⚠️ Code only | ❌ | **✅ Yes (§13 Code, Agents &amp; Prompts)** |
+| **Blocks closed non-reciprocal AI labs from training on your work** | ❌ | ❌ *(training ≠ conveying)* | ❌ | **✅ Yes (§2, §2A &amp; EU AI Act TDM)** |
+| **AI reciprocity clause survives downstream redistribution** | N/A | ❌ *(§7 lets users strip riders)* | ❌ | **✅ Yes (Non-removable §7 grant)** |
+| **Allows open-weight consumer-GPU AI labs (`<= 16 GiB` VRAM)** | ✅ | ✅ | ✅ | **✅ Yes (`>= 2` permissive models/yr)** |
+| **Unified coverage for Code + Agents/Skills + Books, Art &amp; Video (CMI)** | Code focus | Code only | Content only | **✅ Yes (§0, §1, §2A(5) CMI marks)** |
+| **Zero-headache `EUPL-1.2` public-sector manifest &amp; Enterprise dual-license** | ✅ | ❌ *(EUPL friction)* | ❌ | **✅ Yes (§2(3)(b) &amp; §17(3))** |
 
 Classical software licenses (`MIT`, `Apache-2.0`, `GPLv3`, `AGPLv3`) and legacy content licenses (`CC-BY`, `CC-BY-SA`) both broke down in the AI era:
 - **Creative Commons abandoned Share-Alike against closed AI**, letting proprietary text, image, audio, and video monopolies scrape millions of open books, articles, photos, songs, and videos without sharing open weights back or crediting creators.

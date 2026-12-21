@@ -492,27 +492,92 @@
 
   <section id="why">
     <div class="container">
-      <div class="sec-tag">Legal Rationale</div>
-      <h2 class="sec-title">Why Legacy Software &amp; Content Licenses Fall Short</h2>
+      <div class="sec-tag">Why Upgrade From Apache-2.0, MIT, AGPL-3.0, or CC-BY-SA</div>
+      <h2 class="sec-title">Why Legacy Software &amp; Content Licenses Leave You Exposed</h2>
       <p class="sec-lead">
-        Attempting to graft informal "no-AI" riders onto legacy copyleft or Creative Commons licenses fails on three well-documented legal grounds:
+        Many maintainers assume <code>AGPL-3.0</code> protects their repositories from closed AI training, or that <code>Apache-2.0</code> encourages reciprocal contribution. In 2026, neither holds true:
       </p>
-      <div class="grid-3">
+      <div class="grid-3" style="margin-bottom:1.75rem;">
         <div class="card">
-          <span class="card-kicker">01 · AGPL Section 7 Severability</span>
-          <h3>Unmodified AGPLv3 Permits Addendum Removal</h3>
-          <p>Section 7 of unmodified GPLv3 and AGPLv3 explicitly authorizes downstream recipients to delete non-standard additional restrictions. <code>AI-GPL v1.0</code> (§7) establishes reciprocity and TDM reservation as non-removable conditions of the primary grant.</p>
+          <span class="card-kicker">Moving From MIT / Apache-2.0</span>
+          <h3>Permissive Licenses Permit Closed SaaS &amp; AI Hoarding</h3>
+          <p>Under <code>MIT</code> or <code>Apache-2.0</code>, cloud vendors and closed AI monopolies can wrap your code and agent workflows into metered proprietary services and train closed models on your work — returning zero source code and zero open weights.</p>
         </div>
         <div class="card">
-          <span class="card-kicker">02 · Code, Prompts, Books &amp; Media</span>
-          <h3>Unified Coverage Beyond Imperative Code</h3>
-          <p>Modern value resides equally in system prompts, distilled workflows, <code>.md</code> specifications, books, datasets, visual art, and video. <code>AI-GPL v1.0</code> (§0, §1, §2A(4), §5(e)) bars AI-assisted clean-room synthesis and enforces mandatory origin attribution across every medium.</p>
+          <span class="card-kicker">Moving From AGPL-3.0</span>
+          <h3>AGPLv3 Does Not Block AI Training — &amp; §7 Strips Riders</h3>
+          <p>Drafted in 2007, <code>AGPL-3.0</code> only triggers when users interact with a modified program over a network; <strong>AI model training never triggers AGPL copyleft</strong>. Worse, AGPLv3 §7 explicitly lets downstream recipients delete custom "no-AI" addendums — and creates friction with <code>EUPL-1.2</code> procurement.</p>
         </div>
         <div class="card">
-          <span class="card-kicker">03 · Measurable Technical Standard</span>
-          <h3>Objective Reciprocity Rather Than Vague Field Bans</h3>
-          <p>Subjective "ethical" restrictions create legal uncertainty for public administrations and enterprises. <code>AI-GPL v1.0</code> applies a verifiable technical threshold solely to commercial foundation-model providers: two permissive <code>&lt;= 16 GiB</code> open-weight models per year.</p>
+          <span class="card-kicker">Moving From CC-BY / CC-BY-SA</span>
+          <h3> Prompts, Specs, Books &amp; Media Need AI Reciprocity</h3>
+          <p>Legacy Creative Commons licenses allow closed multimodal providers to ingest books, documentation, art, audio, and video without Share-Alike reciprocity, and fail to stop AI-assisted "clean-room" clone synthesis from <code>.md</code> specs and prompts.</p>
         </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Protection / Capability</th>
+              <th>MIT / Apache-2.0</th>
+              <th>AGPL-3.0 (2007)</th>
+              <th>CC-BY-SA 4.0</th>
+              <th>AI-GPL v1.0 (2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Royalty-free for developers, startups, universities &amp; public bodies</strong></td>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td>Yes</td>
+              <td><span class="status-ok">Yes (100% Free)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Stops cloud SaaS wrappers from hoarding modified code &amp; server prompts</strong></td>
+              <td>No</td>
+              <td>Code only (not prompts)</td>
+              <td>No</td>
+              <td><span class="status-ok">Yes (§13 Code &amp; Agents)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Blocks closed non-reciprocal AI labs from training on your work</strong></td>
+              <td>No</td>
+              <td><strong>No</strong> (training &ne; conveying)</td>
+              <td><strong>No</strong></td>
+              <td><span class="status-ok">Yes (§2, §2A &amp; EU AI Act TDM)</span></td>
+            </tr>
+            <tr>
+              <td><strong>AI reciprocity condition survives downstream redistribution</strong></td>
+              <td>N/A</td>
+              <td><strong>No</strong> (§7 strips riders)</td>
+              <td>No</td>
+              <td><span class="status-ok">Yes (Non-removable §7)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Allows open-weight local AI labs (&le; 16 GiB consumer GPU)</strong></td>
+              <td>Unrestricted</td>
+              <td>Unrestricted</td>
+              <td>Unrestricted</td>
+              <td><span class="status-ok">Yes (&ge; 2 permissive models/yr)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Unified coverage for Code + Agents/Prompts + Books, Art &amp; Video (CMI)</strong></td>
+              <td>Code focus</td>
+              <td>Code only</td>
+              <td>Content/media only</td>
+              <td><span class="status-ok">Yes (§0, §1, §2A(5) CMI)</span></td>
+            </tr>
+            <tr>
+              <td><strong>Zero-headache <code>EUPL-1.2</code> public-sector manifest &amp; Enterprise dual-license</strong></td>
+              <td>Yes</td>
+              <td>Friction with <code>EUPL-1.2</code></td>
+              <td>Incompatible with code</td>
+              <td><span class="status-ok">Yes (§2(3)(b) &amp; §17(3))</span></td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
