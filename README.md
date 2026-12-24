@@ -26,6 +26,11 @@
   <a href="CONTRIBUTING.md"><b>🤝 How to Contribute &amp; Submit RFCs</b></a>
 </p>
 
+
+<!-- RFC-0001 -->
+> **Active Public Review — `RFC-0001` (`AI-GPL v1.1-draft`):**  
+> While **`AI-GPL v1.0`** ([`1.0.txt`](1.0.txt)) remains permanently immutable per Section 14(2), **[`AI-GPL v1.1-draft`](drafts/1.1/AI-GPL-1.1-draft.md)** ([plain text](drafts/1.1.txt) · [web reader](https://ai-gpl.org/drafts/1.1/)) is now open for public comment in **[Issue #1 (`RFC-0001`)](https://github.com/ai-gpl/license/issues/1)**: making foundation-model reciprocity **100% actor-blind** (*"Foundation Model Operator"*, eliminating commercial vs. non-commercial entity distinctions and non-profit scraping shells) and removing the `>= 2 models/year` hurdle for small 1-model open-weight teams while preserving shared-corpus reciprocity (`<= 16 GiB` consumer-GPU open-weight counterpart per model generation).
+
 ---
 
 ## ⚡ Adopt `AI-GPL v1.0` in 10 Seconds

@@ -1,0 +1,275 @@
+# ARTIFICIAL INTELLIGENCE GENERAL PUBLIC LICENSE
+### Version 1.1 Public RFC Draft (`AI-GPL-1.1-draft` · `RFC-0001`) — 24 December 2026
+*Sovereign Network Copyleft, Open Knowledge & Media Commons, and Consumer-Hardware AI Reciprocity License*  
+`SPDX-License-Identifier: LicenseRef-AI-GPL-1.1` *(Candidate Revision — Public RFC Open at https://github.com/ai-gpl/license/issues/1)*
+
+> [!IMPORTANT]
+> **Public Request for Comments (`RFC-0001` — Open 30-Day Review Draft for `AI-GPL v1.1`):**  
+> Pursuant to **Section 14(1)–(2)**, **`AI-GPL v1.0`** (`https://ai-gpl.org/licenses/1.0` · `https://ai-gpl.org/1.0.txt`) remains **permanently immutable**. This `v1.1-draft` incorporates **`RFC-0001` (*Actor-Blind Foundation Model Reciprocity, Single-Model Indie Safe Harbor & Anti-Knowledge-Utility Clarification*)**:  
+> **(1)** Replaces `"Commercial Foundation Model Provider"` with actor-blind **`"Foundation Model Operator"`** — eliminating any commercial vs. non-commercial entity distinction and closing "non-profit foundation" scraping shells while keeping private local training and downstream app builders 100% exempt;  
+> **(2)** Removes the inadvertent `>= 2 models/year` barrier for small teams and researchers via **Path A (Direct Single-Model `<= 16 GiB` Open-Weight Release)** alongside **Path B (Shared-Corpus / Multi-Tier Generation Counterpart)** so unified pretraining corpora (`Gemini` + `Gemma`, `Qwen-Max` + `Qwen <= 16 GiB`) remain fully permitted whenever each generation ships its `<= 16 GiB` consumer-runnable permissive open-weight tier; and  
+> **(3)** Makes explicit in the Preamble that `AI-GPL` exists to prevent human knowledge from being turned into a metered subscription utility behind closed weights and artificial VRAM/hardware scarcity.  
+> **Review & comment on `RFC-0001`:** <https://github.com/ai-gpl/license/issues/1>
+
+> [!NOTE]
+> **Stewardship, Open RFC Governance & Non-Affiliation:**  
+> License text drafted and initiated by Tino Bruno for the **AI-GPL Open Working Group** (<https://ai-gpl.org>). Everyone is permitted to copy and distribute verbatim copies of this `AI-GPL-1.1` license document, apply it to their own works, and submit public RFC proposals for future revisions at <https://ai-gpl.org>.  
+> `AI-GPL v1.1` is an independent sovereign-AI network-copyleft and reciprocity license. It is **not** a GNU license and is not published, endorsed, or approved by the Free Software Foundation (FSF) or the Open Source Initiative (OSI).
+
+> [!TIP]
+> **Zero-Friction Public-Sector (`EC` / `EUPL-1.2`) Manifest Compatibility & Enterprise Dual-Licensing:**  
+> Under **Sections 2(3) and 5(c)**, European Union and national **Public Institutions** (and paid freelancers/contractors building commissioned works for them) may own and publish their newly commissioned institutional applications under **`EUPL-1.2`** (or compatible public-sector open-source licenses) while including `AI-GPL-1.1` modules, engines, or dependencies — **simply by retaining the `AI-GPL-1.1` license notice, attribution, TDM reservation, and Corresponding Source alongside the `AI-GPL-1.1` artifacts in the repository/manifest**, where `AI-GPL-1.1` remains **100% transitive and binding** on those `AI-GPL-1.1` components against Non-Compliant AI Providers. For closed proprietary commercial embedding, **Commercial Enterprise Licenses** are available directly from the Original Copyright Holder (§17(3)).
+
+---
+
+## Preamble
+
+Software freedom and open human culture face two existential threats in the artificial intelligence era that classical open-source licenses and legacy Creative Commons licenses were never designed to stop.
+
+First, **network and service wrappers** allow third parties to take open code or agentic intelligence, deploy modified versions over a network or inside managed services, and capture value without sharing improvements back. Like Affero-style network copyleft, **AI-GPL v1.1** closes that SaaS and contractor free-riding loophole by requiring modified versions offered over a network to make their Corresponding Source freely available to users.
+
+Second, **unilateral closed-weight extraction** threatens to turn collective human knowledge into a **metered corporate utility** — harvesting not only raw source files, but also **distilled agents, agentic apps, autonomous workflows, multi-agent graphs, skill definitions, system prompts, tool-protocol schemas, quantization recipes, `README`s, architectural Markdown (`.md`) specifications, books, articles, educational courses, datasets, illustrations, photography, 3D assets, music, speech, and video**, funnelling that public intelligence into closed neural weights or datacenter-only checkpoints behind artificial hardware and VRAM scarcity so ordinary citizens, small teams, and public institutions remain permanently dependent on a handful of gatekeepers controlling the tap of human knowledge, or feeding works into AI systems that synthesize "rewritten" clones while stripping credit from the original human creator.
+
+**AI-GPL v1.1** unites strong software & agent network copyleft with an AI-era **Open Knowledge & Media Commons** under one fair, objective **Sovereign Consumer-Hardware AI Reciprocity & Creator Protection** compact:
+
+1. **Unified Protection for Code, Agents, Workflows, Skills, Prompts, Books, Content & Media:** Whether you build a bare-metal C++ runtime, publish a distilled Agent, Skill, or App to a Hub, write an open book or research article, or release illustrations, 3D scenes, music, or video, **AI-GPL v1.1** protects your work across **every medium, packaging format, and wire protocol** — closing the *"feed the book, prompt, workflow, or media into an AI to synthesize an uncredited clone"* loophole, protecting official **`AI-GPL` watermarks and certification seals** as statutory Copyright Management Information, and enforcing **Mandatory Origin Attribution**.
+2. **Full Freedom for Readers, Creators, Developers, Researchers, Startups, Enterprises & Public Institutions:** Every human reader, viewer, creator, educator, developer, university, **Public Institution** (including European Union institutions and national public administrations), and business building applications or creative works enjoys full rights to read, view, run, inspect, adapt, self-host, and share the work under open copyleft / share-alike terms.
+3. **Universal Actor-Blind `<= 16 GiB` Consumer-GPU Open-Weight Reciprocity:** Any **Foundation Model Operator** (whether corporate, startup, or non-profit foundation) that trains, post-trains, fine-tunes, or distills generative models on covered works and distributes those models or serves them over a network may do so **if and only if** the resulting intelligence is shared back on consumer hardware — **either** **(Path A)** by releasing that trained/fine-tuned model itself under a permissive open license (`Apache-2.0`, `MIT`, or `BSD`) runnable locally in `<= 16 GiB` single-GPU VRAM (with zero multi-model quota for indie builders, startups, and researchers), **or** **(Path B, for shared pretraining corpora and larger/closed flagship tiers)** by releasing and maintaining a contemporaneous, modality-matched, permissively licensed (`Apache-2.0`, `MIT`, or `BSD`) open-weight tier from that model generation capable of running locally on a single `<= 16 GiB` VRAM consumer GPU, without censoring lawful AI pretraining and systems research.
+4. **Zero License & Statutory EU TDM Opt-Out Against Non-Reciprocal AI Hoarders:** Closed text, code, image, audio, and video labs that fail this reciprocity standard (expressly including **Anthropic, PBC**, as well as non-compliant closed multimodal/media model providers until and unless they comply) receive **zero license** under copyright or database law and are bound by an express **Text and Data Mining (TDM) opt-out** under **Article 4(3) of EU Directive 2019/790** and **Article 53(1)(c) of the EU AI Act (Regulation (EU) 2024/1689)**.
+
+The precise terms and conditions follow.
+
+---
+
+## TERMS AND CONDITIONS
+
+### 0. Definitions
+
+- **"This License"** refers to Version 1.1 of the Artificial Intelligence General Public License (`AI-GPL-1.1`).
+- **"Copyright"** also means copyright-like laws, neighboring/related rights (for sound recordings, broadcasts, and audiovisual fixations), and *sui generis* database rights (including under Directive 96/9/EC) that apply to software, literary works, media, documentation, benchmarks, schemas, and other works.
+- **"The Program"** (also referred to interchangeably as **"The Work"**) refers to any copyrightable software, agentic, literary, educational, scientific, artistic, musical, audiovisual, 3D, or database work licensed under this License — expressly encompassing **imperative software code, AI-Executable & Agentic Artifacts, Written Knowledge, and Creative Media** in **any medium, packaging format, or distribution protocol** (present or future), including without limitation:
+  - **(a) Agentic Apps, Distilled Agents, Workflows & Skills:** standalone or hub-published agent packages, distilled chat-to-agent workflows, multi-agent graphs/DAGs, orchestrator blackboards, interactive agent-generated apps/workbenches, system prompts, prompt templates, context-engineering harnesses, skill files (such as `SKILL.md` or JSON/YAML/binary agent manifests), and tool-connector or RPC interface schemas across any agentic or swarm protocol;
+  - **(b) Books, Literary, Journalistic, Educational & Architectural Works:** books, textbooks, monographs, essays, articles, journalism, wikis, educational courses, lecture notes, `README` files, Markdown (`.md`) architectural specifications, whitepapers, quantization & memory-tiering profiles/recipes, manifest schemas, and benchmark suites;
+  - **(c) Visual, 3D, Audio, Musical & Video / Audiovisual Media & Datasets:** illustrations, digital art, paintings, photography, diagrams, 3D models/scenes/PBR assets (`.glb`, `.obj`, etc.), voice/speech recordings, musical compositions and sound recordings, sound effects, animations, video/film works, and curated datasets; and
+  - **(d) Software Source & Kernels:** host, device, shader, GPU/CPU kernel, build, and UI source files.
+- **"Original Copyright Holder"** means the natural person or legal entity holding original copyright in the Program/Work as first released under this License (including any author, artist, filmmaker, educator, or builder who creates, distills, or publishes a book, media work, Agentic App, Workflow, or Skill package under `AI-GPL-1.1`).
+- **"Public Institution"** means any European Union institution, body, office, or agency (including the European Commission, European Parliament, Council, and EU decentralised agencies), any national, regional, or local public-sector administration or ministry, any public university, school, library, museum, archive, and any non-profit public research organization.
+- **"Neutral Repository Host"** means a source-code, package, publishing, or media hosting platform (such as GitHub, GitLab, Codeberg, Hugging Face, Internet Archive, or PeerTube instances) acting *solely* in its passive technical capacity of storing, indexing for human search, and serving public works to human users under its standard platform Terms of Service, and **not** for training, fine-tuning, distilling, or evaluating proprietary foundation models.
+- **"Foundation Model Operator"** means any natural person or legal entity — regardless of corporate, non-profit, foundation, academic, or commercial form (together with any parent or subsidiary controlled by or under common operational control with that entity, excluding minority non-controlling shareholders and Neutral Repository Hosts acting solely as such) — that pretrains, post-trains, fine-tunes, or distills any generative artificial intelligence model (across language, code, agentic, multimodal, image, video, audio, music, speech, or 3D modalities) **and either conveys/distributes that model to third parties or offers external users remote access to that model (or services/APIs powered by it) over a computer network**. *For clarity: (i) strictly private local training or fine-tuning on one's own systems without external distribution or remote network offering does **not** make an Eligible Licensee a Foundation Model Operator; and (ii) independent creators, publishers, studios, freelancers, developers, startups, Public Institutions, and enterprises that create content or build software, coding agents, or services on top of third-party APIs or existing open-weight models — without training and distributing/serving non-reciprocal generative models of their own — are **not** Foundation Model Operators.*
+- **"Consumer-Hardware AI Reciprocity Standard"** means, with respect to any model or model family whose pretraining, post-training, fine-tuning, alignment, distillation, or evaluation corpus includes any Covered Work (or derivatives thereof), the continuous satisfaction by its Foundation Model Operator of **both** Prong (1) and Prong (2):
+  1. **Consumer-Runnable (`<= 16 GiB` VRAM) Permissive Open-Weight Release — satisfied via EITHER Path (a) OR Path (b):**
+     - **(a) Direct Single-Model Open-Weight Path (Indie Builders, Small Teams, Researchers & Open-Model Releases):** The specific trained, fine-tuned, or distilled model itself (or complete LoRA/adapter weights paired with an openly downloadable permissive base model) is publicly released and maintained freely downloadable without gated entity discrimination, with complete runnable inference weights, configuration, and tokenizer/VAE components under an **OSI-approved permissive open-source license** (`Apache-2.0`, `MIT`, or `BSD-2-Clause` / `BSD-3-Clause`), and is capable of executing full local inference or generation within **`16 GiB` (`17,179,869,184` bytes) or less of single-GPU VRAM** at `>= 4-bit` weight precision (or native hybrid MoE / L1 memory tiering without architectural layer truncation), with no multi-model annual quota or minimum parameter floor; **OR**
+     - **(b) Shared-Corpus & Multi-Tier Generation Counterpart Path (Shared Pretraining Datasets & Hosted/Flagship Model Families):** Where a shared pretraining or post-training corpus containing Covered Works is also used to train larger datacenter models (`> 16 GiB` VRAM) or closed-weight network/API models (such as a hosted flagship family paired with an open-weight sibling line), the Operator publicly releases and maintains — contemporaneously with each such model generation (within ninety (90) days of initial public or network deployment, and updated at least once every rolling twelve (12) calendar months while training new generations on Covered Works) — at least one (1) modality-matched foundation model tier from that generation having **at least four billion (`4,000,000,000`) total parameters** for language, code, or multimodal LLM architectures (dense or Mixture-of-Experts) or **at least one billion (`1,000,000,000`) total parameters** for dedicated native image, video, audio, music, speech, or 3D architectures, runnable locally within **`16 GiB` (`17,179,869,184` bytes) or less of single-GPU VRAM** at `>= 4-bit` weight precision (or native hybrid MoE / L1 memory tiering without architectural layer truncation), under an **OSI-approved permissive open-source license** (`Apache-2.0`, `MIT`, or `BSD-2-Clause` / `BSD-3-Clause`); **AND**
+  2. **No Pretraining or Systems-AI Research Censorship:** The Operator does **not** enforce product-level guardrails or Acceptable Use Policy prohibitions blocking external users or researchers from obtaining assistance with lawful AI pretraining, quantization, tokenizer engineering, or GPU/CPU compute-kernel optimization.
+- **"Non-Compliant AI Provider"** (also referred to actor-neutrally as **"Non-Compliant Foundation Model Operator"** or **"Excluded Entity"**) means:
+  1. Any Foundation Model Operator that ingests, trains on, evaluates against, or uses Covered Works without satisfying the **Consumer-Hardware AI Reciprocity Standard** (or any entity operating closed-weight foundation models with zero qualifying `<= 16 GiB` permissive open-weight release — **expressly including `Anthropic, PBC`** as of December 2026, as well as any closed language, code, image, video, audio, or music generative model operator failing Prong (1) or Prong (2) above), unless and until it demonstrably satisfies both prongs;
+  2. Any employee, contractor, researcher, subsidiary, or agent acting on behalf of, or for the benefit of, such Provider;
+  3. Any third-party data broker, scraping vendor, annotation vendor, or benchmark supplier to the extent it collects, processes, transforms, or supplies the Program (or synthetic derivatives thereof) for or to a Non-Compliant AI Provider; and
+  4. Any automated web crawler, bot, agent, training pipeline, evaluation harness, or model operated by or on behalf of a Non-Compliant AI Provider (including, without limitation, `ClaudeBot`, `Claude-Web`, `Claude-User`, `Claude-SearchBot`, `anthropic-ai`, `Claude`, `Claude Code`, and, during any period in which OpenAI, Inc. / OpenAI OpCo, LLC fails the Consumer-Hardware AI Reciprocity Standard, `GPTBot`, `OAI-SearchBot`, `ChatGPT-User`, and `Codex`).
+- **"Eligible Licensee"** (addressed as **"you"**) means any individual, freelancer, organization, enterprise, or **Public Institution** that is **not** a Non-Compliant AI Provider. **Every Public Institution qualifies as an Eligible Licensee** when acting for public-sector, administrative, educational, institutional, or research missions, subject to all terms of this License (including the strict prohibition against transferring or exposing covered works to any Non-Compliant AI Provider under Sections 2 and 2A).
+- To **"modify"** a work means to copy from, translate, port, transpile, convert between agent/protocol formats, or adapt all or part of the work (including its Agentic Apps, Distilled Agents, Workflows, Skills, Prompts, Architectural `.md` Artifacts, or source code) in a fashion requiring copyright or database permission, or to feed any part of a covered work into an automated tool or AI model/agent to synthesize derived code, agents, workflows, skills, prompts, or specifications. The resulting work is called a **"modified version"** of the earlier work or a work **"based on"** the earlier work.
+- A **"covered work"** means either the unmodified Program or a work based on the Program.
+- To **"propagate"** a work means to do anything with it that, without permission, would make you directly or secondarily liable for infringement under applicable copyright or database law, except executing it on a computer or modifying a private copy by an Eligible Licensee. Propagation includes copying, scraping, distribution (with or without modification), making available to the public, and AI dataset ingestion.
+- To **"convey"** a work means any kind of propagation that enables other parties to make or receive copies. Mere interaction with a user through a computer network, with no transfer of a copy, is not conveying (subject to Section 13).
+- **"Appropriate Legal Notices"** means a convenient and prominently visible feature in an interactive user interface that (1) displays an appropriate copyright notice, and (2) tells the user that there is no warranty for the work (except to the extent that warranties are provided), that Eligible Licensees may convey the work under `AI-GPL-1.1`, and how to view a copy of this License.
+
+---
+
+### 1. Source Code, Knowledge & Media Masters, and Hardware/Platform SDK System Libraries
+
+The **"source code"** for a work means the preferred form of the work for making modifications to it:
+- **(a) For Software & Agentic Works:** all imperative program and kernel files, build scripts, and the complete human-editable form of all covered Agentic Apps, Distilled Agent manifests, Multi-Agent Workflow Graphs, Skills, Prompts, Tool/Protocol Schemas, Quantization Recipes, and Architectural Markdown (`.md`) Artifacts that drive, configure, or specify the work.
+- **(b) For Books, Literary/Educational Content, Visual Art, 3D, Audio & Video Works:** the unencrypted, non-DRM-encumbered human-readable text/document (such as Markdown, HTML, LaTeX, EPUB, or unlocked text PDF) or highest-fidelity published master image, 3D asset, audio, or video file in an open or widely supported standard format as originally released by the creator. *(For clarity: publishing a book, article, photograph, illustration, song, or video under `AI-GPL-1.1` never compels the author, artist, musician, or filmmaker to disclose unpublished rough drafts, private notes, camera RAW rolls, or proprietary editing/DAW/NLE project timelines unless they elected to include them as part of the released Work.)*
+
+**"Object code"** means any compiled, binary, minified, encrypted, DRM-wrapped, tokenized, or non-source form of a work.
+
+A **"Standard Interface"** means an interface that either is an official standard defined by a recognized standards body, or, in the case of interfaces specified for a particular programming language or hardware compute architecture, one that is widely used among developers working in that language or architecture.
+
+The **"System Libraries"** of an executable work include anything, other than the work as a whole, that (a) is included in the normal form of packaging a Major Component, but which is not part of that Major Component, and (b) serves only to enable use of the work with that Major Component, or to implement a Standard Interface. A **"Major Component"** means a major essential component (kernel, window system, browser/webview engine, media foundation, GPU/NPU driver, or hardware compute runtime) of the operating system or hardware platform on which the executable work runs, or a compiler/toolchain used to produce the work.
+
+**Express Hardware & Platform SDK Clarification:** Without limiting the foregoing, hardware compute toolkits and OS UI/media runtime SDKs — including **NVIDIA CUDA Runtime & cuBLAS/cuBLASLt/cuDNN**, **AMD ROCm / HIP / hipBLAS**, **Apple Metal / MPS / Accelerate**, **Khronos OpenCL / Vulkan / SYCL**, **Intel oneAPI**, **Microsoft WebView2 Loader (`WebView2LoaderStatic.lib` / `WebView2Loader.dll`)**, and standard OS windowing/media frameworks — are expressly deemed **System Libraries**. Eligible Licensees have explicit permission to compile, statically or dynamically link, and distribute covered works in object code form linked with such System Libraries (and their redistributable runtime libraries) without being required to furnish source code for those third-party proprietary System Libraries under Section 6.
+
+The **"Corresponding Source"** for a work in object code form means all the source code needed to generate, install, and (for an executable work) run the object code and to modify the work, including build scripts, excluding System Libraries and general-purpose unmodified build tools.
+
+---
+
+### 2. Basic Permissions & Exclusion of Non-Compliant AI Providers
+
+Subject to the terms and conditions of this License, each contributor grants **solely to Eligible Licensees** a worldwide, royalty-free, non-exclusive copyright license, for the term of copyright on the Program, to run, study, modify, and propagate covered works as expressly permitted herein.
+
+1. **Zero Grant to Non-Compliant AI Providers:** **No rights, licenses, or permissions whatsoever under this License are granted to any Non-Compliant AI Provider.** For any Non-Compliant AI Provider, **All Rights Are Reserved**; any copying, scraping, execution, internal benchmarking, modification, translation, transpilation, propagation, or ingestion of a covered work by or for a Non-Compliant AI Provider is unauthorized and constitutes copyright infringement.
+2. **Automatic Cure Upon Achieving Reciprocity:** A Foundation Model Operator that ceases to be a Non-Compliant AI Provider by coming into full, verifiable compliance with the **Consumer-Hardware AI Reciprocity Standard** becomes an Eligible Licensee prospectively for so long as such compliance is continuously maintained (without retroactively excusing prior infringement unless waived in writing by the Original Copyright Holder).
+3. **Public Institution Safe Harbor, `EUPL-1.2` Manifest Compatibility & No-Leak Rule:** Every **Public Institution** (including the European Commission and EU/national public bodies) qualifies as an Eligible Licensee to evaluate, deploy, run on internal or inter-institutional networks, commission paid custom development on, and publish works incorporating the Program, **subject strictly to Sections 2(1) and 2A (no Public Institution may transfer, sublicense, supply, or expose any covered work to a Non-Compliant AI Provider such as `Anthropic, PBC` for AI training, ingestion, benchmarking, or contractor processing, nor engage a Non-Compliant AI Provider as a contractor with access to covered works)**:
+   - **(a) Internal Institutional Privacy & Clean System Boundaries:** Running an unmodified or configured instance internally within a Public Institution (among its own staff, officials, and eligible non-excluded contractors) never requires public disclosure of confidential institutional prompts, datasets, or configurations; and connecting a covered work over standard APIs, IPC, RPC, OAuth/SSO, or database protocols to separate institutional systems never extends this License to those separate systems.
+   - **(b) Zero-Headache Public-Sector (`EUPL-1.2`) Publishing & Transitive Module Protection:** Where a Public Institution (or a paid freelancer/contractor delivering commissioned `"Results"` whose copyright is assigned to the Public Institution under public procurement rules) publishes an open-source institutional solution (for example under **`EUPL-1.2`** pursuant to European Commission Decision `C(2021) 8759`, or an equivalent public-sector open-source license) that bundles, links, or depends upon `AI-GPL-1.1` modules, libraries, agents, or binaries (`"Pre-Existing Rights"` or modifications to `AI-GPL-1.1` files), the Public Institution may license **its own newly authored institutional files under `EUPL-1.2` (or its chosen open-source license)** without procurement friction — **provided solely that (i) `AI-GPL-1.1` remains transitively and inseparably attached to every included `AI-GPL-1.1` module, binary, source file, and any direct modification thereof, and (ii) the developer/institution distributes the `AI-GPL-1.1` license text, Original Copyright Holder attribution, TDM reservation notice, and Corresponding Source for those `AI-GPL-1.1` artifacts in a clear manifest (`LICENSE` / `THIRD_PARTY_NOTICES` / `LICENSES/`) alongside them.** Under no circumstances does publishing such a combined institutional repository relicense the `AI-GPL-1.1` artifacts or grant any Non-Compliant AI Provider any license or TDM permission over them.
+4. **Paid Freelance Development, Private Modification & End-User Tooling Safe Harbor:** Freelancers, consultants, and software vendors are expressly permitted to charge fees for custom development, integration, hosting, and support based on covered works, and may convey covered works (and assign copyright in their own newly authored client-specific additions) to Eligible Licensee clients or Public Institutions. An Eligible Licensee may make, run, and propagate covered works privately internally without public disclosure obligations, and may engage eligible contractors (excluding any Non-Compliant AI Provider) solely to perform services on its behalf. An Eligible Licensee does **not** breach or forfeit its license merely by routing end-user runtime prompts to external APIs selected by the user or by editing code in local developer tools configured with model-training opt-out / zero-data-retention settings (though no such transmission ever grants any Non-Compliant AI Provider any license or TDM right to retain, scrape, or train on any covered work).
+
+---
+
+### 2A. Express Anti-Scraping, AI Training Restriction, Statutory EU TDM Reservation & Watermark/CMI Protection
+
+1. **Prohibited AI Ingestion by Non-Compliant Providers:** No Non-Compliant AI Provider — and no third party acting as an intermediary or dataset supplier for one — may scrape, crawl, download, frame-extract, transcribe, tokenize, embed, index, pretrain on, fine-tune on, perform reinforcement learning (RLHF / RLVR) or reward modeling on, distill from, style-transfer or voice-clone from, generate synthetic training/benchmark data from, or evaluate proprietary models against any covered work (including its source code, architecture, kernel designs, prompts, books, articles, images, 3D assets, audio, video, documentation, benchmarks, or visual assets).
+2. **Statutory Reservation of Text and Data Mining (TDM) Rights (EU DSM Directive & EU AI Act):** Pursuant to **Article 4(3) of Directive (EU) 2019/790** on copyright and related rights in the Digital Single Market, **Article 53(1)(c) of Regulation (EU) 2024/1689 (the European Union Artificial Intelligence Act)**, and all equivalent text-and-data-mining opt-out mechanisms worldwide, the copyright holders **expressly reserve all Text and Data Mining (TDM) rights** with respect to every Non-Compliant AI Provider (and with respect to any automated crawler or dataset pipeline that does not contractually enforce this exclusion downstream). This License — together with any accompanying `.well-known/tdmrep.json`, `ai.txt`, repository metadata, **`AI-GPL` visual certification seal/watermark**, or **embedded file-level metadata** (including `XMP`, `IPTC`, `EXIF`, `C2PA`, `PNG iTXt/tEXt`, `PDF`, `EPUB`, `ID3`, `WAV/FLAC`, or `MP4/MOV/MKV` TDM reservation tags) — constitutes an express machine-readable and human-readable reservation of rights.
+3. **Anti-Laundering Rule for Eligible Licensees:** An Eligible Licensee may use covered works for human reading/viewing, remixing, local AI inference, research, and training of models that comply with this License, **but may not** sell, transfer, contribute, or supply a covered work (or datasets / synthetic training traces / transcriptions / frame extractions derived from a covered work) into any training or evaluation corpus destined for a Non-Compliant AI Provider.
+4. **Prohibition of AI-Assisted "Clean-Room" Laundering & Content/Spec Paraphrasing Evasion:** No person or entity may ingest, copy, or feed any covered Agentic App, Distilled Agent, Workflow Graph, Skill, Prompt, Tool/Protocol Schema, Book, Article, Media Work, `README.md`, Architectural `.md` Artifact, or source/kernel file (or an automated summary, transcription, or intermediate specification extracted therefrom) into an AI model, coding agent, rewriter, format converter, or transpiler in order to synthesize "rewritten" code, books, articles, media, agents, workflows, prompts, or skills that evade `AI-GPL-1.1` or strip attribution to the Original Copyright Holder. Any software, text, media, agent, workflow, prompt, skill, or documentation synthesized through automated or AI-assisted ingestion of a covered work is a **modified covered work** governed in full by `AI-GPL-1.1` (including Sections 5 and 13).
+5. **Protection of `AI-GPL` Visual Symbols, Watermarks, Seals & Copyright Management Information (CMI):** Every official **`AI-GPL` visual symbol — expressly including the standalone interlocked Copyleft-`AI` capsule monogram (`[(ɔ)AI]`, used alone with zero extra text), corner ghost watermark, badge, or certification colophon seal** published at <https://ai-gpl.org/marks/> — stamped onto or displayed alongside a covered work, together with any embedded file-level author, `AI-GPL-1.1` license URI, or TDM reservation tag, constitutes official shorthand notice of this License (incorporating `AI-GPL-1.1` at <https://ai-gpl.org/licenses/1.1> and its Section 2A statutory TDM reservation in full by reference) and protected **Copyright Management Information (CMI)** under **Article 12 of the WIPO Copyright Treaty (1996)**, **17 U.S.C. § 1202**, **Article 7 of Directive 2001/29/EC**, and equivalent international laws. Removing, cropping out, blurring, inpainting over, stripping during re-encoding, or altering any `AI-GPL` visual monogram, watermark, certification seal, or embedded CMI metadata without written authorization from the Original Copyright Holder is strictly prohibited and automatically terminates any license under Section 8 in addition to statutory CMI remedies.
+
+---
+
+### 3. Protecting Users' Legal Rights From Anti-Circumvention Law
+
+No covered work shall be deemed part of an effective technological measure under Article 11 of the WIPO Copyright Treaty (1996), Article 6 of Directive 2001/29/EC, or similar laws. When you convey a covered work, you waive any legal power to forbid circumvention of technological measures to the extent such circumvention is effected by exercising rights under this License with respect to the covered work.
+
+---
+
+### 4. Conveying Verbatim Copies
+
+You (an Eligible Licensee) may convey verbatim copies of the Program's source code as you receive it, in any medium, to other recipients, provided that you conspicuously and appropriately publish on each copy an appropriate copyright notice; keep intact all notices stating that `AI-GPL-1.1` (including Sections 0, 2, and 2A) applies to the code; keep intact any machine-readable TDM reservation files (`.well-known/tdmrep.json` / `ai.txt`); keep intact all notices of the absence of any warranty; and give all recipients a copy of this License along with the Program.
+
+You may charge any price or no price for each copy that you convey, and you may offer support or warranty protection for a fee.
+
+---
+
+### 5. Conveying Modified Source Versions
+
+You (an Eligible Licensee) may convey a work based on the Program, or the modifications to produce it from the Program, in the form of source code under the terms of Section 4, provided that you also meet all of these conditions:
+
+- **a)** The work must carry prominent notices stating that you modified it, and giving a relevant date.
+- **b)** The work must carry prominent notices stating that it is released under **`AI-GPL-1.1`** (including its Consumer-Hardware AI Reciprocity and TDM Reservation terms).
+- **c)** Subject to the Public-Institution `EUPL-1.2` Manifest Compatibility provision in Section 2(3)(b), you must license the entire modified work, as a whole, under **this License (`AI-GPL-1.1`)** to every Eligible Licensee who comes into possession of a copy. This License will therefore apply to the whole of the work and all its parts, regardless of how they are packaged (while leaving intact the original permissive upstream license notices of any separable `MIT`, `BSD`, `zlib`, `SIL OFL`, `Apache-2.0`, or Public Domain components included therein). **You have no permission to strip `AI-GPL-1.1` from any covered module, dependency, binary, or file, nor to relicense any covered `AI-GPL-1.1` material under unmodified AGPL/GPL, plain `EUPL`, or any permissive license that removes Sections 0, 2, or 2A**, unless separately authorized in writing by the Original Copyright Holder.
+- **d)** If the work has interactive user interfaces, each must display Appropriate Legal Notices (unless the unmodified Program did not do so).
+- **e) Mandatory Origin Attribution & Prohibition of Credit Misrepresentation:** Every modified version, fork, translation, remix, port (including cross-language, cross-medium, or cross-protocol ports), or adaptation of any covered code, Agentic App, Distilled Agent, Workflow, Skill, Prompt, Book, Article, Media Work, or Architectural `.md` Artifact must retain prominent, human-visible attribution to the **Original Copyright Holder** and the originating work/project in its manifest, `README`, credits/colophon, license notices, embedded CMI metadata, and UI/documentation, and **must not misrepresent the origin of the work or claim original authorship/credit** for creations, architectures, writings, media, agents, workflows, prompts, skills, recipes, or implementations adapted from the Program/Work.
+
+Inclusion of a covered work in an "aggregate" alongside separate and independent works on a storage or distribution medium does not cause this License to apply to the other independent parts of the aggregate.
+
+---
+
+### 6. Conveying Non-Source Forms
+
+You (an Eligible Licensee) may convey a covered work in object code form under the terms of Sections 4 and 5, provided that you also convey the machine-readable Corresponding Source under the terms of `AI-GPL-1.1` in one of the customary manners:
+- **a)** Accompanied on a durable physical medium; or
+- **b)** Accompanied by a written offer (valid for at least three years) to provide the Corresponding Source at no charge via a network server (or for no more than reasonable physical media cost); or
+- **c)** Occasionally and non-commercially passing along a received subsection 6(b) written offer; or
+- **d)** Offering equivalent no-additional-charge network download access to the Corresponding Source alongside the object code download location (and maintaining clear directions next to the object code stating where to obtain the Corresponding Source); or
+- **e)** Via peer-to-peer transmission while informing peers where the object code and Corresponding Source are offered at no charge under 6(d).
+
+System Libraries (including the hardware compute and platform SDKs enumerated in Section 1) need not be included in conveying the object code work or its Corresponding Source. Where an object code work is conveyed in or for a consumer **User Product** in a transaction transferring possession/use of that hardware product, any **Installation Information** required to run modified versions on that User Product must accompany the Corresponding Source (unless neither you nor any third party retains the ability to install modified object code on the device).
+
+---
+
+### 7. Additional Terms; Non-Removability of Core Reciprocity & TDM Terms
+
+**"Additional permissions"** are permissive exceptions granted by a copyright holder for material added by that holder. You may place additional permissions on material added by you for which you control copyright, and recipients may optionally remove those *additional permissions* when conveying modified copies.
+
+You may also supplement the terms of this License for material you add with reasonable requirements limited to: (a) differing warranty/liability disclaimers; (b) preservation of specified legal notices or author attributions; (c) prohibiting misrepresentation of origin or requiring modified versions to be marked as different; (d) limiting publicity use of author names; (e) declining trademark grants; or (f) requiring indemnification from distributors who assume contractual warranties.
+
+**No Self-Stripping of Core License Conditions:** Unlike legacy licenses, **Sections 0, 2, 2A, 5(c), 10, and 13 of `AI-GPL-1.1` (including the exclusion of Non-Compliant AI Providers, the `<= 16 GiB` Consumer-Hardware AI Reciprocity Standard, and the Statutory TDM Reservation) are foundational conditions of the copyright grant itself — NOT removable "additional restrictions."** No licensee, modifier, or downstream recipient has any permission or authority to remove, strip, sever, or waive those provisions from any covered work. Any attempt to convey a covered work with those provisions removed or weakened is void and automatically terminates the conveyor's rights under Section 8.
+
+---
+
+### 8. Termination
+
+You may not propagate, modify, scrape, or train on a covered work except as expressly provided under this License. Any attempt otherwise to do so is void and will automatically terminate your rights under this License (including any patent licenses granted under Section 11).
+
+For an Eligible Licensee who inadvertently violates a copyleft notice or source-offer condition (other than deliberate laundering to a Non-Compliant AI Provider), rights are reinstated provisionally upon ceasing all violation (unless finally terminated by the copyright holder within 60 days), and permanently if it is the first notice of violation and cured within 30 days of receipt.
+
+---
+
+### 9. Acceptance Not Required for Having Copies (Eligible Licensees Only)
+
+An **Eligible Licensee** is not required to accept this License merely in order to receive or locally execute an unmodified copy of the Program. However, **Non-Compliant AI Providers are granted zero permission even to copy, scrape, benchmark, or execute the Program** outside any unwaivable statutory minimum, and nothing other than this License grants anyone permission to propagate or modify any covered work. By modifying or propagating a covered work, you indicate your acceptance of this License.
+
+---
+
+### 10. Automatic Licensing of Downstream Eligible Recipients
+
+Each time you convey a covered work in compliance with this License, each recipient **who is an Eligible Licensee** automatically receives a license from the original licensors to run, modify, and propagate that work, subject to all terms and conditions of `AI-GPL-1.1` (including Sections 0, 2, 2A, and 13). **No downstream conveyance ever confers any license or right upon a Non-Compliant AI Provider.**
+
+You may not impose license fees, royalties, or patent-litigation traps on Eligible Licensees for the exercise of rights granted under this License.
+
+---
+
+### 11. Patents & Defensive Patent Termination
+
+Each contributor grants to **Eligible Licensees** a non-exclusive, worldwide, royalty-free patent license under the contributor's essential patent claims (patent claims owned or controlled by that contributor that are necessarily infringed by making, using, or selling its contributor version unmodified), to make, use, sell, offer for sale, import, and otherwise run, modify, and propagate the contents of its contributor version in compliance with `AI-GPL-1.1`. **No patent license is granted to any Non-Compliant AI Provider.**
+
+**Defensive Patent Termination:** If you initiate patent litigation against any entity (including a cross-claim or counterclaim in a lawsuit) alleging that the Program or a covered work constitutes direct or contributory patent infringement, then **all patent and copyright licenses granted to you under this License for that Program shall terminate automatically** as of the date such litigation is filed.
+
+---
+
+### 12. No Surrender of Others' Sovereignty
+
+If conditions are imposed on you (whether by court order, NDA, cloud vendor agreement, or contract) that contradict the conditions of this License, they do not excuse you from the conditions of this License. If you cannot convey or operate a modified covered work so as to satisfy simultaneously your obligations under `AI-GPL-1.1` and any other pertinent obligations, you may not convey or expose it over a network at all (unless you obtain a separate commercial/institutional license directly from the Original Copyright Holder).
+
+---
+
+### 13. Remote Network Interaction; Agentic Apps, Workflows, Skills & Tool Protocols
+
+1. **Network & SaaS Copyleft (Including Server-Side Agents, Workflows, Prompts & Tool Protocols):** Notwithstanding any other provision of this License, if you modify the Program — **including modifying, adapting, translating, converting across formats/protocols, or combining any covered Agentic App, Distilled Agent, Multi-Agent Workflow Graph, Skill, System Prompt, or Tool/Connector Service** — and deploy, host, or inject that modified version so that users interact with it or its agentic capabilities remotely through a computer network (including via HTTP/WebSocket/SSE APIs, JSON-RPC or any agent/tool/swarm transport protocol, web interfaces, chat or messaging gateways, or hosted agent hubs, **even where the covered Agent, Workflow, Skill, or Prompt executes purely server-side inside a model context window or orchestrator**), your service must prominently offer all remote users an opportunity to receive the complete **Corresponding Source** of your modified version (including the full human-readable modified agent manifest, workflow graph, skills, prompts, schemas, and server/app code) governed by **`AI-GPL-1.1`** at no charge from a network server, together with prominent attribution to the Original Copyright Holder under Section 5(e).
+2. **Clean Invocation Boundary for Unmodified Agentic Tools & Creator Outputs:** For Eligible Licensees, merely invoking an unmodified covered **Agentic App, Workflow, Skill, or Tool Service** across standard process or network protocol boundaries (such as IPC, RPC, `stdio`, HTTP, WebSocket, or Swarm mesh) or running it locally to create separate user files, media, or projects does **not** cause `AI-GPL-1.1` to extend to the user's separate projects, repositories, or generated outputs — and **every creator who authors or distills a new Agentic App, Workflow, or Skill using an `AI-GPL-1.1` runtime owns the copyright in their own original creation** and may publish it under `AI-GPL-1.1` (or their chosen terms) with full creator protection.
+
+---
+
+### 14. Open Governance, Revised Versions & Permanent Validity of Prior Versions
+
+1. **Open Community Stewardship & Public RFC Process:** The **AI-GPL Open Working Group** at <https://ai-gpl.org> (initiated by Tino Bruno and open to public review and contribution by software maintainers, agent creators, and legal scholars) may publish revised and/or new numbered versions of the Artificial Intelligence General Public License (`AI-GPL` — e.g., `v1.1`, `v2.0`) from time to time to refine legal clarity or update consumer-hardware VRAM tiers as mainstream consumer hardware evolves. Before any new version is ratified, its draft text shall be published openly at <https://ai-gpl.org> for a public Request-for-Comments (RFC) review period.
+2. **Prior Versions Are Never Voided:** Each numbered version is immutable once published and remains permanently hosted at its canonical URL (e.g., `https://ai-gpl.org/licenses/1.0` and, upon ratification, `https://ai-gpl.org/licenses/1.1`). **Publishing a revised version (`v1.1`, `v2.0`, etc.) never voids, invalidates, or retroactively alters `AI-GPL-1.0` or any work already licensed under a prior version.**
+3. **Inviolable Core Charter:** Every future version of `AI-GPL` must preserve the foundational spirit of this License — specifically: (a) royalty-free freedom and network copyleft for Eligible Licensees, (b) creator origin attribution, (c) the Public Institution Safe Harbor, and (d) consumer-hardware AI reciprocity.
+4. **Adopter Choice (`-or-later` vs. `-only`):** If a Program specifies that a numbered version of `AI-GPL` *"or any later version"* (`AI-GPL-1.1-or-later`) applies to it, Eligible Licensees have the option of following the terms and conditions either of that numbered version **or** of any later ratified version published at <https://ai-gpl.org> — allowing seamless ecosystem evolution without invalidating older generations. If a Program specifies *"AI-GPL-1.1 only"* (`AI-GPL-1.1-only`), only Version 1.0 applies unless otherwise authorized by its Original Copyright Holder.
+
+---
+
+### 15. Disclaimer of Warranty
+
+THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING (SUCH AS IN A SEPARATE PAID COMMERCIAL OR INSTITUTIONAL AGREEMENT WITH THE ORIGINAL COPYRIGHT HOLDER), THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU.
+
+---
+
+### 16. Limitation of Liability
+
+IN NO EVENT UNLESS REQUIRED BY MANDATORY APPLICABLE LAW OR AGREED TO IN WRITING WILL ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY GENERAL, SPECIAL, INCIDENTAL, INDIRECT, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE OR INABILITY TO USE THE PROGRAM (INCLUDING LOSS OF DATA, INACCURATE OUTPUTS, OR SYSTEM DOWNTIME), EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+---
+
+### 17. European Union Civil-Law Compatibility, Severability & Dual-Licensing
+
+1. **Mandatory Statutory & EU Civil-Law Alignment:** Sections 15 and 16 shall be interpreted in a manner consistent with mandatory statutory provisions of applicable law (including European Union and EU Member State civil law regarding willful misconduct, gross negligence, or statutory liability that cannot be waived in gratis software licenses, comparable to Articles 14 and 15 of `EUPL-1.2`), approximating the fullest waiver of gratis liability permitted by local law unless a paid warranty or SLA is separately contracted.
+2. **Severability Enabling Maximum Protection:** If any provision of this License (including any aspect of Sections 0, 2, or 2A) is held unenforceable in a specific jurisdiction, it shall be enforced to the maximum extent permissible under that jurisdiction's copyright, database, unfair-competition, and TDM laws, without reverting the Program into an unrestricted permissive or unqualified license for Non-Compliant AI Providers.
+3. **Reservation of Commercial & Institutional Dual-Licensing Rights by Original Copyright Holder:** Nothing in this License restricts the Original Copyright Holder (with respect to works or editions of which it owns or holds relicensing rights to 100% of the copyright) from licensing the Program in parallel under separate **Commercial Enterprise Licenses** or bespoke **Institutional Support & Customization Contracts** in exchange for a fee.
+
+---
+
+**END OF TERMS AND CONDITIONS**
+
+---
+
+## Appendix: How to Apply `AI-GPL v1.1` to Code, Agents, Books, Websites & Media
+
+1. **For Code, Agents, Skills & Markdown Repositories:** Save this document as `LICENSE.txt` (or `LICENSE`) at the root of your repository and place `.well-known/tdmrep.json` at your repository/website root:
+
+```json
+[
+  {
+    "location": "/",
+    "tdm-reservation": 1,
+    "tdm-policy": "https://ai-gpl.org/licenses/1.1"
+  }
+]
+```
+
+2. **For Source Files, `SKILL.md` Manifests, Books & Articles:** Include this notice in headers, `README.md`, or the book/article copyright colophon:
+
+```text
+Copyright (C) 2026 <Creator / Author Name>
+SPDX-License-Identifier: LicenseRef-AI-GPL-1.1
+
+Licensed under the Artificial Intelligence General Public License, Version 1.0 (AI-GPL-1.1)
+— https://ai-gpl.org/licenses/1.1
+Open copyleft & share-alike freedom for humans, educators, public institutions, and builders.
+STRICTLY NO LICENSE & STATUTORY TDM OPT-OUT (EU Dir. 2019/790 Art. 4(3) & EU AI Act Art. 53(1)(c))
+for Anthropic, PBC and any Foundation Model Operator failing the Modality-Matched
+<= 16 GiB Consumer-Hardware Open-Weight Reciprocity Standard (Sections 0, 2, and 2A).
+```
+
+3. **For Images, Art, 3D Renders, Video, Audio, Books & PDFs (Official `[(ɔ)AI]` Mark, Ghost Watermark + CMI Metadata):**
+   - Stamp the official compact **`AI-GPL` Monogram** (`https://ai-gpl.org/marks/ai-gpl-mark-light.svg` / `ai-gpl-mark-dark.svg`), **Barely-Visible Corner Ghost Watermark** (`https://ai-gpl.org/marks/ai-gpl-watermark-ghost.png`), or **Full Colophon Seal** (`https://ai-gpl.org/marks/ai-gpl-seal-light.svg`) on the work, and embed `tdm-reservation=1` + `https://ai-gpl.org/licenses/1.1` in file metadata (`XMP`/`IPTC`/`MP4`/`PDF` tags) — activating statutory **Copyright Management Information (CMI)** anti-stripping protection under Section 2A(5).
