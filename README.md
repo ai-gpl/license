@@ -29,7 +29,10 @@
 
 <!-- RFC-0001 -->
 > **Active Public Review — `RFC-0001` (`AI-GPL v1.1-draft`):**  
-> While **`AI-GPL v1.0`** ([`1.0.txt`](1.0.txt)) remains permanently immutable per Section 14(2), **[`AI-GPL v1.1-draft`](drafts/1.1/AI-GPL-1.1-draft.md)** ([plain text](drafts/1.1.txt) · [web reader](https://ai-gpl.org/drafts/1.1/)) is now open for public comment in **[Issue #1 (`RFC-0001`)](https://github.com/ai-gpl/license/issues/1)**: making foundation-model reciprocity **100% actor-blind** (*"Foundation Model Operator"*, eliminating commercial vs. non-commercial entity distinctions and non-profit scraping shells) and removing the `>= 2 models/year` hurdle for small 1-model open-weight teams while preserving shared-corpus reciprocity (`<= 16 GiB` consumer-GPU open-weight counterpart per model generation).
+> While **`AI-GPL v1.0`** ([`1.0.txt`](1.0.txt)) remains permanently immutable per Section 14(2), **[`AI-GPL v1.1-draft`](drafts/1.1/AI-GPL-1.1-draft.md)** ([plain text](drafts/1.1.txt) · [web reader](https://ai-gpl.org/drafts/1.1/)) is open for public comment in **[Issue #1 (`RFC-0001`)](https://github.com/ai-gpl/license/issues/1)**:  
+> 1. **100% Actor-Blind `"Foundation Model Operator"` Reciprocity** + **Single-Model `<= 16 GiB` Open-Weight Path** (removing the `>= 2 models/year` hurdle for small 1-model teams while preserving shared-corpus `<= 16 GiB` counterpart reciprocity);  
+> 2. **Universal Open-Source Manifest Compatibility (`Sections 2(3)(b) & 5(c)`)** — any open-source repo (`MIT`, `Apache-2.0`, `BSD`, `MPL-2.0`, `EUPL-1.2`) can include `AI-GPL-1.1` modules or skill-generated files without relicensing its own files simply by keeping `AI-GPL-1.1` + author credit on those files and in `LICENSES/AI-GPL-1.1.txt` (keeping Anthropic & non-compliant closed labs 100% locked out, while still barring closed-source proprietary wrappers); and  
+> 3. **Agent Harness Provenance Stamping (`Section 13(3)` & `Appendix #4`)** — automatic 2-line credit + `SPDX-License-Identifier: LicenseRef-AI-GPL-1.1` propagation on outputs generated from `AI-GPL` Prompts, `SKILL.md` skills, Workflows & MCPs.
 
 ---
 
